@@ -1,0 +1,39 @@
+0x1CE4  # ret del menu, con su direccion en la pila
+0x7991  # la interrupcion
+0x8476  # estado siguiente, lo apunta 0x8601
+0x8601  # estado siguiente, lo apunta 0x86A9
+0x862D  # rutina de estado
+0x876C  # estado siguiente, lo apunta 0x8751
+0x8796  # estado siguiente, lo apunta 0x878E
+0x8810  # estado siguiente, lo apunta 0x87FA
+0x884B  # estado siguiente, lo apunta 0x8835
+0x891A  # rutina de estado
+0x896A  # estado siguiente, lo apunta 0x856F
+0x8AD7  # estado siguiente, lo apunta 0x8ACD
+0x8AE8  # estado siguiente, lo apunta 0x8ADE
+0x8B15  # entera, y nadie apunta aqui a la vista
+0x8C44  # estado siguiente, lo apunta 0x91B9
+0x8CC5  # entera, y nadie apunta aqui a la vista
+0x9150  # lo que monta una clase, tabla 0x9136
+0x9169  # lo que monta una clase, tabla 0x9136
+0x9199  # lo que monta una clase, tabla 0x9136
+0x91E7  # lo que monta una clase, tabla 0x9136
+0x9220  # lo que monta una clase, tabla 0x9136
+0x9259  # rutina de una ficha, ficha
+0x925B  # rutina de una ficha, ficha
+0x9304  # estado siguiente, lo apunta 0x86E8
+0x93C2  # entera, y nadie apunta aqui a la vista
+0x9422  # estado siguiente, lo apunta 0x941B
+0x94DD  # estado siguiente, lo apunta 0x94BE
+0x953B  # estado siguiente, lo apunta 0x94FB
+0x957A  # estado siguiente, lo apunta 0x954B
+0x962A  # estado siguiente, lo apunta 0x91EB
+0x9651  # estado siguiente, lo apunta 0x9649
+0x9733  # estado siguiente, lo apunta 0x9222
+0x978B  # entera, y nadie apunta aqui a la vista
+0x97FC  # estado siguiente, lo apunta 0x97F0
+0x98B8  # estado siguiente, lo apunta 0x986E
+0x997D  # estado siguiente, lo apunta 0x9973
+0x99D2  # estado siguiente, lo apunta 0x99C8
+0x9A0C  # entera, y nadie apunta aqui a la vista
+0x9C95  # entera, y nadie apunta aqui a la vista

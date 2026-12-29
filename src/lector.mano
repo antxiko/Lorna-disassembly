@@ -1,0 +1,9 @@
+# Lorna, lector: lo escrito a mano (work/notas.txt y work/gen.py)
+L 0x0100 lee_los_cuatro_bloques Tres se sueltan solos, y el menu
+L 0x014C lee_un_bloque La LD-BYTES del Spectrum, con los puertos del MSX
+L 0x01DF espera_dos_cambios Espera dos cambios
+L 0x01E3 espera_un_cambio Espera un cambio
+L 0x0206 acaba_de_leer Para el motor y deja el borde como estaba
+L 0x021F borra_la_memoria Si la cinta falla: lo pone todo a cero y arranca de nuevo
+D 0x021E 0x021F relleno_021E Relleno entre rutinas
+D 0x0238 0x0239 suelto_0238 Un byte que nadie usa

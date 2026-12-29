@@ -1,0 +1,63 @@
+0580 las marcas de lo que cambia
+0900 el fondo y lo de delante, letra a letra
+0c80 el fondo
+1000 el fondo ya mezclado
+1e8c las letras de las dos pantallas
+2000 los bytes girados
+32e4 la lista de figuras
+6e7f el camino
+6ed9 el camino del fondo
+6f06 los interruptores
+6f30 lo que hay en cada pantalla
+7046 las puertas
+707b cuantas fichas de enemigos hay
+71c7 la ficha de Lorna
+71c9 la columna de Lorna
+71ca la altura de Lorna
+71cb la pantalla de Lorna
+71cc si mira a la izquierda
+71ce la figura de Lorna
+7204 las fichas que no se mueven de sitio
+7326 la altura del suelo
+7327 si se ha rescatado al robot
+7328 si no se pasa por la derecha
+7329 si no se pasa por la izquierda
+732a si hay que saltarse la marca
+732b si se acaba de cruzar una puerta
+732c si no hace caso al disparo
+7334 de donde sale el disparo enemigo
+7336 en que pantalla sale
+7337 hacia donde va
+733a la columna de la camara
+733b la pantalla de la camara
+733c donde empieza la ventana en el bufer
+733e donde empieza la ventana en las letras
+7342 donde empieza el fondo
+7344 la pantalla que se trae
+7345 la ultima pantalla que se trajo
+73de la lista de enemigos
+73ef la espera entre enemigos
+79a7 los cuadros que hay que esperar
+79a8 la cuenta de cuadros
+8383 el sonido que suena
+8384 el sonido que se pide
+8385 por donde va el sonido
+92c6 la puerta que se cruza
+c300 la fase
+c301 si las vidas son infinitas
+c302 la energia
+c303 la energia que ensenia el panel
+c304 los disparos que quedan
+c305 los disparos que ensenia el panel
+c306 las vidas
+c307 las vidas que ensenia el panel
+c308 si se sigue la misma partida
+c35f si se pulsa arriba
+c360 si se pulsa abajo
+c361 si se pulsa izquierda
+c362 si se pulsa derecha
+c363 si se pulsa disparo
+c364 si se pulsa pausa
+c367 si se juega con el joystick
+c368 las teclas del juego
+c372 la tecla de pausa

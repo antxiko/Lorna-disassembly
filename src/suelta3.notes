@@ -1,0 +1,28 @@
+# Generado por tools/anota.py a partir de src/suelta3.mano. No se edita.
+L 0x8551 suelta_y_ensenia_el_titulo Suelta y ensenia el titulo
+L 0x8557 descomprime De atras adelante: seguidos, repetidos o parejas
+C 0x8551 de atras adelante
+C 0x855d lee el byte que toca
+C 0x8560 si: adelante, a 0x857B
+C 0x8565 si: adelante, a 0x8573: 0 vueltas
+C 0x856b lee el byte que toca
+C 0x856c lo guarda donde apunta DE
+C 0x856e repite desde 0x856C, B vueltas
+C 0x8571 atras, a 0x855D
+C 0x8575 0 vueltas
+C 0x8579 atras, a 0x855D
+C 0x857c lee el byte que toca
+C 0x857d mira si A es cero
+C 0x857e sale de descomprime si es cero
+C 0x8582 lee el byte que toca
+C 0x8583 lo guarda donde apunta DE
+C 0x8586 lee el byte que toca
+C 0x8587 lo guarda donde apunta DE
+C 0x8589 HL al byte siguiente, para la proxima
+C 0x858a repite desde 0x8582, B vueltas
+C 0x858e atras, a 0x855D
+L 0x855d descomprime_1
+L 0x856c descomprime_2
+L 0x8573 descomprime_3
+L 0x857b descomprime_4
+L 0x8582 descomprime_5

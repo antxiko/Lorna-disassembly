@@ -1,0 +1,65 @@
+0300 lo que hay en cada fila
+0420 el mapa de choques fino
+058c el mapa de choques reducido
+14c8 el bufer de puntos
+1800 los bytes girados
+1900 la lista de figuras
+6d6c a que distancia toca lo siguiente
+6d6e por donde va el guion
+6dc1 por donde va el recorrido
+6eef las filas que se ven
+6ef1 cuantas filas se han pasado
+6ef2 cuanto mide la fila nueva
+78a1 la ficha de la moto
+78a3 donde esta la moto
+78a4 la altura de la moto
+78a5 lo que se ha avanzado
+78a7 los puntos sueltos de la moto
+78a8 el dibujo de la moto
+7905 las recogidas
+7941 los enemigos
+7991 si se ha llegado al final
+7992 un numero al azar
+7993 otro numero al azar
+7994 que recogida toca
+7995 el segundo dato del guion
+7996 que enemigos tocan
+799a cuantos disparos enemigos hay
+799b donde se apunta el siguiente
+799d los disparos enemigos
+79a5 la espera despues de un choque
+79a6 la espera de la moto nueva
+79a7 la espera entre disparos
+79a8 lo que avanza el disparo
+79aa las animaciones
+79d0 el numero de fase del letrero
+7f4c que suelo toca
+803c donde empieza la fila en la lista
+803e por donde va la altura de cada fila
+804c por donde va el estrechamiento
+80a8 los cuadros que hay que esperar
+80a9 la cuenta de cuadros
+8a1c si el punto parpadea
+8a1d donde esta el punto
+8a1f que punto es
+8a41 el sonido que suena
+8a42 el sonido que se pide
+8a43 por donde va el sonido
+c300 la fase
+c301 si las vidas son infinitas
+c302 la energia
+c303 la energia que ensenia el panel
+c304 los disparos que quedan
+c305 los disparos que ensenia el panel
+c306 las vidas
+c307 las vidas que ensenia el panel
+c308 si se sigue la misma partida
+c35f si se pulsa arriba
+c360 si se pulsa abajo
+c361 si se pulsa izquierda
+c362 si se pulsa derecha
+c363 si se pulsa disparo
+c364 si se pulsa pausa
+c367 si se juega con el joystick
+c368 las teclas del juego
+c372 la tecla de pausa

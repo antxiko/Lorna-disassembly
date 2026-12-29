@@ -1,0 +1,291 @@
+# Lorna, fase5: lo escrito a mano (work/notas.txt y work/gen.py)
+L 0x1CE4 empieza Lo que solo se hace una vez al leer la cinta
+L 0x1D26 prepara_los_dibujos Las figuras, con su direccion definitiva y vueltas del reves
+L 0x1D6B da_la_vuelta_a_una_figura Con la tabla de bytes girados
+L 0x1DB2 ensenia_el_marcador Puntos y colores, con las repeticiones apretadas
+L 0x7484 empieza_una_partida El letrero de la fase y las cuatro teclas de las vidas infinitas
+L 0x74A5 espera_a_que_dispares Y mira si se aprietan A, B, H e I
+L 0x74C6 vuelve_de_la_fase Si se ha rescatado al robot, el final
+L 0x74EB pasa_a_la_fase_3 Lee la cinta
+L 0x750F espera Espera
+L 0x7521 espera_mucho Espera mucho
+L 0x7527 vuelta_del_juego Pausa, teclas, fichas y pantalla
+L 0x7541 pausa Pausa
+L 0x7575 una_imagen Una imagen
+L 0x75BF prepara_la_fase Vidas, energia, disparos, y las seis luces apagadas
+L 0x7625 monta_una_pantalla Veintiocho piezas, y que se puede pisar; hay sitio para dos
+L 0x76BA monta_el_fondo A la mitad de velocidad que lo de delante
+L 0x76E5 pone_las_letras_de_las_piezas Pone las letras de las piezas
+L 0x771F borra_lo_marcado Borra lo marcado
+L 0x7788 pone_una_letra_y_su_marca Pone una letra y su marca
+L 0x77A6 marca_lo_que_asoma_por_la_derecha Marca lo que asoma por la derecha
+L 0x77ED marca_lo_que_asoma_por_la_izquierda Marca lo que asoma por la izquierda
+L 0x7834 pinta_lo_que_se_ve El fondo y lo de delante
+L 0x784B pinta_letras_del_fondo Pinta letras del fondo
+L 0x78C1 siguiente_fila_de_letras Siguiente fila de letras
+L 0x78CF corre_el_fondo_medio_paso_a_la_izquierda Corre el fondo medio paso a la izquierda
+L 0x7930 corre_el_fondo_medio_paso_a_la_derecha Corre el fondo medio paso a la derecha
+L 0x7991 interrupcion Solo cuenta cuadros
+L 0x79A9 numero_al_azar Numero al azar
+L 0x79BC lee_las_teclas Y si se aprietan dos contrarias, ninguna
+L 0x7A3E sube_la_pantalla Del bufer a la VRAM
+L 0x7A59 sube_unas_columnas Sube unas columnas
+L 0x7B0C pinta_una_figura Con su mascara, y recortada
+L 0x7CA9 pinta_una_figura_corrida Pinta una figura corrida
+L 0x7ED6 pinta_una_figura_del_reves Pinta una figura del reves
+L 0x7F8B cuenta_las_filas_que_se_ven Cuenta las filas que se ven
+L 0x7FA7 quita_las_marcas Quita las marcas
+L 0x804A cuenta_las_vidas De una en una
+L 0x80CA mueve_la_barra_de_los_disparos Mueve la barra de los disparos
+L 0x80FC pinta_un_cargador Pinta un cargador
+L 0x822B cortina_que_se_cierra Cortina que se cierra
+L 0x828B deshace_la_pantalla A puntos sueltos, al azar
+L 0x82CC quita_puntos_al_azar Quita puntos al azar
+L 0x82DF cortina_que_se_abre Cortina que se abre
+L 0x8326 tabla_de_bytes_girados 256, en 0x4300
+L 0x8362 pide_un_sonido Si no suena otro de mas prisa
+L 0x8388 toca_los_sonidos Toca los sonidos
+L 0x8476 de_pie Mira el suelo y las teclas
+L 0x8515 mira_si_salta Mira si salta
+L 0x857F anda_a_la_derecha Anda a la derecha
+L 0x85BE anda_a_la_izquierda Anda a la izquierda
+L 0x85FA mira_si_golpea Mira si golpea
+L 0x8601 vuelve_a_estar_de_pie Vuelve a estar de pie
+L 0x8618 muere Con su animacion
+L 0x862D muerta Una vida menos, y sigue una pantalla antes
+L 0x8643 empieza_otra_vez_en_la_pantalla En el lado donde haya suelo
+L 0x86A9 coloca_a_lorna Y trae las dos pantallas
+L 0x874A se_da_la_vuelta Se da la vuelta
+L 0x876C hace_caso_al_salto Hace caso al salto
+L 0x8771 media_vuelta Media vuelta
+L 0x8796 acaba_la_vuelta Acaba la vuelta
+L 0x87B5 empieza_a_disparar Gasta una bala
+L 0x87DB dispara Dispara
+L 0x87F5 empieza_un_golpe Empieza un golpe
+L 0x8810 da_un_golpe Da un golpe
+L 0x882E empieza_a_dar_golpes_seguidos Empieza a dar golpes seguidos
+L 0x884B quieta_con_el_disparo Quieta con el disparo
+L 0x8850 da_golpes_seguidos Da golpes seguidos
+L 0x8888 empieza_una_voltereta Empieza una voltereta
+L 0x889E patada_en_voltereta Patada en voltereta
+L 0x891A salta_a_la_derecha Salta a la derecha
+L 0x896A salta_a_la_izquierda Salta a la izquierda
+L 0x89B8 paso_del_salto De una lista
+L 0x8A00 empieza_a_caer Empieza a caer
+L 0x8A10 cae Cae
+L 0x8A46 pisa_el_suelo Pisa el suelo
+L 0x8A73 mira_si_le_dan De pie
+L 0x8A8E mira_si_le_dan_aqui Mira si le dan aqui
+L 0x8AAE le_dan Se echa atras y pierde energia
+L 0x8AD7 retrocede_a_la_izquierda Retrocede a la izquierda
+L 0x8AE8 retrocede_a_la_derecha Retrocede a la derecha
+L 0x8AED pierde_energia Pierde energia
+L 0x8B15 aparece_la_piedra Por un lado, botando
+L 0x8B7A rueda_la_piedra Rueda la piedra
+L 0x8B9B bota_la_piedra Bota la piedra
+L 0x8C44 interruptor_que_espera Lorna, justo delante
+L 0x8C98 enciende_una_luz Abajo, en el panel
+L 0x8CC2 interruptor_encendido Interruptor encendido
+L 0x8CC5 paso_con_caida Su velocidad y su gravedad, en treintaidosavos
+L 0x8D6C sigue_en_otra_pantalla Si se pasa de columna
+L 0x8D84 columna_en_la_ventana Columna en la ventana
+L 0x8DAF no_deja_pasar_del_borde Donde la pantalla es la primera o la ultima
+L 0x8DF0 mueve_la_camara Y si hace falta trae la pantalla siguiente
+L 0x9005 donde_empieza_la_ventana Donde empieza la ventana
+L 0x9061 marca_todo Marca todo
+L 0x9078 quita_los_de_una_pantalla Quita los de una pantalla
+L 0x90CF trae_los_de_una_pantalla Enemigos, puertas, interruptores, el guardian y el robot
+L 0x911A monta_lo_de_la_pantalla Una lista de clases y datos
+L 0x9150 monta_un_enemigo Monta un enemigo
+L 0x9169 monta_una_puerta Donde esta y adonde lleva
+L 0x9199 monta_un_interruptor Si no se ha tocado ya
+L 0x91E7 monta_al_guardian Aguanta doce golpes
+L 0x9220 monta_al_robot El que hay que rescatar
+L 0x924A busca_su_lista Busca su lista
+L 0x9259 no_hace_nada No hace nada
+L 0x925B puerta_cerrada Puerta cerrada
+L 0x927F puerta_delante Se cruza con el disparo, quieta
+L 0x92C7 cruza_una_puerta Y aparece en otra pantalla
+L 0x9304 enemigo_guardado Busca cual toca y le pone su rutina
+L 0x9325 pone_su_rutina Pone su rutina
+L 0x9356 enemigo_que_se_guarda Enemigo que se guarda
+L 0x936F enemigo_que_explota Enemigo que explota
+L 0x939F suelo_que_cae Suelo que cae
+L 0x93B2 vuelve_a_su_dibujo Vuelve a su dibujo
+L 0x93C0 suelo_caido Suelo caido
+L 0x93C2 aparece_el_que_dispara Aparece el que dispara
+L 0x9422 el_que_dispara El que dispara
+L 0x94DD espera_con_las_piernas_abiertas Espera con las piernas abiertas
+L 0x94F3 disparo_enemigo Disparo enemigo
+L 0x953B aterriza_un_enemigo Aterriza un enemigo
+L 0x957A se_pone_en_guardia Se pone en guardia
+L 0x95C8 embiste_a_la_derecha Embiste a la derecha
+L 0x960E embiste_a_la_izquierda Embiste a la izquierda
+L 0x962A guardian Guardian
+L 0x9651 guardian_ataca Guardian ataca
+L 0x9680 acaba_su_golpe Acaba su golpe
+L 0x96AD guardian_cae Guardian cae
+L 0x96C2 guardian_en_el_suelo Guardian en el suelo
+L 0x96DC guardian_que_parpadea Guardian que parpadea
+L 0x96F4 guardian_tocado Un golpe menos
+L 0x9703 guardian_se_mueve Guardian se mueve
+L 0x9733 robot_que_espera Con las seis luces encendidas y Lorna delante
+L 0x9761 robot_que_despierta Robot que despierta
+L 0x977D robot_rescatado Se acabo la fase
+L 0x978B aparece_el_que_salta Aparece el que salta
+L 0x97FC el_que_salta El que salta
+L 0x98B8 enemigo_que_anda Enemigo que anda
+L 0x98BE anda_un_enemigo Con la camara y su velocidad
+L 0x991A que_toca_un_enemigo Tu golpe, tu disparo o el suelo
+L 0x9921 el_que_te_agarra El que te agarra
+L 0x9973 enemigo_echado_a_la_derecha Enemigo echado a la derecha
+L 0x997D sigue_echado_a_la_derecha Sigue echado a la derecha
+L 0x9980 enemigo_que_cae_al_morir Enemigo que cae al morir
+L 0x99C4 enemigo_echado_a_la_izquierda Enemigo echado a la izquierda
+L 0x99D2 sigue_echado_a_la_izquierda Sigue echado a la izquierda
+L 0x99FA apunta_una_ficha_de_mas Apunta una ficha de mas
+L 0x9A0C saca_una_ficha_de_mas Saca una ficha de mas
+L 0x9A4C busca_sitio_por_la_derecha Busca sitio por la derecha
+L 0x9A88 busca_sitio_por_la_izquierda Busca sitio por la izquierda
+L 0x9AC2 siguiente_dibujo De la lista de su animacion
+L 0x9ADF marca_donde_pega Segun el dibujo
+L 0x9BB1 marca_un_rectangulo Marca un rectangulo
+L 0x9BD4 borra_las_marcas Borra las marcas
+L 0x9BE7 que_hay_en_un_rectangulo Lo menor de lo que haya
+L 0x9C13 rectangulo_en_casillas Recortado a las dos pantallas
+L 0x9C95 resto_de_una_musica De otra version: apunta a sitios donde aqui no hay musica
+C 0x7996 no es la interrupcion del VDP: no hay nada que contar
+C 0x7b2a de medias letras a puntos, para saber cuanto hay que correrla
+C 0x7b2b de medias letras a puntos, para saber cuanto hay que correrla
+C 0x7b2d de medias letras a puntos, para saber cuanto hay que correrla
+C 0x7b2e de medias letras a puntos, para saber cuanto hay que correrla
+C 0x7b2f de medias letras a puntos, para saber cuanto hay que correrla
+C 0x7b4d cada fila de la figura, por ocho lineas
+C 0x7b4e cada fila de la figura, por ocho lineas
+C 0x7b4f cada fila de la figura, por ocho lineas
+C 0x7f9f cuatro bytes por casilla: mascara y puntos, dos y dos
+C 0x7fa0 cuatro bytes por casilla: mascara y puntos, dos y dos
+C 0x806c dieciseis bytes por calavera
+C 0x806d dieciseis bytes por calavera
+C 0x806e dieciseis bytes por calavera
+C 0x806f dieciseis bytes por calavera
+C 0x8103 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8105 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8106 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8107 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8108 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8264 ocho lineas por fila de la pantalla
+C 0x8265 ocho lineas por fila de la pantalla
+C 0x8266 ocho lineas por fila de la pantalla
+C 0x8b8f un impulso al azar, siempre par
+C 0x8bc4 se saldria por arriba: se queda como esta
+C 0x8c78 siete bytes por interruptor: por ocho menos uno
+C 0x8c7a siete bytes por interruptor: por ocho menos uno
+C 0x8cd6 la caida es hacia arriba: no hay tope
+C 0x8cf2 la caida es hacia arriba: no hay tope
+C 0x8d6f no se ha salido por la izquierda
+C 0x8d90 veintiocho columnas por pantalla: por 32 menos por 4
+C 0x8d91 veintiocho columnas por pantalla: por 32 menos por 4
+C 0x8d93 veintiocho columnas por pantalla: por 32 menos por 4
+C 0x8d94 veintiocho columnas por pantalla: por 32 menos por 4
+C 0x8d95 veintiocho columnas por pantalla: por 32 menos por 4
+C 0x8df9 no ha cambiado de pantalla por la izquierda
+C 0x8e5a no ha cambiado de pantalla por la izquierda
+C 0x8e96 la camara va hacia la izquierda
+C 0x911f dos bytes por direccion de la tabla
+C 0x9151 dos bytes por direccion de la tabla
+C 0x91a6 dos bytes por direccion de la tabla
+C 0x91a8 dos bytes por direccion de la tabla
+C 0x98c6 va hacia la derecha: el resto se reparte sin cambiar el signo
+C 0x98ce lo que se ha movido la camara, en puntos
+C 0x98cf lo que se ha movido la camara, en puntos
+C 0x98d3 va hacia la derecha: el resto se reparte sin cambiar el signo
+C 0x9a01 dos bytes por ficha apuntada
+C 0x9aa0 esta fuera de la ventana: vale
+C 0x9c5a asoma por la izquierda: hay que recortarlo
+C 0x7996 no es la interrupcion del VDP: no hay nada que contar
+C 0x7b2a de medias letras a puntos, para saber cuanto hay que correrla
+C 0x7b2b de medias letras a puntos, para saber cuanto hay que correrla
+C 0x7b2d de medias letras a puntos, para saber cuanto hay que correrla
+C 0x7b2e de medias letras a puntos, para saber cuanto hay que correrla
+C 0x7b2f de medias letras a puntos, para saber cuanto hay que correrla
+C 0x7b4d cada fila de la figura, por ocho lineas
+C 0x7b4e cada fila de la figura, por ocho lineas
+C 0x7b4f cada fila de la figura, por ocho lineas
+C 0x7f9f cuatro bytes por casilla: mascara y puntos, dos y dos
+C 0x7fa0 cuatro bytes por casilla: mascara y puntos, dos y dos
+C 0x806c dieciseis bytes por calavera
+C 0x806d dieciseis bytes por calavera
+C 0x806e dieciseis bytes por calavera
+C 0x806f dieciseis bytes por calavera
+C 0x8103 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8105 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8106 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8107 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8108 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8264 ocho lineas por fila de la pantalla
+C 0x8265 ocho lineas por fila de la pantalla
+C 0x8266 ocho lineas por fila de la pantalla
+C 0x8b8f un impulso al azar, siempre par
+C 0x8bc4 se saldria por arriba: se queda como esta
+C 0x8c78 siete bytes por interruptor: por ocho menos uno
+C 0x8c7a siete bytes por interruptor: por ocho menos uno
+C 0x8cd6 la caida es hacia arriba: no hay tope
+C 0x8cf2 la caida es hacia arriba: no hay tope
+C 0x8d6f no se ha salido por la izquierda
+C 0x8d90 veintiocho columnas por pantalla: por 32 menos por 4
+C 0x8d91 veintiocho columnas por pantalla: por 32 menos por 4
+C 0x8d93 veintiocho columnas por pantalla: por 32 menos por 4
+C 0x8d94 veintiocho columnas por pantalla: por 32 menos por 4
+C 0x8d95 veintiocho columnas por pantalla: por 32 menos por 4
+C 0x8df9 no ha cambiado de pantalla por la izquierda
+C 0x8e5a no ha cambiado de pantalla por la izquierda
+C 0x8e96 la camara va hacia la izquierda
+C 0x911f dos bytes por direccion de la tabla
+C 0x9151 dos bytes por direccion de la tabla
+C 0x91a6 dos bytes por direccion de la tabla
+C 0x91a8 dos bytes por direccion de la tabla
+C 0x98c6 va hacia la derecha: el resto se reparte sin cambiar el signo
+C 0x98ce lo que se ha movido la camara, en puntos
+C 0x98cf lo que se ha movido la camara, en puntos
+C 0x98d3 va hacia la derecha: el resto se reparte sin cambiar el signo
+C 0x9a01 dos bytes por ficha apuntada
+C 0x9aa0 esta fuera de la ventana: vale
+C 0x9c5a asoma por la izquierda: hay que recortarlo
+D 0x1DA2 0x1DB2 mitades_giradas Los dieciseis valores de medio byte, del reves
+D 0x1DFB 0x2500 marcador_apretado Puntos y colores, con cuenta los que se repiten; luego es bufer
+D 0x2500 0x2600 colores_de_las_letras El byte de color del MSX
+D 0x2600 0x2CC0 letras_del_decorado De ocho bytes
+D 0x2CC0 0x2FF0 piezas De cuatro por cuatro letras
+D 0x2FF0 0x32E4 pantallas_distintas De veintiocho piezas
+D 0x32E4 0x34E4 lista_de_figuras Filas, ancho y donde esta cada una
+D 0x34E4 0x6E7F figuras Mascara y puntos, dos bytes por casilla
+D 0x6E7F 0x6ED9 camino Que pantalla toca en cada sitio
+D 0x6ED9 0x6F06 camino_del_fondo Camino del fondo
+D 0x6F06 0x6F30 interruptores Seis: si se ha tocado, su figura y su sitio en el panel
+D 0x6F30 0x7046 lo_que_hay_en_cada_pantalla Clase y datos; FF separa, y FE es el final
+D 0x7046 0x707B puertas A que columna y a que pantalla lleva cada una
+D 0x707B 0x71C7 fichas_de_los_enemigos Fichas de los enemigos
+D 0x71C7 0x7204 ficha_de_lorna Y lo suyo
+D 0x7204 0x7308 fichas_que_no_se_mueven_de_sitio Fichas que no se mueven de sitio
+D 0x7308 0x7326 plantillas Lo que se copia en cada ficha
+D 0x7326 0x7346 estado_de_la_fase La camara, las luces y lo que se ha movido
+D 0x7346 0x73DE animaciones Que figura toca en cada paso; FF, y por cual sigue. Y los saltos
+D 0x73DE 0x73F0 lista_de_enemigos Lista de enemigos
+D 0x73F0 0x7484 textos_de_la_fase Y los del final
+D 0x79A7 0x79A9 cuenta_de_cuadros Cuenta de cuadros
+D 0x8042 0x804A mascaras_de_borde Mascaras de borde
+D 0x808A 0x80CA calaveras_de_las_vidas Cuatro dibujos
+D 0x813B 0x822B cargadores Los dibujos de la barra
+D 0x8383 0x8388 sonido_en_curso Sonido en curso
+D 0x83AA 0x8476 sonidos La voz y la partitura
+D 0x857C 0x857F suelto_857C 3 bytes que nadie usa
+D 0x8D9C 0x8DAF trozo_8D9C Un trozo de programa que nadie ejecuta
+D 0x9136 0x9150 que_monta_cada_clase Trece
+D 0x92C6 0x92C7 puerta_que_se_cruza Puerta que se cruza
+D 0x9344 0x9356 rutina_de_cada_enemigo Nueve
+D 0x9392 0x939F trozo_9392 Un trozo de programa que nadie ejecuta
+D 0x99B6 0x99C4 como_sigue_cada_enemigo Como sigue cada enemigo
+D 0x9A36 0x9A4C fichas_de_mas Fichas de mas
+D 0x9B33 0x9BB1 donde_pega_cada_figura Figura, marca, medidas y sitio
+D 0x9CBC 0x9CE4 trozo_9CBC Un trozo de programa que nadie ejecuta

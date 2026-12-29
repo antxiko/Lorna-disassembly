@@ -1,0 +1,18 @@
+0x0F26  # ret del menu, con su direccion en la pila
+0x8092  # la interrupcion
+0x8171  # entera, y nadie apunta aqui a la vista
+0x8B5D  # entera, y nadie apunta aqui a la vista
+0x8BA2  # estado siguiente, lo apunta 0x8D40
+0x8D13  # estado siguiente, lo apunta 0x8CED
+0x8D85  # entera, y nadie apunta aqui a la vista
+0x8F23  # lo que monta una clase, tabla 0x8F1D
+0x8F27  # lo que monta una clase, tabla 0x8F1D
+0x8F2B  # lo que monta una clase, tabla 0x8F1D
+0x8F3D  # estado siguiente, lo apunta 0x8D77
+0x8F8D  # estado siguiente, lo apunta 0x8F43
+0x9036  # estado siguiente, lo apunta 0x8FED
+0x9052  # estado siguiente, lo apunta 0x8D66
+0x90D5  # estado siguiente, lo apunta 0x906F
+0x919B  # estado siguiente, lo apunta 0x9170
+0x9243  # entera, y nadie apunta aqui a la vista
+0x9822  # entera, y nadie apunta aqui a la vista

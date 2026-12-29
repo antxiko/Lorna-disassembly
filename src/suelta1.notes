@@ -1,0 +1,28 @@
+# Generado por tools/anota.py a partir de src/suelta1.mano. No se edita.
+L 0x83F9 suelta_y_ensenia_el_anuncio El de la FAD
+L 0x83FF descomprime De atras adelante: seguidos, repetidos o parejas
+C 0x83f9 de atras adelante
+C 0x8405 lee el byte que toca
+C 0x8408 si: adelante, a 0x8423
+C 0x840d si: adelante, a 0x841B: 0 vueltas
+C 0x8413 lee el byte que toca
+C 0x8414 lo guarda donde apunta DE
+C 0x8416 repite desde 0x8414, B vueltas
+C 0x8419 atras, a 0x8405
+C 0x841d 0 vueltas
+C 0x8421 atras, a 0x8405
+C 0x8424 lee el byte que toca
+C 0x8425 mira si A es cero
+C 0x8426 sale de descomprime si es cero
+C 0x842a lee el byte que toca
+C 0x842b lo guarda donde apunta DE
+C 0x842e lee el byte que toca
+C 0x842f lo guarda donde apunta DE
+C 0x8431 HL al byte siguiente, para la proxima
+C 0x8432 repite desde 0x842A, B vueltas
+C 0x8436 atras, a 0x8405
+L 0x8405 descomprime_1
+L 0x8414 descomprime_2
+L 0x841b descomprime_3
+L 0x8423 descomprime_4
+L 0x842a descomprime_5

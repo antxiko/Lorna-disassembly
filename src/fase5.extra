@@ -1,0 +1,49 @@
+C 0x7996 no es la interrupcion del VDP: no hay nada que contar
+C 0x7b2a de medias letras a puntos, para saber cuanto hay que correrla
+C 0x7b2b de medias letras a puntos, para saber cuanto hay que correrla
+C 0x7b2d de medias letras a puntos, para saber cuanto hay que correrla
+C 0x7b2e de medias letras a puntos, para saber cuanto hay que correrla
+C 0x7b2f de medias letras a puntos, para saber cuanto hay que correrla
+C 0x7b4d cada fila de la figura, por ocho lineas
+C 0x7b4e cada fila de la figura, por ocho lineas
+C 0x7b4f cada fila de la figura, por ocho lineas
+C 0x7f9f cuatro bytes por casilla: mascara y puntos, dos y dos
+C 0x7fa0 cuatro bytes por casilla: mascara y puntos, dos y dos
+C 0x806c dieciseis bytes por calavera
+C 0x806d dieciseis bytes por calavera
+C 0x806e dieciseis bytes por calavera
+C 0x806f dieciseis bytes por calavera
+C 0x8103 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8105 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8106 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8107 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8108 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8264 ocho lineas por fila de la pantalla
+C 0x8265 ocho lineas por fila de la pantalla
+C 0x8266 ocho lineas por fila de la pantalla
+C 0x8b8f un impulso al azar, siempre par
+C 0x8bc4 se saldria por arriba: se queda como esta
+C 0x8c78 siete bytes por interruptor: por ocho menos uno
+C 0x8c7a siete bytes por interruptor: por ocho menos uno
+C 0x8cd6 la caida es hacia arriba: no hay tope
+C 0x8cf2 la caida es hacia arriba: no hay tope
+C 0x8d6f no se ha salido por la izquierda
+C 0x8d90 veintiocho columnas por pantalla: por 32 menos por 4
+C 0x8d91 veintiocho columnas por pantalla: por 32 menos por 4
+C 0x8d93 veintiocho columnas por pantalla: por 32 menos por 4
+C 0x8d94 veintiocho columnas por pantalla: por 32 menos por 4
+C 0x8d95 veintiocho columnas por pantalla: por 32 menos por 4
+C 0x8df9 no ha cambiado de pantalla por la izquierda
+C 0x8e5a no ha cambiado de pantalla por la izquierda
+C 0x8e96 la camara va hacia la izquierda
+C 0x911f dos bytes por direccion de la tabla
+C 0x9151 dos bytes por direccion de la tabla
+C 0x91a6 dos bytes por direccion de la tabla
+C 0x91a8 dos bytes por direccion de la tabla
+C 0x98c6 va hacia la derecha: el resto se reparte sin cambiar el signo
+C 0x98ce lo que se ha movido la camara, en puntos
+C 0x98cf lo que se ha movido la camara, en puntos
+C 0x98d3 va hacia la derecha: el resto se reparte sin cambiar el signo
+C 0x9a01 dos bytes por ficha apuntada
+C 0x9aa0 esta fuera de la ventana: vale
+C 0x9c5a asoma por la izquierda: hay que recortarlo

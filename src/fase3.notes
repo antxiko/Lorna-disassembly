@@ -1,0 +1,4045 @@
+# Generado por tools/anota.py a partir de src/fase3.mano. No se edita.
+L 0x0F26 empieza Lo que solo se hace una vez al leer la cinta
+L 0x0F70 prepara_los_dibujos Las figuras, con su direccion definitiva y vueltas del reves
+L 0x0FDB da_la_vuelta_a_una_figura Con la tabla de bytes girados
+L 0x1014 ensenia_el_marcador Puntos y colores, con las repeticiones apretadas
+L 0x7B2E empieza_una_partida El letrero de la fase y las cuatro teclas de las vidas infinitas
+L 0x7B57 espera_a_que_dispares Y mira si se aprietan A, B, H e I
+L 0x7B6C juega_la_fase Juega la fase
+L 0x7B9E vuelve_a_la_fase_3_o_no Pregunta si se quiere
+L 0x7BC7 fase_acabada Letrero, clave y a la siguiente
+L 0x7BFC pasa_a_la_fase_5 Lee la cinta
+L 0x7C4F espera Espera
+L 0x7C61 empieza_la_fase Empieza la fase
+L 0x7C6E vuelta_del_juego Pausa, teclas, bosque, fichas y pantalla
+L 0x7C88 pausa Pausa
+L 0x7CB9 una_imagen Una imagen
+L 0x7D12 prepara_la_fase Vidas, energia, disparos y el recorrido de la que toca
+L 0x7D40 prepara_la_fase_2 Prepara la fase 2
+L 0x7D4C prepara_el_recorrido Las doce primeras filas de arboles
+L 0x7DA6 avanza_una_fila Y mete la siguiente al fondo
+L 0x7DFD pinta_el_suelo_y_el_cielo Tres dibujos que se turnan
+L 0x7F4D pinta_el_bosque De lo mas lejano a lo mas cercano, con las fichas entre medias
+L 0x801A pinta_lo_apilado Arboles y fichas, cada uno con su tamanio
+L 0x805A apunta_una_figura_a_su_distancia En la lista de su fila
+L 0x8092 interrupcion Solo cuenta cuadros
+L 0x80AA numero_al_azar Numero al azar
+L 0x80BD vacia_las_listas Vacia las listas
+L 0x8128 sube_la_pantalla Del bufer a la VRAM
+L 0x8139 sube_unas_columnas Sube unas columnas
+L 0x8171 sube_un_tercio_de_colores Sube un tercio de colores
+L 0x81CA pinta_una_figura_con_mascara Pinta una figura con mascara
+L 0x834A pinta_un_arbol Pinta un arbol
+L 0x84D8 pinta_una_figura_del_reves Pinta una figura del reves
+L 0x8644 donde_cae_en_el_bufer Donde cae en el bufer
+L 0x869D recorta_por_arriba Recorta por arriba
+L 0x86BB mueve_la_barra_de_energia Mueve la barra de energia
+L 0x875E cuenta_las_vidas De una en una
+L 0x87DD mueve_la_barra_de_los_disparos Mueve la barra de los disparos
+L 0x8815 pinta_un_cargador Pinta un cargador
+L 0x8943 apaga_la_pantalla Apaga la pantalla
+L 0x8987 pinta_por_donde_vas El punto que parpadea en la linea del panel
+L 0x8A20 pide_un_sonido Si no suena otro de mas prisa
+L 0x8A46 toca_los_sonidos Toca los sonidos
+L 0x8B21 tabla_de_bytes_girados 256, en 0x1800
+L 0x8B5D pinta_la_mirilla_de_la_moto Pinta la mirilla de la moto
+L 0x8BA2 moto_de_lorna Teclas, choques e inercia
+L 0x8C69 empuja_la_moto Suma lo que piden las teclas, con tope
+L 0x8CDE moto_que_explota Moto que explota
+L 0x8CED vuelve_a_estar_de_pie Vuelve a estar de pie
+L 0x8D13 explota_la_moto Una vida menos
+L 0x8D27 muerta Una vida menos, y sigue una pantalla antes
+L 0x8D40 moto_nueva Moto nueva
+L 0x8D47 coloca_a_lorna Y trae las dos pantallas
+L 0x8D85 disparo_guardado Gasta uno de los que quedan
+L 0x8DFB disparo_que_vuela Hacia el fondo
+L 0x8DFC el_que_te_agarra El que te agarra
+L 0x8E16 mueve_una_ficha Con velocidad y resto, en las tres direcciones
+L 0x8EB9 acelera_y_mueve_una_ficha Acelera y mueve una ficha
+L 0x8ED0 lee_el_guion Lo que toca a esta distancia
+L 0x8F23 guion_recogida Guion recogida
+L 0x8F27 guion_segundo_dato Guion segundo dato
+L 0x8F2B guion_enemigo Guion enemigo
+L 0x8F3D recogida_guardada Recogida guardada
+L 0x8F8D recogida_que_se_acerca Recogida que se acerca
+L 0x8FE6 recogida_cogida Una vida, disparos o energia
+L 0x8FED empieza_una_voltereta Empieza una voltereta
+L 0x9036 recogida_que_se_apaga Recogida que se apaga
+L 0x904A recogida_que_se_guarda Recogida que se guarda
+L 0x9052 enemigo_guardado Enemigo guardado
+L 0x90D5 enemigo_que_se_acerca Enemigo que se acerca
+L 0x90EC vuela_el_robot Vuela el robot
+L 0x9134 enemigo_que_dispara Enemigo que dispara
+L 0x9170 enemigo_que_explota Enemigo que explota
+L 0x919B explosion_del_enemigo Explosion del enemigo
+L 0x91B5 aparta_al_enemigo_de_los_arboles Aparta al enemigo de los arboles
+L 0x9243 persigue_a_la_moto Busca su altura y su lado
+L 0x92EC se_aleja_de_la_moto Se aleja de la moto
+L 0x9399 frena_una_ficha Frena una ficha
+L 0x93CE choca_con_los_arboles Y rebota
+L 0x942F inclina_el_dibujo Segun hacia donde va
+L 0x9472 siguiente_dibujo De la lista de su animacion
+L 0x948F monta_el_mapa_de_choques Doce filas de once por cinco
+L 0x94D8 pone_un_arbol_en_el_mapa Pone un arbol en el mapa
+L 0x9504 pone_un_arbol_del_reves Pone un arbol del reves
+L 0x955A reduce_el_mapa De cada casilla, lo peor
+L 0x97BA pone_los_disparos_enemigos Pone los disparos enemigos
+L 0x97DC marca_un_disparo_enemigo Marca un disparo enemigo
+L 0x9822 marca_un_disparo_tuyo Marca un disparo tuyo
+L 0x9874 rellena_un_rectangulo Rellena un rectangulo
+L 0x9886 que_hay_en_un_sitio Cerca de la moto, en fino
+L 0x989E que_hay_en_un_sitio_cercano Que hay en un sitio cercano
+L 0x98EF que_hay_mas_lejos Que hay mas lejos
+L 0x9936 mira_un_rectangulo Mira un rectangulo
+D 0x1004 0x1014 mitades_giradas Mitades giradas
+D 0x105D 0x1900 marcador_apretado Puntos y colores, con cuenta los que se repiten; luego es bufer
+D 0x1900 0x1D45 lista_de_figuras Filas, ancho y donde esta cada una
+D 0x1D45 0x6D6C figuras Lo mismo a varios tamanios, segun lo lejos que este
+D 0x6D6C 0x6D70 guion_en_uso Por que distancia va, y por donde lo lee
+D 0x6D70 0x6DC1 guiones Que enemigo o que recogida sale, y cada cuanto
+D 0x6DC1 0x6DC3 recorrido_en_uso Recorrido en uso
+D 0x6DC3 0x6EEF recorridos Que filas de arboles tocan, en las dos fases
+D 0x6EEF 0x6F83 filas_que_se_ven Doce
+D 0x6F83 0x724C filas_de_arboles Cuantos bytes, donde estan, y que arboles y en que sitio
+D 0x724C 0x78A0 suelo_y_cielo Tres dibujos que se turnan
+D 0x78A0 0x79AA fichas_y_estado La moto, los disparos, los enemigos, las recogidas y la carrera
+D 0x79AA 0x79C8 animaciones Que figura toca en cada paso; FF, y por cual sigue
+D 0x79C8 0x7B2E textos_de_la_fase Y los del final
+D 0x7F4C 0x7F4D relleno_7F4C Relleno entre rutinas
+D 0x803C 0x805A perspectiva Cuanto sube y cuanto se estrecha cada fila
+D 0x80A8 0x80AA suelto_80A8 2 bytes que nadie usa
+D 0x8756 0x875E mascaras_de_borde Mascaras de borde
+D 0x879D 0x87DD calaveras_de_las_vidas Cuatro dibujos
+D 0x8853 0x8943 cargadores Los dibujos de la barra
+D 0x897B 0x8987 trozo_897B Un trozo de programa que nadie ejecuta
+D 0x8A1C 0x8A20 punto_del_panel Punto del panel
+D 0x8A41 0x8A46 sonido_en_curso Sonido en curso
+D 0x8A68 0x8B21 sonidos La voz y la partitura
+D 0x8EEE 0x8EEF suelto_8EEE Un byte que nadie usa
+D 0x8F1D 0x8F23 que_hay_en_el_guion Tres rutinas
+D 0x95CB 0x97BA forma_de_cada_arbol Que casillas ocupa, once por cinco
+D 0x994B 0x9976 trozo_994B Un trozo de programa que nadie ejecuta
+C 0x0f2c sin interrupciones mientras: puntos y colores
+C 0x0f30 puntos y colores, con las repeticiones apretadas
+C 0x0f33 las figuras, con su direccion definitiva y vueltas del reves
+C 0x0f36 los disparos que quedan
+C 0x0f39 los disparos que quedan, a B
+C 0x0f3a x 8: los disparos que quedan
+C 0x0f3b x 8: los disparos que quedan
+C 0x0f3c x 8: los disparos que quedan
+C 0x0f3d guarda los disparos que quedan
+C 0x0f40 los disparos que quedan, a A
+C 0x0f41 los disparos que quedan + 1
+C 0x0f42 guarda los disparos que ensenia el panel
+C 0x0f45 mueve la barra de los disparos
+C 0x0f48 las vidas
+C 0x0f4b guarda las vidas que ensenia el panel
+C 0x0f4e de una en una
+C 0x0f51 la energia
+C 0x0f54 la energia + 1
+C 0x0f55 guarda la energia que ensenia el panel
+C 0x0f58 mueve la barra de energia
+C 0x0f64 espera
+C 0x0f67 espera
+C 0x0f6a espera
+C 0x0f6d el letrero de la fase y las cuatro teclas de las vidas infinitas
+C 0x0f75 sale de prepara_los_dibujos si no es cero
+C 0x0f76 256, en 0x1800
+C 0x0f79 la lista de figuras
+C 0x0f81 HL al byte siguiente de la lista de figuras
+C 0x0f82 HL al byte siguiente de la lista de figuras
+C 0x0f83 E, byte bajo de la lista de figuras
+C 0x0f84 HL al byte siguiente de la lista de figuras
+C 0x0f85 D, byte alto de la lista de figuras
+C 0x0f86 HL pasa a DE: la lista de figuras
+C 0x0f87 HL + BC
+C 0x0f88 HL pasa a DE, y al reves
+C 0x0f89 guarda D en la lista de figuras
+C 0x0f8a HL, al byte de antes de la lista de figuras
+C 0x0f8b guarda E en la lista de figuras
+C 0x0f8c HL al byte siguiente, para la proxima
+C 0x0f8d HL al byte siguiente, para la proxima
+C 0x0f8f no: atras, a 0x0F81
+C 0x0f91 la lista de figuras
+C 0x0f94 200 vueltas
+C 0x0f96 lee la lista de figuras
+C 0x0f97 la lista de figuras: es cero?
+C 0x0f98 si: adelante, a 0x0FBB: la lista de figuras
+C 0x0f9a guarda BC: el bucle lo gasta
+C 0x0f9b C, byte bajo de la lista de figuras
+C 0x0f9c HL al byte siguiente de la lista de figuras
+C 0x0f9d B, byte alto de la lista de figuras
+C 0x0f9e HL al byte siguiente de la lista de figuras
+C 0x0f9f E, byte bajo de la lista de figuras
+C 0x0fa0 HL al byte siguiente de la lista de figuras
+C 0x0fa1 D, byte alto de la lista de figuras
+C 0x0fa2 HL al byte siguiente de la lista de figuras
+C 0x0fa3 guarda HL: el bucle lo gasta
+C 0x0fa4 guarda BC: el bucle lo gasta
+C 0x0fa5 la lista de figuras, a B
+C 0x0fa6 lee el byte que toca
+C 0x0fa7 la lista de figuras: solo los bits de 0x7F
+C 0x0fa9 la lista de figuras: 0x40?
+C 0x0fab no: adelante, a 0x0FB1
+C 0x0fad lee el byte que toca
+C 0x0fae la lista de figuras, con los bits de 6 puestos
+C 0x0fb0 lo guarda donde apunta DE
+C 0x0fb1 DE al byte siguiente, para la proxima
+C 0x0fb2 repite desde 0x0FA6, B vueltas
+C 0x0fb4 BC otra vez, como en 0x0FA4
+C 0x0fb5 repite desde 0x0FA4, B vueltas
+C 0x0fb7 HL otra vez: la lista de figuras
+C 0x0fb8 BC otra vez: la lista de figuras
+C 0x0fb9 repite desde 0x0F96, 200 vueltas
+C 0x0fbb la lista de figuras
+C 0x0fbe 120 vueltas
+C 0x0fc0 lee la lista de figuras
+C 0x0fc1 la lista de figuras: es cero?
+C 0x0fc2 si: adelante, a 0x0FDA: mitades giradas
+C 0x0fc4 guarda BC mientras llama a da_la_vuelta_a_una_figura
+C 0x0fc5 B, de la lista de figuras
+C 0x0fc6 HL al byte siguiente de la lista de figuras
+C 0x0fc7 C, de la lista de figuras
+C 0x0fc8 HL al byte siguiente de la lista de figuras
+C 0x0fc9 E, byte bajo de la lista de figuras
+C 0x0fca HL al byte siguiente de la lista de figuras
+C 0x0fcb D, byte alto de la lista de figuras
+C 0x0fcc HL al byte siguiente de la lista de figuras
+C 0x0fcd guarda HL mientras llama a da_la_vuelta_a_una_figura
+C 0x0fce guarda BC mientras llama a da_la_vuelta_a_una_figura
+C 0x0fcf la lista de figuras, a A
+C 0x0fd0 con la tabla de bytes girados
+C 0x0fd3 BC otra vez, como en 0x0FCE
+C 0x0fd4 repite desde 0x0FCE, B vueltas: con la tabla de bytes girados
+C 0x0fd6 HL otra vez, como en 0x0FCD
+C 0x0fd7 BC otra vez, como en 0x0FC4
+C 0x0fd8 repite desde 0x0FC0, 120 vueltas
+C 0x0fda fin de prepara_los_dibujos
+C 0x0fdb guarda A en el otro juego: mitades giradas
+C 0x0fdc lee el byte que toca
+C 0x0fdd bit 6 de A?
+C 0x0fdf mitades giradas
+C 0x0fe2 no: adelante, a 0x0FE7
+C 0x0fe4 0x100C: a lo que se suma
+C 0x0fe7 A: solo los bits de 7
+C 0x0fea B a cero: solo cuenta C
+C 0x0fec 0x100C: a lo que se suma + BC
+C 0x0fed C, de 0x100C: a lo que se suma
+C 0x0fee lee el byte que toca
+C 0x0fef bit 7 de A?
+C 0x0ff1 no: adelante, a 0x0FF4
+C 0x0ff3 0x100C: a lo que se suma + 1
+C 0x0ff4 A: solo los bits de 0x38
+C 0x0ff6 si: adelante, a 0x0FFC
+C 0x0ffa A, junto con 0x100C: a lo que se suma
+C 0x0ffd lo guarda donde apunta DE
+C 0x0ffe DE al byte siguiente, para la proxima
+C 0x0fff recupera el A guardado
+C 0x1001 no: con la tabla de bytes girados
+C 0x1003 fin de da_la_vuelta_a_una_figura
+C 0x1014 sin interrupciones mientras: puntos y colores
+C 0x101b puntos y colores, con cuenta los que se repiten
+C 0x101e lee puntos y colores, con cuenta los que se repiten
+C 0x101f puntos y colores, con cuenta los que se repiten: 0x24?
+C 0x1021 si: adelante, a 0x1028
+C 0x1023 a la VRAM
+C 0x1025 HL al byte siguiente de puntos y colores
+C 0x1026 atras, a 0x101E: a la VRAM
+C 0x1028 HL al byte siguiente de puntos y colores
+C 0x1029 lee puntos y colores, con cuenta los que se repiten
+C 0x102a HL al byte siguiente de puntos y colores
+C 0x102b puntos y colores, con cuenta los que se repiten: es cero?
+C 0x102c si: adelante, a 0x1038
+C 0x102e puntos y colores, con cuenta los que se repiten, a B
+C 0x102f lee puntos y colores, con cuenta los que se repiten
+C 0x1030 HL al byte siguiente de puntos y colores
+C 0x1031 a la VRAM
+C 0x1034 repite desde 0x1031, B vueltas: a la VRAM
+C 0x1036 atras, a 0x101E: a la VRAM
+C 0x1038 guarda HL: hace falta para otra cosa
+C 0x103f HL otra vez, como en 0x1038
+C 0x1040 lee el byte que toca
+C 0x1041 HL al byte siguiente, para la proxima
+C 0x1042 0x24?
+C 0x1044 si: adelante, a 0x104A
+C 0x1048 adelante, a 0x1051: 8 vueltas
+C 0x104a lee el byte que toca
+C 0x104b HL al byte siguiente, para la proxima
+C 0x104c A es cero?
+C 0x104d sale de ensenia_el_marcador si es cero
+C 0x104f lee el byte que toca
+C 0x1050 HL al byte siguiente, para la proxima
+C 0x1051 8 vueltas
+C 0x1053 a la VRAM
+C 0x1056 repite desde 0x1053, 8 vueltas: a la VRAM
+C 0x1059 no: atras, a 0x1051: 8 vueltas
+C 0x105b atras, a 0x1040
+C 0x7b2e la fase
+C 0x7b31 la fase + 0x30
+C 0x7b33 guarda el numero de fase del letrero
+C 0x7b39 Y los del final
+C 0x7b3f si se sigue la misma partida
+C 0x7b42 si se sigue la misma partida: es cero?
+C 0x7b43 si: adelante, a 0x7B4D: si las vidas son infinitas
+C 0x7b45 espera
+C 0x7b48 espera
+C 0x7b4b juega la fase
+C 0x7b53 A a cero, para si las vidas son infinitas
+C 0x7b54 guarda si las vidas son infinitas
+C 0x7b5f si se pulsa disparo
+C 0x7b62 no: adelante, a 0x7B69: empieza la fase
+C 0x7b64 1, para si las vidas son infinitas
+C 0x7b66 guarda si las vidas son infinitas
+C 0x7b69 1, para si las vidas son infinitas: es cero?
+C 0x7b6a si: Y mira si se aprietan A, B, H e I
+C 0x7b6f empieza la fase
+C 0x7b7b la fase
+C 0x7b7e la fase + 0x30
+C 0x7b80 guarda el numero de fase del letrero
+C 0x7b83 Y los del final
+C 0x7b89 si se ha llegado al final
+C 0x7b8c si se ha llegado al final: es cero?
+C 0x7b8d no: letrero, clave y a la siguiente
+C 0x7b98 espera
+C 0x7b9b espera
+C 0x7b9e A a cero, para si las vidas son infinitas
+C 0x7b9f guarda si las vidas son infinitas
+C 0x7ba2 guarda si se sigue la misma partida
+C 0x7ba5 la fase
+C 0x7ba8 la fase: 1?
+C 0x7baa si: el letrero de la fase y las cuatro teclas de las vidas infinitas
+C 0x7bb6 espera
+C 0x7bbc no: el letrero de la fase y las cuatro teclas de las vidas infinitas
+C 0x7bbf 3, para la fase
+C 0x7bc1 guarda la fase
+C 0x7bc4 el letrero de la fase y las cuatro teclas de las vidas infinitas
+C 0x7bc7 1, para si se sigue la misma partida
+C 0x7bc9 guarda si se sigue la misma partida
+C 0x7bcc la fase
+C 0x7bcf la fase: 4?
+C 0x7bd1 si: lee la cinta
+C 0x7bd3 4, para la fase
+C 0x7bd5 guarda la fase
+C 0x7bde espera
+C 0x7be1 espera
+C 0x7be4 espera
+C 0x7be7 espera
+C 0x7bf3 espera
+C 0x7bf9 el letrero de la fase y las cuatro teclas de las vidas infinitas
+C 0x7c02 espera
+C 0x7c05 espera
+C 0x7c08 espera
+C 0x7c0b espera
+C 0x7c17 espera
+C 0x7c29 no: pregunta si se quiere
+C 0x7c2c los disparos que quedan
+C 0x7c2f entre 8: los disparos que quedan
+C 0x7c31 entre 8: los disparos que quedan
+C 0x7c33 entre 8: los disparos que quedan
+C 0x7c35 guarda los disparos que quedan
+C 0x7c48 guarda IX: se saca mas adelante, en otra parte
+C 0x7c4f A a cero, y sin acarreo
+C 0x7c51 guarda HL: hace falta para otra cosa
+C 0x7c52 guarda HL: hace falta para otra cosa
+C 0x7c53 guarda HL: hace falta para otra cosa
+C 0x7c54 guarda HL: hace falta para otra cosa
+C 0x7c55 HL pasa a HL
+C 0x7c56 y ya esta en HL
+C 0x7c57 HL otra vez, como en 0x7C54
+C 0x7c58 HL otra vez, como en 0x7C53
+C 0x7c59 HL otra vez, como en 0x7C52
+C 0x7c5a HL otra vez, como en 0x7C51
+C 0x7c5b repite desde 0x7C51, B vueltas
+C 0x7c5e no: atras, a 0x7C51
+C 0x7c60 fin de espera
+C 0x7c64 vidas, energia, disparos y el recorrido de la que toca
+C 0x7c67 la rutina: solo cuenta cuadros
+C 0x7c6d vuelven las interrupciones
+C 0x7c6e si se pulsa pausa
+C 0x7c71 si se pulsa pausa: es cero?
+C 0x7c72 si: una imagen
+C 0x7c77 sin interrupciones mientras: si se pulsa arriba
+C 0x7c7b si se pulsa arriba
+C 0x7c7e A a cero, y sin acarreo
+C 0x7c7f lo guarda en si se pulsa arriba
+C 0x7c80 si se pulsa arriba, byte alto, a D
+C 0x7c81 si se pulsa arriba, byte bajo, a E
+C 0x7c82 DE al byte siguiente, para la proxima
+C 0x7c83 5 bytes
+C 0x7c86 copia si se pulsa arriba
+C 0x7c88 la tecla de pausa
+C 0x7c8b la tecla de pausa, byte bajo, a A
+C 0x7c8c que fila del teclado
+C 0x7c8e A: solo los bits de 0xF0
+C 0x7c90 A + la tecla de pausa, byte bajo
+C 0x7c91 que fila del teclado
+C 0x7c93 la fila del teclado
+C 0x7c95 A, solo lo comun con la tecla de pausa, byte alto
+C 0x7c96 si: pausa
+C 0x7c98 la tecla de pausa, byte bajo, a A
+C 0x7c99 que fila del teclado
+C 0x7c9b A: solo los bits de 0xF0
+C 0x7c9d A + la tecla de pausa, byte bajo
+C 0x7c9e que fila del teclado
+C 0x7ca0 la fila del teclado
+C 0x7ca2 A, solo lo comun con la tecla de pausa, byte alto
+C 0x7ca3 no: atras, a 0x7C98: que fila del teclado
+C 0x7ca5 la tecla de pausa, byte bajo, a A
+C 0x7ca6 que fila del teclado
+C 0x7ca8 A: solo los bits de 0xF0
+C 0x7caa A + la tecla de pausa, byte bajo
+C 0x7cab que fila del teclado
+C 0x7cad la fila del teclado
+C 0x7caf A, solo lo comun con la tecla de pausa, byte alto
+C 0x7cb0 si: atras, a 0x7CA5: que fila del teclado
+C 0x7cb2 la rutina: solo cuenta cuadros
+C 0x7cb8 vuelven las interrupciones
+C 0x7cb9 doce filas de once por cinco
+C 0x7cbc pone los disparos enemigos
+C 0x7cbf vacia las listas
+C 0x7cc2 Y mete la siguiente al fondo
+C 0x7cc5 si las vidas son infinitas
+C 0x7cc8 si las vidas son infinitas: es cero?
+C 0x7cc9 no: adelante, a 0x7CD0: si se ha llegado al final
+C 0x7ccb las vidas
+C 0x7cce las vidas: es cero?
+C 0x7ccf sale de una_imagen si es cero: las vidas
+C 0x7cd0 si se ha llegado al final
+C 0x7cd3 si se ha llegado al final: es cero?
+C 0x7cd4 si: adelante, a 0x7CDA: los cuadros que hay que esperar
+C 0x7cd6 apaga la pantalla
+C 0x7cd9 fin de una_imagen
+C 0x7cda vuelven las interrupciones
+C 0x7cdb los cuadros que hay que esperar
+C 0x7cde los cuadros que hay que esperar: es cero?
+C 0x7cdf no: atras, a 0x7CDA: los cuadros que hay que esperar
+C 0x7ce1 0, para los cuadros que hay que esperar
+C 0x7ce3 guarda los cuadros que hay que esperar
+C 0x7ce6 la cuenta de cuadros
+C 0x7ce9 la cuenta de cuadros + 1
+C 0x7cea guarda la cuenta de cuadros
+C 0x7ced la espera entre disparos
+C 0x7cf0 la espera entre disparos - 1
+C 0x7cf2 la espera entre disparos + 0, con el acarreo
+C 0x7cf4 guarda la espera entre disparos
+C 0x7cfa guarda lo que avanza el disparo
+C 0x7cfd toca los sonidos
+C 0x7d00 del bufer a la VRAM
+C 0x7d03 el punto que parpadea en la linea del panel
+C 0x7d06 mueve la barra de energia
+C 0x7d09 de una en una
+C 0x7d0c mueve la barra de los disparos
+C 0x7d0f pausa, teclas, bosque, fichas y pantalla
+C 0x7d12 si se sigue la misma partida
+C 0x7d15 si se sigue la misma partida: es cero?
+C 0x7d16 no: adelante, a 0x7D27: si se ha llegado al final
+C 0x7d18 3, para las vidas
+C 0x7d1a guarda las vidas
+C 0x7d1d 0x40, para los disparos que quedan
+C 0x7d1f guarda los disparos que quedan
+C 0x7d22 0x3F, para la energia
+C 0x7d24 guarda la energia
+C 0x7d27 A a cero, para si se ha llegado al final
+C 0x7d28 guarda si se ha llegado al final
+C 0x7d2b la fase
+C 0x7d2e la fase: 4?
+C 0x7d30 si: prepara la fase 2
+C 0x7d32 que enemigo o que recogida sale, y cada cuanto
+C 0x7d35 guarda por donde va el guion
+C 0x7d38 que filas de arboles tocan, en las dos fases
+C 0x7d3b guarda por donde va el recorrido
+C 0x7d3e las doce primeras filas de arboles
+C 0x7d43 guarda por donde va el guion
+C 0x7d49 guarda por donde va el recorrido
+C 0x7d4f guarda lo que se ha avanzado
+C 0x7d52 guarda a que distancia toca lo siguiente
+C 0x7d58 guarda las filas que se ven
+C 0x7d5c A a cero, para cuantas filas se han pasado
+C 0x7d5d guarda cuantas filas se han pasado
+C 0x7d60 por donde va el recorrido
+C 0x7d63 lee por donde va el recorrido
+C 0x7d64 HL al byte siguiente de por donde va el recorrido
+C 0x7d65 guarda HL: el bucle lo gasta
+C 0x7d66 por donde va el recorrido, a C
+C 0x7d67 por donde va el recorrido + por donde va el recorrido
+C 0x7d68 por donde va el recorrido + por donde + por donde va el recorrido
+C 0x7d69 por donde va el recorrido + + por donde va el, a C
+C 0x7d6a B a cero: solo cuenta C
+C 0x7d6c cuantos bytes, donde estan, y que arboles y en que sitio
+C 0x7d6f cuantos bytes + BC
+C 0x7d70 C, de cuantos bytes
+C 0x7d71 HL al byte siguiente de cuantos bytes
+C 0x7d72 lee cuantos bytes, donde estan, y que arboles y en que sitio
+C 0x7d73 HL al byte siguiente de cuantos bytes
+C 0x7d74 H, de cuantos bytes
+C 0x7d75 cuantos bytes, a L
+C 0x7d76 copia BC bytes de HL a DE
+C 0x7d78 HL otra vez: por donde va el recorrido
+C 0x7d79 lee el byte que toca
+C 0x7d7a HL al byte siguiente, para la proxima
+C 0x7d7b guarda por donde va el recorrido
+C 0x7d82 cuantos bytes, donde estan, y que arboles y en que sitio
+C 0x7d85 cuantos bytes + BC
+C 0x7d86 lee cuantos bytes, donde estan, y que arboles y en que sitio
+C 0x7d87 guarda cuanto mide la fila nueva
+C 0x7d8a cuantos bytes, a C
+C 0x7d8b HL al byte siguiente de cuantos bytes
+C 0x7d8c lee cuantos bytes, donde estan, y que arboles y en que sitio
+C 0x7d8d HL al byte siguiente de cuantos bytes
+C 0x7d8e H, de cuantos bytes
+C 0x7d8f cuantos bytes, a L
+C 0x7d90 copia BC bytes de HL a DE
+C 0x7d92 que enemigos tocan
+C 0x7d98 0, en que enemigos tocan
+C 0x7d9a 3 bytes
+C 0x7d9d copia que enemigos tocan
+C 0x7d9f la ficha de la moto
+C 0x7da2 moto nueva
+C 0x7da5 fin de prepara_el_recorrido
+C 0x7da6 tres dibujos que se turnan
+C 0x7da9 de lo mas lejano a lo mas cercano, con las fichas entre medias
+C 0x7dac las filas que se ven
+C 0x7daf lee las filas que se ven
+C 0x7db0 HL al byte siguiente de las filas que se ven
+C 0x7db1 es 0xFF?
+C 0x7db3 no: atras, a 0x7DAF: las filas que se ven
+C 0x7db5 guarda las filas que se ven
+C 0x7db8 lo que se ha avanzado
+C 0x7dbb HL al byte siguiente de lo que se ha avanzado
+C 0x7dbc guarda lo que se ha avanzado
+C 0x7dbf lo que toca a esta distancia
+C 0x7dc2 cuantas filas se han pasado
+C 0x7dc5 cuantas filas se han pasado + 1
+C 0x7dc6 cuantas filas se han pasado: 0x0C?
+C 0x7dc8 no: adelante, a 0x7DF9: cuantas filas se han pasado
+C 0x7dca las filas que se ven
+C 0x7dd0 guarda las filas que se ven
+C 0x7dd4 cuanto mide la fila nueva
+C 0x7dd7 cuanto mide la fila nueva, a C
+C 0x7dd8 0 vueltas
+C 0x7dda copia las filas que se ven
+C 0x7ddc por donde va el recorrido
+C 0x7ddf lee por donde va el recorrido
+C 0x7de0 HL al byte siguiente de por donde va el recorrido
+C 0x7de1 guarda por donde va el recorrido
+C 0x7de4 por donde va el recorrido, a C
+C 0x7de5 por donde va el recorrido + por donde va el recorrido
+C 0x7de6 por donde va el recorrido + por donde + por donde va el recorrido
+C 0x7de7 por donde va el recorrido + + por donde va el, a C
+C 0x7de8 cuantos bytes, donde estan, y que arboles y en que sitio
+C 0x7deb cuantos bytes + BC
+C 0x7dec lee cuantos bytes, donde estan, y que arboles y en que sitio
+C 0x7ded HL al byte siguiente de cuantos bytes
+C 0x7dee cuantos bytes, a C
+C 0x7def guarda cuanto mide la fila nueva
+C 0x7df2 lee cuantos bytes, donde estan, y que arboles y en que sitio
+C 0x7df3 HL al byte siguiente de cuantos bytes
+C 0x7df4 H, de cuantos bytes
+C 0x7df5 cuantos bytes, a L
+C 0x7df6 copia BC bytes de HL a DE
+C 0x7df8 A a cero, para cuantas filas se han pasado
+C 0x7df9 guarda cuantas filas se han pasado
+C 0x7dfc fin de avanza_una_fila
+C 0x7dfd tres dibujos que se turnan
+C 0x7e00 que suelo toca
+C 0x7e03 que suelo toca + 1
+C 0x7e04 que suelo toca: 3?
+C 0x7e06 si: adelante, a 0x7E09: que suelo toca
+C 0x7e08 A a cero, para que suelo toca
+C 0x7e09 guarda que suelo toca
+C 0x7e0c A es cero?
+C 0x7e0d si: adelante, a 0x7E16
+C 0x7e10 540: para sumarlo
+C 0x7e13 tres dibujos que se turnan + 540: para sumarlo
+C 0x7e14 repite desde 0x7E13, B vueltas
+C 0x7e16 guarda HL: hace falta para otra cosa
+C 0x7e17 60: para sumarlo
+C 0x7e1a tres dibujos que se turnan + 60: para sumarlo
+C 0x7e1e cambia al otro juego de registros: el bufer de puntos
+C 0x7e1f HL otra vez: el bufer de puntos
+C 0x7e20 el bufer de puntos
+C 0x7e23 vuelve a los de antes
+C 0x7e28 guarda BC: hace falta para otra cosa
+C 0x7e29 guarda BC: hace falta para otra cosa
+C 0x7e2a guarda HL: hace falta para otra cosa
+C 0x7e2b cambia al otro juego de registros
+C 0x7e2c guarda HL: hace falta para otra cosa
+C 0x7e2d vuelve a los de antes
+C 0x7e2f guarda A en el otro juego
+C 0x7e30 copia un byte al bufer de puntos
+C 0x7e32 copia un byte al bufer de puntos
+C 0x7e34 copia un byte al bufer de puntos
+C 0x7e36 copia un byte al bufer de puntos
+C 0x7e38 copia un byte al bufer de puntos
+C 0x7e3a copia un byte al bufer de puntos
+C 0x7e3c copia un byte al bufer de puntos
+C 0x7e3e copia un byte al bufer de puntos
+C 0x7e40 copia un byte al bufer de puntos
+C 0x7e42 copia un byte al bufer de puntos
+C 0x7e44 copia un byte al bufer de puntos
+C 0x7e46 copia un byte al bufer de puntos
+C 0x7e48 copia un byte al bufer de puntos
+C 0x7e4a copia un byte al bufer de puntos
+C 0x7e4c copia un byte al bufer de puntos
+C 0x7e4e copia un byte al bufer de puntos
+C 0x7e50 copia un byte al bufer de puntos
+C 0x7e52 copia un byte al bufer de puntos
+C 0x7e54 copia un byte al bufer de puntos
+C 0x7e56 copia un byte al bufer de puntos
+C 0x7e58 copia un byte al bufer de puntos
+C 0x7e5a copia un byte al bufer de puntos
+C 0x7e5c copia un byte al bufer de puntos
+C 0x7e5e copia un byte al bufer de puntos
+C 0x7e60 copia un byte al bufer de puntos
+C 0x7e62 copia un byte al bufer de puntos
+C 0x7e64 copia un byte al bufer de puntos
+C 0x7e66 copia un byte al bufer de puntos
+C 0x7e68 copia un byte al bufer de puntos
+C 0x7e6a copia un byte al bufer de puntos
+C 0x7e6c copia un byte al bufer de puntos
+C 0x7e6e copia un byte al bufer de puntos
+C 0x7e70 copia un byte al bufer de puntos
+C 0x7e72 copia un byte al bufer de puntos
+C 0x7e74 copia un byte al bufer de puntos
+C 0x7e76 copia un byte al bufer de puntos
+C 0x7e78 copia un byte al bufer de puntos
+C 0x7e7a copia un byte al bufer de puntos
+C 0x7e7c copia un byte al bufer de puntos
+C 0x7e7e copia un byte al bufer de puntos
+C 0x7e82 lo guarda donde apunta DE
+C 0x7e83 DE al byte siguiente, que es el que toca
+C 0x7e84 lo guarda donde apunta DE
+C 0x7e85 DE al byte siguiente, que es el que toca
+C 0x7e86 lo guarda donde apunta DE
+C 0x7e87 DE al byte siguiente, que es el que toca
+C 0x7e88 lo guarda donde apunta DE
+C 0x7e89 DE al byte siguiente, que es el que toca
+C 0x7e8a lo guarda donde apunta DE
+C 0x7e8b DE al byte siguiente, que es el que toca
+C 0x7e8c lo guarda donde apunta DE
+C 0x7e8d DE al byte siguiente, que es el que toca
+C 0x7e8e lo guarda donde apunta DE
+C 0x7e8f DE al byte siguiente, que es el que toca
+C 0x7e90 lo guarda donde apunta DE
+C 0x7e91 DE al byte siguiente, que es el que toca
+C 0x7e92 lo guarda donde apunta DE
+C 0x7e93 DE al byte siguiente, que es el que toca
+C 0x7e94 lo guarda donde apunta DE
+C 0x7e95 DE al byte siguiente, que es el que toca
+C 0x7e96 lo guarda donde apunta DE
+C 0x7e97 DE al byte siguiente, que es el que toca
+C 0x7e98 lo guarda donde apunta DE
+C 0x7e99 DE al byte siguiente, que es el que toca
+C 0x7e9a lo guarda donde apunta DE
+C 0x7e9b DE al byte siguiente, que es el que toca
+C 0x7e9c lo guarda donde apunta DE
+C 0x7e9d DE al byte siguiente, que es el que toca
+C 0x7e9e lo guarda donde apunta DE
+C 0x7e9f DE al byte siguiente, que es el que toca
+C 0x7ea0 lo guarda donde apunta DE
+C 0x7ea1 DE al byte siguiente, que es el que toca
+C 0x7ea2 lo guarda donde apunta DE
+C 0x7ea3 DE al byte siguiente, que es el que toca
+C 0x7ea4 lo guarda donde apunta DE
+C 0x7ea5 DE al byte siguiente, que es el que toca
+C 0x7ea6 lo guarda donde apunta DE
+C 0x7ea7 DE al byte siguiente, que es el que toca
+C 0x7ea8 lo guarda donde apunta DE
+C 0x7ea9 DE al byte siguiente, que es el que toca
+C 0x7eaa lo guarda donde apunta DE
+C 0x7eab DE al byte siguiente, que es el que toca
+C 0x7eac lo guarda donde apunta DE
+C 0x7ead DE al byte siguiente, que es el que toca
+C 0x7eae lo guarda donde apunta DE
+C 0x7eaf DE al byte siguiente, que es el que toca
+C 0x7eb0 lo guarda donde apunta DE
+C 0x7eb1 DE al byte siguiente, que es el que toca
+C 0x7eb2 lo guarda donde apunta DE
+C 0x7eb3 DE al byte siguiente, que es el que toca
+C 0x7eb4 lo guarda donde apunta DE
+C 0x7eb5 DE al byte siguiente, que es el que toca
+C 0x7eb6 lo guarda donde apunta DE
+C 0x7eb7 DE al byte siguiente, que es el que toca
+C 0x7eb8 lo guarda donde apunta DE
+C 0x7eb9 DE al byte siguiente, que es el que toca
+C 0x7eba lo guarda donde apunta DE
+C 0x7ebb DE al byte siguiente, que es el que toca
+C 0x7ebc lo guarda donde apunta DE
+C 0x7ebd DE al byte siguiente, que es el que toca
+C 0x7ebe lo guarda donde apunta DE
+C 0x7ebf DE al byte siguiente, que es el que toca
+C 0x7ec0 lo guarda donde apunta DE
+C 0x7ec1 DE al byte siguiente, para la proxima
+C 0x7ec2 copia un byte al bufer de puntos
+C 0x7ec4 copia un byte al bufer de puntos
+C 0x7ec6 copia un byte al bufer de puntos
+C 0x7ec8 copia un byte al bufer de puntos
+C 0x7eca copia un byte al bufer de puntos
+C 0x7ecc copia un byte al bufer de puntos
+C 0x7ece copia un byte al bufer de puntos
+C 0x7ed0 copia un byte al bufer de puntos
+C 0x7ed2 copia un byte al bufer de puntos
+C 0x7ed4 copia un byte al bufer de puntos
+C 0x7ed6 copia un byte al bufer de puntos
+C 0x7ed8 copia un byte al bufer de puntos
+C 0x7eda copia un byte al bufer de puntos
+C 0x7edc copia un byte al bufer de puntos
+C 0x7ede copia un byte al bufer de puntos
+C 0x7ee0 copia un byte al bufer de puntos
+C 0x7ee2 copia un byte al bufer de puntos
+C 0x7ee4 copia un byte al bufer de puntos
+C 0x7ee6 copia un byte al bufer de puntos
+C 0x7ee8 copia un byte al bufer de puntos
+C 0x7eea copia un byte al bufer de puntos
+C 0x7eec copia un byte al bufer de puntos
+C 0x7eee copia un byte al bufer de puntos
+C 0x7ef0 copia un byte al bufer de puntos
+C 0x7ef2 copia un byte al bufer de puntos
+C 0x7ef4 copia un byte al bufer de puntos
+C 0x7ef6 copia un byte al bufer de puntos
+C 0x7ef8 copia un byte al bufer de puntos
+C 0x7efa copia un byte al bufer de puntos
+C 0x7efc copia un byte al bufer de puntos
+C 0x7efe copia un byte al bufer de puntos
+C 0x7f00 copia un byte al bufer de puntos
+C 0x7f02 copia un byte al bufer de puntos
+C 0x7f04 copia un byte al bufer de puntos
+C 0x7f06 copia un byte al bufer de puntos
+C 0x7f08 copia un byte al bufer de puntos
+C 0x7f0a copia un byte al bufer de puntos
+C 0x7f0c copia un byte al bufer de puntos
+C 0x7f0e copia un byte al bufer de puntos
+C 0x7f10 copia un byte al bufer de puntos
+C 0x7f12 cambia al otro juego de registros
+C 0x7f13 copia un byte al bufer de puntos
+C 0x7f15 copia un byte al bufer de puntos
+C 0x7f17 copia un byte al bufer de puntos
+C 0x7f19 copia un byte al bufer de puntos
+C 0x7f1b copia un byte al bufer de puntos
+C 0x7f1f lo guarda donde apunta DE
+C 0x7f20 DE al byte siguiente, que es el que toca
+C 0x7f21 lo guarda donde apunta DE
+C 0x7f22 DE al byte siguiente, que es el que toca
+C 0x7f23 lo guarda donde apunta DE
+C 0x7f24 DE al byte siguiente, que es el que toca
+C 0x7f25 lo guarda donde apunta DE
+C 0x7f26 DE al byte siguiente, para la proxima
+C 0x7f27 copia un byte al bufer de puntos
+C 0x7f29 copia un byte al bufer de puntos
+C 0x7f2b copia un byte al bufer de puntos
+C 0x7f2d copia un byte al bufer de puntos
+C 0x7f2f copia un byte al bufer de puntos
+C 0x7f31 vuelve a los de antes
+C 0x7f32 recupera el A guardado
+C 0x7f34 no: atras, a 0x7E2F
+C 0x7f37 cambia al otro juego de registros
+C 0x7f38 HL otra vez, como en 0x7E2C
+C 0x7f39 vuelve a los de antes
+C 0x7f3a HL otra vez, como en 0x7E2A
+C 0x7f3b BC otra vez, como en 0x7E29
+C 0x7f3d no: atras, a 0x7E29
+C 0x7f40 BC otra vez, como en 0x7E28
+C 0x7f42 6?
+C 0x7f48 si: atras, a 0x7E28
+C 0x7f4b fin de pinta_el_suelo_y_el_cielo
+C 0x7f4d las filas que se ven
+C 0x7f50 cambia al otro juego de registros: por donde va el estrechamiento
+C 0x7f57 guarda por donde va el estrechamiento
+C 0x7f5d lee el byte que toca
+C 0x7f5e HL al byte siguiente, para la proxima
+C 0x7f5f guarda por donde va la altura de cada fila
+C 0x7f62 lo que hay en cada fila
+C 0x7f65 guarda donde empieza la fila en la lista
+C 0x7f68 vuelve a los de antes
+C 0x7f6c guarda A y banderas: se saca mas adelante, en otra parte
+C 0x7f6d guarda A y banderas: se saca mas adelante, en otra parte
+C 0x7f70 lee el byte que toca
+C 0x7f71 lo que hay en cada fila: solo los bits de 0xF8
+C 0x7f73 lo que hay en cada fila: 0xF8?
+C 0x7f75 si: adelante, a 0x7F92: por donde va el estrechamiento
+C 0x7f77 lo que hay en cada fila: gira a la izquierda
+C 0x7f79 guarda A y banderas: se saca mas adelante, en otra parte
+C 0x7f7a lee el byte que toca
+C 0x7f7b lo que hay en cada fila: solo los bits de 0x78
+C 0x7f7d lo que hay en cada fila: entre 2
+C 0x7f7f cambia al otro juego de registros
+C 0x7f80 lo que hay en cada fila + B
+C 0x7f81 A + 0x4A
+C 0x7f85 guarda DE, que saldra en BC
+C 0x7f86 vuelve a los de antes
+C 0x7f87 lee el byte que toca
+C 0x7f88 HL al byte siguiente, para la proxima
+C 0x7f89 lo que hay en cada fila: solo los bits de 7
+C 0x7f8b lo que hay en cada fila, a E
+C 0x7f8c lo que hay en cada fila + lo que hay en cada fila
+C 0x7f8d lo que hay en cada fila + lo que hay en + lo que hay en cada fila
+C 0x7f8e lo que hay en cada fila + lo + lo que hay en cada, a E
+C 0x7f8f guarda DE, que saldra en BC
+C 0x7f90 atras, a 0x7F70
+C 0x7f92 HL al byte siguiente, que es el que toca
+C 0x7f93 guarda HL: hace falta para otra cosa (por donde va el estrechamiento)
+C 0x7f94 por donde va el estrechamiento
+C 0x7f97 E, de por donde va el estrechamiento
+C 0x7f98 HL al byte siguiente de por donde va el estrechamiento
+C 0x7f99 guarda por donde va el estrechamiento
+C 0x7f9c HL otra vez, como en 0x7F93
+C 0x7f9d cambia al otro juego de registros
+C 0x7f9e lee el byte que toca
+C 0x7f9f HL al byte siguiente, para la proxima
+C 0x7fa0 es 0xFF?
+C 0x7fa2 si: adelante, a 0x7FF9
+C 0x7fa4 guarda A y banderas, que saldra en BC
+C 0x7fa5 lee el byte que toca
+C 0x7fa6 HL al byte siguiente, para la proxima
+C 0x7faa guarda DE, que saldra en BC
+C 0x7fac HL al byte siguiente, que es el que toca
+C 0x7fad lee el byte que toca
+C 0x7fb0 A es cero?
+C 0x7fb1 si: adelante, a 0x7FE7
+C 0x7fb3 1?
+C 0x7fb5 no: adelante, a 0x7FC9
+C 0x7fb8 a la segunda distancia, tres cuartos del tamanio
+C 0x7fba A: entre 2
+C 0x7fbc A: entre 2
+C 0x7fc0 a la segunda distancia, tres cuartos del tamanio
+C 0x7fc2 A: entre 2
+C 0x7fc4 A: entre 2
+C 0x7fc7 adelante, a 0x7FE7
+C 0x7fc9 2?
+C 0x7fcb no: adelante, a 0x7FD3: a la ultima distancia
+C 0x7fcd D: entre 2
+C 0x7fcf E: entre 2
+C 0x7fd1 adelante, a 0x7FE7
+C 0x7fd4 a la ultima distancia, tres octavos del tamanio
+C 0x7fd6 A: entre 2
+C 0x7fd8 A: entre 2
+C 0x7fda A: entre 2
+C 0x7fde a la ultima distancia, tres octavos del tamanio
+C 0x7fe0 A: entre 2
+C 0x7fe2 A: entre 2
+C 0x7fe4 A: entre 2
+C 0x7fe8 vuelve a los de antes
+C 0x7fea cambia al otro juego de registros
+C 0x7fec HL al byte siguiente, para la proxima
+C 0x7fee vuelve a los de antes
+C 0x7ff0 cambia al otro juego de registros
+C 0x7ff1 A: entre 2
+C 0x7ff3 A: entre 2
+C 0x7ff6 guarda DE: hace falta para otra cosa
+C 0x7ff7 atras, a 0x7F9E
+C 0x7ffb 3?
+C 0x7ffd no: adelante, a 0x8002: por donde va la altura de cada fila
+C 0x8002 por donde va la altura de cada fila
+C 0x8005 lee por donde va la altura de cada fila
+C 0x8006 HL al byte siguiente de por donde va la altura de cada fila
+C 0x8007 guarda por donde va la altura de cada fila
+C 0x800a donde empieza la fila en la lista
+C 0x800d 24: para sumarlo
+C 0x8010 donde empieza la fila en la lista + 24: para sumarlo
+C 0x8011 guarda donde empieza la fila en la lista
+C 0x8014 vuelve a los de antes
+C 0x8015 por donde va la altura de cada fila, a D
+C 0x8017 no: atras, a 0x7F70
+C 0x801a DE otra vez, como en 0x7FF6
+C 0x801b BC, con lo que habia en DE
+C 0x801d es 0xFF?
+C 0x801f sale de pinta_lo_apilado si es igual
+C 0x8021 A es cero?
+C 0x8022 no: adelante, a 0x802B: pinta una figura con mascara
+C 0x8025 BC, con lo que habia en A y banderas
+C 0x8026 pinta un arbol
+C 0x8029 arboles y fichas, cada uno con su tamanio
+C 0x802b 1?
+C 0x802e no: adelante, a 0x8036: pinta una figura del reves
+C 0x8030 BC, con lo que habia en DE
+C 0x8031 pinta una figura con mascara
+C 0x8034 arboles y fichas, cada uno con su tamanio
+C 0x8036 BC, con lo que habia en DE
+C 0x8037 pinta una figura del reves
+C 0x803a arboles y fichas, cada uno con su tamanio
+C 0x805a guarda A en el otro juego: lo que se ha avanzado
+C 0x805b guarda DE: hace falta para otra cosa (lo que se ha avanzado)
+C 0x805c lo que se ha avanzado
+C 0x8060 quita el acarreo antes de restar
+C 0x8061 HL - lo que se ha avanzado
+C 0x8063 DE otra vez, como en 0x805B
+C 0x8064 sale de apunta_una_figura_a_su_distancia si hay acarreo
+C 0x8066 A es cero?
+C 0x8067 sale de apunta_una_figura_a_su_distancia si no es cero
+C 0x8069 0x0C?
+C 0x806b sale de apunta_una_figura_a_su_distancia si es mayor o igual
+C 0x806c lo que hay en cada fila
+C 0x806f guarda DE: hace falta para otra cosa
+C 0x8070 A es cero?
+C 0x8071 si: adelante, a 0x807A
+C 0x8073 24: para sumarlo
+C 0x8076 lo que hay en cada fila + 24: para sumarlo
+C 0x8078 no: atras, a 0x8076
+C 0x807a lee lo que hay en cada fila
+C 0x807b es 0xFF?
+C 0x807d si: adelante, a 0x8085
+C 0x807f 4: para sumarlo
+C 0x8082 lo que hay en cada fila + 4: para sumarlo
+C 0x8083 atras, a 0x807A
+C 0x8085 DE otra vez, como en 0x806F
+C 0x8086 recupera el A guardado
+C 0x8087 guarda B en lo que hay en cada fila
+C 0x8088 HL al byte siguiente de lo que hay en cada fila
+C 0x8089 lo guarda en lo que hay en cada fila
+C 0x808a HL al byte siguiente de lo que hay en cada fila
+C 0x808b guarda E en lo que hay en cada fila
+C 0x808c HL al byte siguiente de lo que hay en cada fila
+C 0x808d guarda D en lo que hay en cada fila
+C 0x808e HL al byte siguiente de lo que hay en cada fila
+C 0x808f 0xFF, en lo que hay en cada fila
+C 0x8091 fin de apunta_una_figura_a_su_distancia
+C 0x8092 sin interrupciones mientras: al VDP
+C 0x8093 guarda A y banderas: hace falta para otra cosa (al VDP)
+C 0x8094 al VDP
+C 0x8096 es cero? (al VDP)
+C 0x8097 no es la interrupcion del VDP: no hay nada que contar
+C 0x809a es cero? (al VDP)
+C 0x809b los cuadros que hay que esperar
+C 0x809e los cuadros que hay que esperar - 1
+C 0x80a0 los cuadros que hay que esperar + 0, con el acarreo
+C 0x80a2 guarda los cuadros que hay que esperar
+C 0x80a5 A y banderas otra vez, como en 0x8093
+C 0x80a6 vuelven las interrupciones
+C 0x80a7 fin de interrupcion
+C 0x80aa un numero al azar
+C 0x80ae un numero al azar: el registro R
+C 0x80b0 un numero al azar + un numero al azar
+C 0x80b1 un numero al azar + un numero al azar + un numero al azar, byte bajo
+C 0x80b2 un numero al azar + un numero + un + un numero al azar, byte alto
+C 0x80b3 guarda un numero al azar
+C 0x80b7 un numero al azar + un numero + un + un numero al azar, byte bajo
+C 0x80b8 un numero al azar + un numero + un - un numero al azar, byte alto
+C 0x80b9 guarda otro numero al azar
+C 0x80bc fin de numero_al_azar
+C 0x80bd lo que hay en cada fila
+C 0x80c0 24: para sumarlo
+C 0x80c3 12 vueltas
+C 0x80c5 0xFF, para guardarlo en lo que hay en cada fila
+C 0x80c7 lo guarda en lo que hay en cada fila
+C 0x80c8 lo que hay en cada fila + 24: para sumarlo
+C 0x80c9 repite desde 0x80C7, 12 vueltas: si se pulsa derecha
+C 0x80ce si se pulsa derecha
+C 0x80d1 si se pulsa derecha, a B
+C 0x80d2 si se pulsa izquierda
+C 0x80d5 si se pulsa izquierda, comparado, bit a bit, con si se pulsa derecha
+C 0x80d6 no: adelante, a 0x80DE: si se pulsa arriba
+C 0x80d8 guarda si se pulsa derecha
+C 0x80db guarda si se pulsa izquierda
+C 0x80de si se pulsa arriba
+C 0x80e1 si se pulsa arriba, a B
+C 0x80e2 si se pulsa abajo
+C 0x80e5 si se pulsa abajo, comparado, bit a bit, con si se pulsa arriba
+C 0x80e6 no: adelante, a 0x80EE: la moto
+C 0x80e8 guarda si se pulsa arriba
+C 0x80eb guarda si se pulsa abajo
+C 0x80ee la moto, los disparos, los enemigos, las recogidas y la carrera
+C 0x80f1 lee la moto
+C 0x80f2 HL al byte siguiente de la moto
+C 0x80f3 la moto: es cero?
+C 0x80f4 sale de vacia_las_listas si es cero
+C 0x80f5 la moto, a B
+C 0x80f6 guarda BC mientras llama a la BIOS
+C 0x80f7 guarda HL mientras llama a la BIOS
+C 0x80f8 guarda HL mientras llama a la BIOS
+C 0x80f9 E, byte bajo de la moto
+C 0x80fa HL al byte siguiente de la moto
+C 0x80fb D, byte alto de la moto
+C 0x80fc HL, al byte de antes de la moto
+C 0x80fd lo escribe dentro de la instruccion de 0x8101
+C 0x8104 HL otra vez, como en 0x80F8
+C 0x8105 no: adelante, a 0x810B
+C 0x8107 HL otra vez, como en 0x80F7
+C 0x8108 BC otra vez, como en 0x80F6
+C 0x8109 adelante, a 0x8121
+C 0x810b HL al byte siguiente, para la proxima
+C 0x810c HL al byte siguiente, para la proxima
+C 0x810d lo escribe dentro de la instruccion de 0x8118
+C 0x8111 sin interrupciones: va a usar la pila o el VDP
+C 0x8113 saca DE, que se guardo antes de llegar aqui
+C 0x8114 saca HL, que se guardo antes de llegar aqui
+C 0x8115 saca BC, que se guardo antes de llegar aqui
+C 0x8118 el numero se escribe aqui desde 0x810D
+C 0x811b vuelven las interrupciones
+C 0x811c en la lista de su fila
+C 0x811f saca HL, que se guardo antes de llegar aqui
+C 0x8120 saca BC, que se guardo antes de llegar aqui
+C 0x8121 20: para sumarlo
+C 0x8124 HL + 20: para sumarlo
+C 0x8125 repite desde 0x80F6, B vueltas
+C 0x8127 fin de vacia_las_listas
+C 0x8131 cambia al otro juego de registros: el bufer de puntos
+C 0x8132 el bufer de puntos
+C 0x8139 sin interrupciones: va a usar la pila o el VDP
+C 0x813c no: adelante, a 0x8140
+C 0x813f A a cero, y sin acarreo
+C 0x8141 cambia al otro juego de registros
+C 0x8142 guarda HL: se saca mas adelante, en otra parte
+C 0x8143 guarda DE: se saca mas adelante, en otra parte
+C 0x8144 vuelve a los de antes
+C 0x8145 guarda BC: se saca mas adelante, en otra parte
+C 0x8146 guarda HL: se saca mas adelante, en otra parte
+C 0x8149 guarda A en el otro juego
+C 0x814a cambia al otro juego de registros
+C 0x814b guarda HL: hace falta para otra cosa
+C 0x814c guarda DE: hace falta para otra cosa
+C 0x814d guarda DE: hace falta para otra cosa
+C 0x814e HL pasa a DE, y al reves
+C 0x8152 HL pasa a DE, y al reves
+C 0x8153 vuelve a los de antes: ocho lineas por fila de la pantalla
+C 0x8154 DE otra vez: ocho lineas por fila de la pantalla
+C 0x8156 ocho lineas por fila de la pantalla
+C 0x8157 ocho lineas por fila de la pantalla
+C 0x8158 ocho lineas por fila de la pantalla
+C 0x8159 cambia al otro juego de registros
+C 0x815f no: atras, a 0x815C
+C 0x8161 DE otra vez, como en 0x814C
+C 0x8162 0x0040: a lo que se suma
+C 0x8165 0x0040: a lo que se suma + DE
+C 0x8166 HL pasa a DE, y al reves
+C 0x8167 HL otra vez, como en 0x814B
+C 0x8168 guarda BC: hace falta para otra cosa
+C 0x8169 112: para sumarlo
+C 0x816c HL + 112: para sumarlo
+C 0x816d BC otra vez, como en 0x8168
+C 0x816e vuelve a los de antes
+C 0x816f adelante, a 0x8197
+C 0x8172 A + 0x20
+C 0x8178 HL pasa a DE, y al reves
+C 0x8179 guarda HL: el bucle lo gasta
+C 0x817d lee el byte que toca
+C 0x817e HL al byte siguiente, para la proxima
+C 0x818f repite desde 0x817D, B vueltas
+C 0x8191 HL otra vez, como en 0x8179
+C 0x8192 14: para sumarlo
+C 0x8195 HL + 14: para sumarlo
+C 0x8196 saca BC, que se guardo antes de llegar aqui
+C 0x8197 guarda A en el otro juego
+C 0x8199 no: atras, a 0x8149
+C 0x819b saca HL, que se guardo antes de llegar aqui
+C 0x819c saca BC, que se guardo antes de llegar aqui
+C 0x819e B a cero: solo cuenta C
+C 0x81a0 HL + BC
+C 0x81a3 cambia al otro juego de registros
+C 0x81a4 8?
+C 0x81a6 si: adelante, a 0x81B5
+C 0x81a8 saca DE, que se guardo antes de llegar aqui
+C 0x81a9 0x07E0: a lo que se suma
+C 0x81ac 0x07E0: a lo que se suma + DE
+C 0x81ad HL pasa a DE, y al reves
+C 0x81ae saca HL, que se guardo antes de llegar aqui
+C 0x81af 32: para sumarlo
+C 0x81b2 HL + 32: para sumarlo
+C 0x81b3 adelante, a 0x81C0
+C 0x81b5 saca DE, que se guardo antes de llegar aqui
+C 0x81b6 0x0800: a lo que se suma
+C 0x81b9 0x0800: a lo que se suma + DE
+C 0x81ba HL pasa a DE, y al reves
+C 0x81bb saca HL, que se guardo antes de llegar aqui
+C 0x81bc 64: para sumarlo
+C 0x81bf HL + 64: para sumarlo
+C 0x81c0 vuelve a los de antes
+C 0x81c1 64: para sumarlo, byte alto, a A
+C 0x81c2 64: para sumarlo, byte alto: es cero?
+C 0x81c5 no: sube unas columnas
+C 0x81c8 vuelven las interrupciones
+C 0x81c9 fin de sube_un_tercio_de_colores
+C 0x81ca bit 0 de B?
+C 0x81cc no: adelante, a 0x82A8: donde cae en el bufer
+C 0x81cf recorta por arriba
+C 0x81d2 guarda BC, que saldra en DE
+C 0x81d3 cambia al otro juego de registros
+C 0x81d4 guarda HL, que saldra en DE
+C 0x81d5 vuelve a los de antes
+C 0x81d6 guarda DE: hace falta para otra cosa
+C 0x81d7 lo escribe dentro de la instruccion de 0x828E
+C 0x81db sin interrupciones: va a usar la pila o el VDP
+C 0x81dd HL pasa a DE, y al reves
+C 0x81df guarda A en el otro juego
+C 0x81e0 cambia al otro juego de registros
+C 0x81e1 lee el byte que toca
+C 0x81e2 DE al byte siguiente, para la proxima
+C 0x81e3 0x11?
+C 0x81e5 no: adelante, a 0x81F4
+C 0x81e7 HL al byte siguiente, para la proxima
+C 0x81e8 vuelve a los de antes
+C 0x81e9 8: para sumarlo
+C 0x81ec HL + 8: para sumarlo
+C 0x81ed recupera el A guardado
+C 0x81ef no: atras, a 0x81DF
+C 0x81f1 adelante, a 0x8287
+C 0x81f4 bit 0 de A?
+C 0x81f6 no: adelante, a 0x8229
+C 0x81f8 A: solo los bits de 0xFE
+C 0x81fa lo guarda donde apunta HL
+C 0x81fb HL al byte siguiente, para la proxima
+C 0x81fc cambia al otro juego de registros
+C 0x81ff DE otra vez, como en 0x81D6
+C 0x8202 lo guarda donde apunta HL
+C 0x8204 HL al byte siguiente, que es el que toca
+C 0x8206 lo guarda donde apunta HL
+C 0x8207 HL al byte siguiente, para la proxima
+C 0x8208 DE, con lo que habia en HL
+C 0x820b lo guarda donde apunta HL
+C 0x820d HL al byte siguiente, que es el que toca
+C 0x820f lo guarda donde apunta HL
+C 0x8210 HL al byte siguiente, para la proxima
+C 0x8211 DE, con lo que habia en BC
+C 0x8214 lo guarda donde apunta HL
+C 0x8216 HL al byte siguiente, que es el que toca
+C 0x8218 lo guarda donde apunta HL
+C 0x8219 HL al byte siguiente, para la proxima
+C 0x821a saca DE, que se guardo antes de llegar aqui
+C 0x821d lo guarda donde apunta HL
+C 0x821f HL al byte siguiente, que es el que toca
+C 0x8221 lo guarda donde apunta HL
+C 0x8222 HL al byte siguiente, para la proxima
+C 0x8223 guarda A en el otro juego
+C 0x8225 no: atras, a 0x81DF
+C 0x8227 adelante, a 0x8287
+C 0x8229 0x10?
+C 0x822b si: adelante, a 0x822E
+C 0x822d lo guarda donde apunta HL
+C 0x822e HL al byte siguiente, para la proxima
+C 0x822f vuelve a los de antes
+C 0x8232 saca DE, que se guardo antes de llegar aqui
+C 0x823a lo guarda donde apunta HL
+C 0x823b HL al byte siguiente, para la proxima
+C 0x823c saca DE, que se guardo antes de llegar aqui
+C 0x8244 lo guarda donde apunta HL
+C 0x8245 HL al byte siguiente, para la proxima
+C 0x8246 saca DE, que se guardo antes de llegar aqui
+C 0x824e lo guarda donde apunta HL
+C 0x824f HL al byte siguiente, para la proxima
+C 0x8250 saca DE, que se guardo antes de llegar aqui
+C 0x8258 lo guarda donde apunta HL
+C 0x8259 HL al byte siguiente, para la proxima
+C 0x825a saca DE, que se guardo antes de llegar aqui
+C 0x8262 lo guarda donde apunta HL
+C 0x8263 HL al byte siguiente, para la proxima
+C 0x8264 saca DE, que se guardo antes de llegar aqui
+C 0x826c lo guarda donde apunta HL
+C 0x826d HL al byte siguiente, para la proxima
+C 0x826e saca DE, que se guardo antes de llegar aqui
+C 0x8276 lo guarda donde apunta HL
+C 0x8277 HL al byte siguiente, para la proxima
+C 0x8278 saca DE, que se guardo antes de llegar aqui
+C 0x8280 lo guarda donde apunta HL
+C 0x8281 HL al byte siguiente, para la proxima
+C 0x8282 recupera el A guardado
+C 0x8284 no: atras, a 0x81DF
+C 0x8287 lo escribe dentro de la instruccion de 0x828B
+C 0x828b el numero se escribe aqui desde 0x8287
+C 0x828e el numero se escribe aqui desde 0x81D7
+C 0x8291 vuelven las interrupciones
+C 0x8292 saca DE, que se guardo antes de llegar aqui
+C 0x8293 HL pasa a DE, y al reves
+C 0x8294 112: para restarlo
+C 0x8297 HL - 112: para restarlo
+C 0x8299 HL pasa a DE, y al reves
+C 0x829a cambia al otro juego de registros
+C 0x829b saca HL, que se guardo antes de llegar aqui
+C 0x829c 14: para restarlo
+C 0x829f HL - 14: para restarlo
+C 0x82a1 vuelve a los de antes
+C 0x82a2 saca BC, que se guardo antes de llegar aqui
+C 0x82a4 no: atras, a 0x81D2
+C 0x82a7 fin de pinta_una_figura_con_mascara
+C 0x82a8 donde cae en el bufer
+C 0x82ab guarda BC: hace falta para otra cosa
+C 0x82ac cambia al otro juego de registros
+C 0x82ad guarda HL, que saldra en BC
+C 0x82ae vuelve a los de antes
+C 0x82af guarda DE, que saldra en BC
+C 0x82b0 lo escribe dentro de la instruccion de 0x8332
+C 0x82b4 sin interrupciones: va a usar la pila o el VDP
+C 0x82b6 HL pasa a DE, y al reves
+C 0x82b8 guarda A en el otro juego
+C 0x82b9 cambia al otro juego de registros
+C 0x82ba lee el byte que toca
+C 0x82bb DE al byte siguiente, para la proxima
+C 0x82bc 0x11?
+C 0x82be no: adelante, a 0x82CC
+C 0x82c0 HL al byte siguiente, para la proxima
+C 0x82c1 vuelve a los de antes
+C 0x82c2 8: para sumarlo
+C 0x82c5 HL + 8: para sumarlo
+C 0x82c6 recupera el A guardado
+C 0x82c8 no: atras, a 0x82B8
+C 0x82ca adelante, a 0x832B
+C 0x82cc bit 0 de A?
+C 0x82ce no: adelante, a 0x82EF
+C 0x82d0 A: solo los bits de 0xFE
+C 0x82d2 lo guarda donde apunta HL
+C 0x82d3 HL al byte siguiente, que es el que toca
+C 0x82d4 cambia al otro juego de registros
+C 0x82d5 BC, con lo que habia en DE
+C 0x82d7 HL al byte siguiente, que es el que toca
+C 0x82d9 HL al byte siguiente, que es el que toca
+C 0x82da BC, con lo que habia en HL
+C 0x82dc HL al byte siguiente, que es el que toca
+C 0x82de HL al byte siguiente, que es el que toca
+C 0x82df BC otra vez, como en 0x82AB
+C 0x82e1 HL al byte siguiente, que es el que toca
+C 0x82e3 HL al byte siguiente, que es el que toca
+C 0x82e4 saca BC, que se guardo antes de llegar aqui
+C 0x82e6 HL al byte siguiente, que es el que toca
+C 0x82e8 HL al byte siguiente, para la proxima
+C 0x82e9 guarda A en el otro juego
+C 0x82eb no: atras, a 0x82B8
+C 0x82ed adelante, a 0x832B
+C 0x82ef 0x10?
+C 0x82f1 si: adelante, a 0x82F4
+C 0x82f3 lo guarda donde apunta HL
+C 0x82f4 HL al byte siguiente, que es el que toca
+C 0x82f5 vuelve a los de antes
+C 0x82f6 saca BC, que se guardo antes de llegar aqui
+C 0x82f7 lee el byte que toca
+C 0x82fa lo guarda donde apunta HL
+C 0x82fb HL al byte siguiente, que es el que toca
+C 0x82fc saca BC, que se guardo antes de llegar aqui
+C 0x82fd lee el byte que toca
+C 0x8300 lo guarda donde apunta HL
+C 0x8301 HL al byte siguiente, que es el que toca
+C 0x8302 saca BC, que se guardo antes de llegar aqui
+C 0x8303 lee el byte que toca
+C 0x8306 lo guarda donde apunta HL
+C 0x8307 HL al byte siguiente, que es el que toca
+C 0x8308 saca BC, que se guardo antes de llegar aqui
+C 0x8309 lee el byte que toca
+C 0x830c lo guarda donde apunta HL
+C 0x830d HL al byte siguiente, que es el que toca
+C 0x830e saca BC, que se guardo antes de llegar aqui
+C 0x830f lee el byte que toca
+C 0x8312 lo guarda donde apunta HL
+C 0x8313 HL al byte siguiente, que es el que toca
+C 0x8314 saca BC, que se guardo antes de llegar aqui
+C 0x8315 lee el byte que toca
+C 0x8318 lo guarda donde apunta HL
+C 0x8319 HL al byte siguiente, que es el que toca
+C 0x831a saca BC, que se guardo antes de llegar aqui
+C 0x831b lee el byte que toca
+C 0x831e lo guarda donde apunta HL
+C 0x831f HL al byte siguiente, que es el que toca
+C 0x8320 saca BC, que se guardo antes de llegar aqui
+C 0x8321 lee el byte que toca
+C 0x8324 lo guarda donde apunta HL
+C 0x8325 HL al byte siguiente, para la proxima
+C 0x8326 recupera el A guardado
+C 0x8328 no: atras, a 0x82B8
+C 0x832b lo escribe dentro de la instruccion de 0x832F
+C 0x832f el numero se escribe aqui desde 0x832B
+C 0x8332 el numero se escribe aqui desde 0x82B0
+C 0x8335 vuelven las interrupciones
+C 0x8336 saca DE, que se guardo antes de llegar aqui
+C 0x8337 112: para sumarlo
+C 0x833a HL pasa a DE, y al reves
+C 0x833b HL + 112: para sumarlo
+C 0x833c HL pasa a DE, y al reves
+C 0x833d cambia al otro juego de registros
+C 0x833e saca HL, que se guardo antes de llegar aqui
+C 0x833f 14: para sumarlo
+C 0x8342 HL + 14: para sumarlo
+C 0x8343 vuelve a los de antes
+C 0x8344 saca BC, que se guardo antes de llegar aqui
+C 0x8346 no: atras, a 0x82AB
+C 0x8349 fin de pinta_una_figura_con_mascara
+C 0x834a bit 0 de B?
+C 0x834c no: adelante, a 0x842F: donde cae en el bufer
+C 0x834f recorta por arriba
+C 0x8352 guarda BC, que saldra en DE
+C 0x8353 cambia al otro juego de registros
+C 0x8354 guarda HL, que saldra en DE
+C 0x8355 vuelve a los de antes
+C 0x8356 guarda DE: hace falta para otra cosa
+C 0x8357 lo escribe dentro de la instruccion de 0x8415
+C 0x835b sin interrupciones: va a usar la pila o el VDP
+C 0x835d HL pasa a DE, y al reves
+C 0x835f guarda A en el otro juego
+C 0x8360 cambia al otro juego de registros
+C 0x8361 lee el byte que toca
+C 0x8362 DE al byte siguiente, para la proxima
+C 0x8363 0x11?
+C 0x8365 no: adelante, a 0x8374
+C 0x8367 HL al byte siguiente, para la proxima
+C 0x8368 vuelve a los de antes
+C 0x8369 9: para sumarlo
+C 0x836c HL + 9: para sumarlo
+C 0x836d recupera el A guardado
+C 0x836f no: atras, a 0x835F
+C 0x8371 adelante, a 0x840E
+C 0x8374 bit 0 de A?
+C 0x8376 no: adelante, a 0x83AB
+C 0x8378 A: solo los bits de 0xFE
+C 0x837a lo guarda donde apunta HL
+C 0x837b HL al byte siguiente, para la proxima
+C 0x837c cambia al otro juego de registros
+C 0x837f DE otra vez, como en 0x8356
+C 0x8382 lo guarda donde apunta HL
+C 0x8384 HL al byte siguiente, que es el que toca
+C 0x8386 lo guarda donde apunta HL
+C 0x8387 HL al byte siguiente, para la proxima
+C 0x8388 DE, con lo que habia en HL
+C 0x838b lo guarda donde apunta HL
+C 0x838d HL al byte siguiente, que es el que toca
+C 0x838f lo guarda donde apunta HL
+C 0x8390 HL al byte siguiente, para la proxima
+C 0x8391 DE, con lo que habia en BC
+C 0x8394 lo guarda donde apunta HL
+C 0x8396 HL al byte siguiente, que es el que toca
+C 0x8398 lo guarda donde apunta HL
+C 0x8399 HL al byte siguiente, para la proxima
+C 0x839a saca DE, que se guardo antes de llegar aqui
+C 0x839d lo guarda donde apunta HL
+C 0x839f HL al byte siguiente, que es el que toca
+C 0x83a1 lo guarda donde apunta HL
+C 0x83a2 HL al byte siguiente, que es el que toca
+C 0x83a3 lo guarda donde apunta HL
+C 0x83a4 HL al byte siguiente, para la proxima
+C 0x83a5 guarda A en el otro juego
+C 0x83a7 no: atras, a 0x835F
+C 0x83a9 adelante, a 0x840E
+C 0x83ab 0x10?
+C 0x83ad si: adelante, a 0x83B0
+C 0x83af lo guarda donde apunta HL
+C 0x83b0 HL al byte siguiente, para la proxima
+C 0x83b1 vuelve a los de antes
+C 0x83b4 saca DE, que se guardo antes de llegar aqui
+C 0x83bc lo guarda donde apunta HL
+C 0x83bd HL al byte siguiente, para la proxima
+C 0x83be saca DE, que se guardo antes de llegar aqui
+C 0x83c6 lo guarda donde apunta HL
+C 0x83c7 HL al byte siguiente, para la proxima
+C 0x83c8 saca DE, que se guardo antes de llegar aqui
+C 0x83d0 lo guarda donde apunta HL
+C 0x83d1 HL al byte siguiente, para la proxima
+C 0x83d2 saca DE, que se guardo antes de llegar aqui
+C 0x83da lo guarda donde apunta HL
+C 0x83db HL al byte siguiente, para la proxima
+C 0x83dc saca DE, que se guardo antes de llegar aqui
+C 0x83e4 lo guarda donde apunta HL
+C 0x83e5 HL al byte siguiente, para la proxima
+C 0x83e6 saca DE, que se guardo antes de llegar aqui
+C 0x83ee lo guarda donde apunta HL
+C 0x83ef HL al byte siguiente, para la proxima
+C 0x83f0 saca DE, que se guardo antes de llegar aqui
+C 0x83f8 lo guarda donde apunta HL
+C 0x83f9 HL al byte siguiente, para la proxima
+C 0x83fa saca DE, que se guardo antes de llegar aqui
+C 0x8402 lo guarda donde apunta HL
+C 0x8403 HL al byte siguiente, que es el que toca
+C 0x8407 lo guarda donde apunta HL
+C 0x8408 HL al byte siguiente, para la proxima
+C 0x8409 recupera el A guardado
+C 0x840b no: atras, a 0x835F
+C 0x840e lo escribe dentro de la instruccion de 0x8412
+C 0x8412 el numero se escribe aqui desde 0x840E
+C 0x8415 el numero se escribe aqui desde 0x8357
+C 0x8418 vuelven las interrupciones
+C 0x8419 saca DE, que se guardo antes de llegar aqui
+C 0x841a HL pasa a DE, y al reves
+C 0x841b 112: para restarlo
+C 0x841e HL - 112: para restarlo
+C 0x8420 HL pasa a DE, y al reves
+C 0x8421 cambia al otro juego de registros
+C 0x8422 saca HL, que se guardo antes de llegar aqui
+C 0x8423 14: para restarlo
+C 0x8426 HL - 14: para restarlo
+C 0x8428 vuelve a los de antes
+C 0x8429 saca BC, que se guardo antes de llegar aqui
+C 0x842b no: atras, a 0x8352
+C 0x842e fin de pinta_un_arbol
+C 0x842f donde cae en el bufer
+C 0x8432 guarda BC: hace falta para otra cosa
+C 0x8433 cambia al otro juego de registros
+C 0x8434 guarda HL, que saldra en BC
+C 0x8435 vuelve a los de antes
+C 0x8436 guarda DE, que saldra en BC
+C 0x8437 lo escribe dentro de la instruccion de 0x84C0
+C 0x843b sin interrupciones: va a usar la pila o el VDP
+C 0x843d HL pasa a DE, y al reves
+C 0x843f guarda A en el otro juego
+C 0x8440 cambia al otro juego de registros
+C 0x8441 lee el byte que toca
+C 0x8442 DE al byte siguiente, para la proxima
+C 0x8443 0x11?
+C 0x8445 no: adelante, a 0x8453
+C 0x8447 HL al byte siguiente, para la proxima
+C 0x8448 vuelve a los de antes
+C 0x8449 9: para sumarlo
+C 0x844c HL + 9: para sumarlo
+C 0x844d recupera el A guardado
+C 0x844f no: atras, a 0x843F
+C 0x8451 adelante, a 0x84B9
+C 0x8453 bit 0 de A?
+C 0x8455 no: adelante, a 0x8478
+C 0x8457 A: solo los bits de 0xFE
+C 0x8459 lo guarda donde apunta HL
+C 0x845a HL al byte siguiente, que es el que toca
+C 0x845b cambia al otro juego de registros
+C 0x845c BC, con lo que habia en DE
+C 0x845e HL al byte siguiente, que es el que toca
+C 0x8460 HL al byte siguiente, que es el que toca
+C 0x8461 BC, con lo que habia en HL
+C 0x8463 HL al byte siguiente, que es el que toca
+C 0x8465 HL al byte siguiente, que es el que toca
+C 0x8466 BC otra vez, como en 0x8432
+C 0x8468 HL al byte siguiente, que es el que toca
+C 0x846a HL al byte siguiente, que es el que toca
+C 0x846b saca BC, que se guardo antes de llegar aqui
+C 0x846d HL al byte siguiente, que es el que toca
+C 0x846f HL al byte siguiente, que es el que toca
+C 0x8471 HL al byte siguiente, para la proxima
+C 0x8472 guarda A en el otro juego
+C 0x8474 no: atras, a 0x843F
+C 0x8476 adelante, a 0x84B9
+C 0x8478 0x10?
+C 0x847a si: adelante, a 0x847D
+C 0x847c lo guarda donde apunta HL
+C 0x847d HL al byte siguiente, que es el que toca
+C 0x847e vuelve a los de antes
+C 0x847f saca BC, que se guardo antes de llegar aqui
+C 0x8480 lee el byte que toca
+C 0x8483 lo guarda donde apunta HL
+C 0x8484 HL al byte siguiente, que es el que toca
+C 0x8485 saca BC, que se guardo antes de llegar aqui
+C 0x8486 lee el byte que toca
+C 0x8489 lo guarda donde apunta HL
+C 0x848a HL al byte siguiente, que es el que toca
+C 0x848b saca BC, que se guardo antes de llegar aqui
+C 0x848c lee el byte que toca
+C 0x848f lo guarda donde apunta HL
+C 0x8490 HL al byte siguiente, que es el que toca
+C 0x8491 saca BC, que se guardo antes de llegar aqui
+C 0x8492 lee el byte que toca
+C 0x8495 lo guarda donde apunta HL
+C 0x8496 HL al byte siguiente, que es el que toca
+C 0x8497 saca BC, que se guardo antes de llegar aqui
+C 0x8498 lee el byte que toca
+C 0x849b lo guarda donde apunta HL
+C 0x849c HL al byte siguiente, que es el que toca
+C 0x849d saca BC, que se guardo antes de llegar aqui
+C 0x849e lee el byte que toca
+C 0x84a1 lo guarda donde apunta HL
+C 0x84a2 HL al byte siguiente, que es el que toca
+C 0x84a3 saca BC, que se guardo antes de llegar aqui
+C 0x84a4 lee el byte que toca
+C 0x84a7 lo guarda donde apunta HL
+C 0x84a8 HL al byte siguiente, que es el que toca
+C 0x84a9 saca BC, que se guardo antes de llegar aqui
+C 0x84aa lee el byte que toca
+C 0x84ad lo guarda donde apunta HL
+C 0x84ae HL al byte siguiente, que es el que toca
+C 0x84af lee el byte que toca
+C 0x84b2 lo guarda donde apunta HL
+C 0x84b3 HL al byte siguiente, para la proxima
+C 0x84b4 recupera el A guardado
+C 0x84b6 no: atras, a 0x843F
+C 0x84b9 lo escribe dentro de la instruccion de 0x84BD
+C 0x84bd el numero se escribe aqui desde 0x84B9
+C 0x84c0 el numero se escribe aqui desde 0x8437
+C 0x84c3 vuelven las interrupciones
+C 0x84c4 saca DE, que se guardo antes de llegar aqui
+C 0x84c5 112: para sumarlo
+C 0x84c8 HL pasa a DE, y al reves
+C 0x84c9 HL + 112: para sumarlo
+C 0x84ca HL pasa a DE, y al reves
+C 0x84cb cambia al otro juego de registros
+C 0x84cc saca HL, que se guardo antes de llegar aqui
+C 0x84cd 14: para sumarlo
+C 0x84d0 HL + 14: para sumarlo
+C 0x84d1 vuelve a los de antes
+C 0x84d2 saca BC, que se guardo antes de llegar aqui
+C 0x84d4 no: atras, a 0x8432
+C 0x84d7 fin de pinta_un_arbol
+C 0x84d8 bit 0 de B?
+C 0x84da no: adelante, a 0x85A9: donde cae en el bufer
+C 0x84dd recorta por arriba
+C 0x84e0 guarda BC, que saldra en DE
+C 0x84e1 cambia al otro juego de registros
+C 0x84e2 guarda HL, que saldra en DE
+C 0x84e3 vuelve a los de antes
+C 0x84e4 guarda DE: hace falta para otra cosa
+C 0x84e5 lo escribe dentro de la instruccion de 0x858F
+C 0x84e9 sin interrupciones: va a usar la pila o el VDP
+C 0x84eb HL pasa a DE, y al reves
+C 0x84ed guarda A en el otro juego
+C 0x84ee cambia al otro juego de registros
+C 0x84ef lee el byte que toca
+C 0x84f0 DE al byte siguiente, para la proxima
+C 0x84f1 0x11?
+C 0x84f3 no: adelante, a 0x8502
+C 0x84f5 HL al byte siguiente, para la proxima
+C 0x84f6 vuelve a los de antes
+C 0x84f7 7: para sumarlo
+C 0x84fa HL + 7: para sumarlo
+C 0x84fb recupera el A guardado
+C 0x84fd no: atras, a 0x84ED
+C 0x84ff adelante, a 0x8588
+C 0x8502 bit 0 de A?
+C 0x8504 no: adelante, a 0x8533
+C 0x8506 A: solo los bits de 0xFE
+C 0x8508 lo guarda donde apunta HL
+C 0x8509 HL al byte siguiente, para la proxima
+C 0x850a cambia al otro juego de registros
+C 0x850d DE otra vez, como en 0x84E4
+C 0x8510 lo guarda donde apunta HL
+C 0x8512 HL al byte siguiente, que es el que toca
+C 0x8514 lo guarda donde apunta HL
+C 0x8515 HL al byte siguiente, para la proxima
+C 0x8516 DE, con lo que habia en HL
+C 0x8519 lo guarda donde apunta HL
+C 0x851b HL al byte siguiente, que es el que toca
+C 0x851d lo guarda donde apunta HL
+C 0x851e HL al byte siguiente, para la proxima
+C 0x851f DE, con lo que habia en BC
+C 0x8522 lo guarda donde apunta HL
+C 0x8524 HL al byte siguiente, que es el que toca
+C 0x8526 lo guarda donde apunta HL
+C 0x8527 HL al byte siguiente, para la proxima
+C 0x8528 saca DE, que se guardo antes de llegar aqui
+C 0x852b lo guarda donde apunta HL
+C 0x852c HL al byte siguiente, para la proxima
+C 0x852d guarda A en el otro juego
+C 0x852f no: atras, a 0x84ED
+C 0x8531 adelante, a 0x8588
+C 0x8533 0x10?
+C 0x8535 si: adelante, a 0x8538
+C 0x8537 lo guarda donde apunta HL
+C 0x8538 HL al byte siguiente, para la proxima
+C 0x8539 vuelve a los de antes
+C 0x853c saca DE, que se guardo antes de llegar aqui
+C 0x8544 lo guarda donde apunta HL
+C 0x8545 HL al byte siguiente, para la proxima
+C 0x8546 saca DE, que se guardo antes de llegar aqui
+C 0x854e lo guarda donde apunta HL
+C 0x854f HL al byte siguiente, para la proxima
+C 0x8550 saca DE, que se guardo antes de llegar aqui
+C 0x8558 lo guarda donde apunta HL
+C 0x8559 HL al byte siguiente, para la proxima
+C 0x855a saca DE, que se guardo antes de llegar aqui
+C 0x8562 lo guarda donde apunta HL
+C 0x8563 HL al byte siguiente, para la proxima
+C 0x8564 saca DE, que se guardo antes de llegar aqui
+C 0x856c lo guarda donde apunta HL
+C 0x856d HL al byte siguiente, para la proxima
+C 0x856e saca DE, que se guardo antes de llegar aqui
+C 0x8576 lo guarda donde apunta HL
+C 0x8577 HL al byte siguiente, para la proxima
+C 0x8578 saca DE, que se guardo antes de llegar aqui
+C 0x8580 lo guarda donde apunta HL
+C 0x8581 HL al byte siguiente, para la proxima
+C 0x8582 saca DE, que se guardo antes de llegar aqui
+C 0x8583 recupera el A guardado
+C 0x8585 no: atras, a 0x84ED
+C 0x8588 lo escribe dentro de la instruccion de 0x858C
+C 0x858c el numero se escribe aqui desde 0x8588
+C 0x858f el numero se escribe aqui desde 0x84E5
+C 0x8592 vuelven las interrupciones
+C 0x8593 saca DE, que se guardo antes de llegar aqui
+C 0x8594 HL pasa a DE, y al reves
+C 0x8595 112: para restarlo
+C 0x8598 HL - 112: para restarlo
+C 0x859a HL pasa a DE, y al reves
+C 0x859b cambia al otro juego de registros
+C 0x859c saca HL, que se guardo antes de llegar aqui
+C 0x859d 14: para restarlo
+C 0x85a0 HL - 14: para restarlo
+C 0x85a2 vuelve a los de antes
+C 0x85a3 saca BC, que se guardo antes de llegar aqui
+C 0x85a5 no: atras, a 0x84E0
+C 0x85a8 fin de pinta_una_figura_del_reves
+C 0x85a9 donde cae en el bufer
+C 0x85ac guarda BC: hace falta para otra cosa
+C 0x85ad cambia al otro juego de registros
+C 0x85ae guarda HL, que saldra en BC
+C 0x85af vuelve a los de antes
+C 0x85b0 guarda DE, que saldra en BC
+C 0x85b1 lo escribe dentro de la instruccion de 0x862C
+C 0x85b5 sin interrupciones: va a usar la pila o el VDP
+C 0x85b7 HL pasa a DE, y al reves
+C 0x85b9 guarda A en el otro juego
+C 0x85ba cambia al otro juego de registros
+C 0x85bb lee el byte que toca
+C 0x85bc DE al byte siguiente, para la proxima
+C 0x85bd 0x11?
+C 0x85bf no: adelante, a 0x85CD
+C 0x85c1 HL al byte siguiente, para la proxima
+C 0x85c2 vuelve a los de antes
+C 0x85c3 7: para sumarlo
+C 0x85c6 HL + 7: para sumarlo
+C 0x85c7 recupera el A guardado
+C 0x85c9 no: atras, a 0x85B9
+C 0x85cb adelante, a 0x8625
+C 0x85cd bit 0 de A?
+C 0x85cf no: adelante, a 0x85EE
+C 0x85d1 A: solo los bits de 0xFE
+C 0x85d3 lo guarda donde apunta HL
+C 0x85d4 HL al byte siguiente, que es el que toca
+C 0x85d5 cambia al otro juego de registros
+C 0x85d6 BC, con lo que habia en DE
+C 0x85d8 HL al byte siguiente, que es el que toca
+C 0x85da HL al byte siguiente, que es el que toca
+C 0x85db BC, con lo que habia en HL
+C 0x85dd HL al byte siguiente, que es el que toca
+C 0x85df HL al byte siguiente, que es el que toca
+C 0x85e0 BC otra vez, como en 0x85AC
+C 0x85e2 HL al byte siguiente, que es el que toca
+C 0x85e4 HL al byte siguiente, que es el que toca
+C 0x85e5 saca BC, que se guardo antes de llegar aqui
+C 0x85e7 HL al byte siguiente, para la proxima
+C 0x85e8 guarda A en el otro juego
+C 0x85ea no: atras, a 0x85B9
+C 0x85ec adelante, a 0x8625
+C 0x85ee 0x10?
+C 0x85f0 si: adelante, a 0x85F3
+C 0x85f2 lo guarda donde apunta HL
+C 0x85f3 HL al byte siguiente, que es el que toca
+C 0x85f4 vuelve a los de antes
+C 0x85f5 saca BC, que se guardo antes de llegar aqui
+C 0x85f6 lee el byte que toca
+C 0x85f9 lo guarda donde apunta HL
+C 0x85fa HL al byte siguiente, que es el que toca
+C 0x85fb saca BC, que se guardo antes de llegar aqui
+C 0x85fc lee el byte que toca
+C 0x85ff lo guarda donde apunta HL
+C 0x8600 HL al byte siguiente, que es el que toca
+C 0x8601 saca BC, que se guardo antes de llegar aqui
+C 0x8602 lee el byte que toca
+C 0x8605 lo guarda donde apunta HL
+C 0x8606 HL al byte siguiente, que es el que toca
+C 0x8607 saca BC, que se guardo antes de llegar aqui
+C 0x8608 lee el byte que toca
+C 0x860b lo guarda donde apunta HL
+C 0x860c HL al byte siguiente, que es el que toca
+C 0x860d saca BC, que se guardo antes de llegar aqui
+C 0x860e lee el byte que toca
+C 0x8611 lo guarda donde apunta HL
+C 0x8612 HL al byte siguiente, que es el que toca
+C 0x8613 saca BC, que se guardo antes de llegar aqui
+C 0x8614 lee el byte que toca
+C 0x8617 lo guarda donde apunta HL
+C 0x8618 HL al byte siguiente, que es el que toca
+C 0x8619 saca BC, que se guardo antes de llegar aqui
+C 0x861a lee el byte que toca
+C 0x861d lo guarda donde apunta HL
+C 0x861e HL al byte siguiente, para la proxima
+C 0x861f saca BC, que se guardo antes de llegar aqui
+C 0x8620 recupera el A guardado
+C 0x8622 no: atras, a 0x85B9
+C 0x8625 lo escribe dentro de la instruccion de 0x8629
+C 0x8629 el numero se escribe aqui desde 0x8625
+C 0x862c el numero se escribe aqui desde 0x85B1
+C 0x862f vuelven las interrupciones
+C 0x8630 saca DE, que se guardo antes de llegar aqui
+C 0x8631 112: para sumarlo
+C 0x8634 HL pasa a DE, y al reves
+C 0x8635 HL + 112: para sumarlo
+C 0x8636 HL pasa a DE, y al reves
+C 0x8637 cambia al otro juego de registros
+C 0x8638 saca HL, que se guardo antes de llegar aqui
+C 0x8639 14: para sumarlo
+C 0x863c HL + 14: para sumarlo
+C 0x863d vuelve a los de antes
+C 0x863e saca BC, que se guardo antes de llegar aqui
+C 0x8640 no: atras, a 0x85AC
+C 0x8643 fin de pinta_una_figura_del_reves
+C 0x8644 guarda A en el otro juego
+C 0x8646 guarda DE: hace falta para otra cosa
+C 0x8648 H a cero, para multiplicar solo L
+C 0x864b H a cero, para multiplicar solo L, a D
+C 0x864c HL x 2, y ya esta
+C 0x864d HL + DE
+C 0x864e HL x 2, y ya esta
+C 0x864f HL + DE
+C 0x8650 HL x 2, y ya esta
+C 0x8651 DE otra vez, como en 0x8646
+C 0x8653 A: solo los bits de 7
+C 0x8656 E: entre 2
+C 0x8658 E: entre 2
+C 0x865a E: entre 2
+C 0x865c D a cero: solo cuenta E
+C 0x865e HL + DE
+C 0x865f HL pasa a DE, y al reves
+C 0x8660 el bufer de puntos
+C 0x8663 el bufer de puntos + DE
+C 0x8664 guarda HL, que saldra en DE
+C 0x8665 cambia al otro juego de registros
+C 0x8666 DE, con lo que habia en HL
+C 0x8667 4?
+C 0x8669 si: adelante, a 0x866C
+C 0x866b DE al byte siguiente, para la proxima
+C 0x866c vuelve a los de antes
+C 0x866d HL pasa a DE, y al reves
+C 0x866e HL x 2, y quedan 2
+C 0x866f HL x 2, y quedan 1
+C 0x8670 HL x 2, y ya esta
+C 0x8672 D a cero: solo cuenta E
+C 0x8674 HL + DE
+C 0x8675 2278: para sumarlo
+C 0x8678 HL + 2278: para sumarlo
+C 0x8679 HL pasa a DE, y al reves
+C 0x867a recupera el A guardado
+C 0x867c H a cero, para multiplicar solo L
+C 0x867e HL x 2, y quedan 1
+C 0x867f HL x 2, y ya esta
+C 0x8680 la lista de figuras
+C 0x8683 HL + la lista de figuras
+C 0x8684 B, de la lista de figuras
+C 0x8685 HL al byte siguiente, que es el que toca
+C 0x8686 C, de la lista de figuras
+C 0x8687 HL al byte siguiente, que es el que toca
+C 0x8688 lee el byte que toca
+C 0x8689 HL al byte siguiente, que es el que toca
+C 0x868a H, de la lista de figuras
+C 0x868b la lista de figuras, a L
+C 0x868c guarda HL: el bucle lo gasta
+C 0x868d guarda HL: el bucle lo gasta
+C 0x868e guarda BC: hace falta para otra cosa
+C 0x868f cambia al otro juego de registros
+C 0x8690 BC otra vez, como en 0x868E
+C 0x8691 A a cero, y sin acarreo
+C 0x8693 repite desde 0x8692, B vueltas
+C 0x8696 HL otra vez, como en 0x868D
+C 0x8697 HL + BC
+C 0x8699 HL pasa a DE, y al reves
+C 0x869a vuelve a los de antes
+C 0x869b HL otra vez, como en 0x868C
+C 0x869c fin de donde_cae_en_el_bufer
+C 0x869d donde cae en el bufer
+C 0x86a2 guarda HL: hace falta para otra cosa
+C 0x86a3 guarda DE: hace falta para otra cosa
+C 0x86a5 H a cero, para multiplicar solo L
+C 0x86a8 H a cero, para multiplicar solo L, a D
+C 0x86a9 HL x 2, y ya esta
+C 0x86aa HL + DE
+C 0x86ab HL x 2, y ya esta
+C 0x86ac HL + DE
+C 0x86ad HL x 2, y ya esta
+C 0x86ae DE otra vez, como en 0x86A3
+C 0x86af guarda HL, que saldra en BC
+C 0x86b0 cambia al otro juego de registros
+C 0x86b1 BC, con lo que habia en HL
+C 0x86b2 HL + BC
+C 0x86b3 vuelve a los de antes
+C 0x86b4 x 8: BC, con lo que habia en HL
+C 0x86b5 x 8: BC, con lo que habia en HL
+C 0x86b6 x 8: BC, con lo que habia en HL
+C 0x86b7 HL + DE
+C 0x86b8 HL pasa a DE, y al reves
+C 0x86b9 HL otra vez, como en 0x86A2
+C 0x86ba fin de recorta_por_arriba
+C 0x86bb la energia
+C 0x86be lee la energia
+C 0x86bf HL al byte siguiente de la energia
+C 0x86c0 B, de la energia
+C 0x86c1 la energia - la energia
+C 0x86c2 sale de mueve_la_barra_de_energia si es cero
+C 0x86c3 si: adelante, a 0x86CD
+C 0x86c5 la energia - la energia: 5?
+C 0x86c7 si: adelante, a 0x86D3
+C 0x86cb adelante, a 0x86D3
+C 0x86cd la energia - la energia: 0xFC?
+C 0x86cf no: adelante, a 0x86D3
+C 0x86d1 0xFC, para guardarlo en la energia
+C 0x86d3 0xFC, para guardarlo en la energia + la energia
+C 0x86d4 lo guarda en la energia
+C 0x86d5 0xFC + la energia: 0x3F?
+C 0x86d7 si: adelante, a 0x86DB
+C 0x86db sin interrupciones: va a usar la pila o el VDP
+C 0x86dc guarda A y banderas: hace falta para otra cosa
+C 0x86e3 A y banderas otra vez, como en 0x86DC
+C 0x86e5 entre 8: A y banderas otra vez, como
+C 0x86e7 entre 8: A y banderas otra vez, como
+C 0x86e9 entre 8: A y banderas otra vez, como
+C 0x86ec si: adelante, a 0x8709: mascaras de borde
+C 0x86f0 HL pasa a DE, y al reves
+C 0x86f6 a la VRAM
+C 0x86fb a la VRAM
+C 0x8700 a la VRAM
+C 0x8702 64: para sumarlo
+C 0x8705 HL + 64: para sumarlo
+C 0x8706 HL pasa a DE, y al reves
+C 0x8707 repite desde 0x86F0, B vueltas: a la VRAM
+C 0x870a A: solo los bits de 7
+C 0x870c si: adelante, a 0x872D
+C 0x870e mascaras de borde
+C 0x8711 guarda BC: hace falta para otra cosa
+C 0x8713 mascaras de borde + BC
+C 0x8714 lee mascaras de borde
+C 0x8715 HL pasa a DE: mascaras de borde
+C 0x8716 mascaras de borde, a E
+C 0x871b a la VRAM
+C 0x8720 a la VRAM
+C 0x8725 a la VRAM
+C 0x8727 64: para sumarlo
+C 0x872a HL + 64: para sumarlo
+C 0x872b HL pasa a DE, y al reves
+C 0x872c BC otra vez, como en 0x8711
+C 0x872d 0x3F menos C
+C 0x872f 0x3F menos C - C
+C 0x8730 A: entre 2
+C 0x8732 A: entre 2
+C 0x8734 A: entre 2
+C 0x8736 si: adelante, a 0x8754
+C 0x873b HL pasa a DE, y al reves
+C 0x8741 a la VRAM
+C 0x8746 a la VRAM
+C 0x874b a la VRAM
+C 0x874d 64: para sumarlo
+C 0x8750 HL + 64: para sumarlo
+C 0x8751 HL pasa a DE, y al reves
+C 0x8752 repite desde 0x873B, B vueltas: a la VRAM
+C 0x8754 vuelven las interrupciones
+C 0x8755 fin de mueve_la_barra_de_energia
+C 0x875e las vidas
+C 0x8761 lee las vidas
+C 0x8762 las vidas - 1
+C 0x8764 las vidas + 0, con el acarreo
+C 0x8766 HL al byte siguiente de las vidas
+C 0x8767 B, de las vidas
+C 0x8768 las vidas, contra las vidas
+C 0x8769 sale de cuenta_las_vidas si es igual
+C 0x876a si: adelante, a 0x876E
+C 0x876c las vidas + 1
+C 0x876d las vidas + 1
+C 0x876e las vidas - 1
+C 0x876f guarda las vidas en las vidas
+C 0x8770 4, a comparar con las vidas
+C 0x8772 4, a comparar con las vidas, contra las vidas
+C 0x8773 no: adelante, a 0x8776
+C 0x8775 4, a comparar con las vidas, a B
+C 0x8776 sin interrupciones mientras: dieciseis bytes por calavera
+C 0x8777 guarda BC: hace falta para otra cosa (dieciseis bytes por calavera)
+C 0x877e BC otra vez: dieciseis bytes por calavera
+C 0x8780 dieciseis bytes por calavera
+C 0x8781 dieciseis bytes por calavera
+C 0x8782 dieciseis bytes por calavera
+C 0x8783 dieciseis bytes por calavera
+C 0x8785 B a cero: solo cuenta C
+C 0x8787 cuatro dibujos
+C 0x878a cuatro dibujos + BC
+C 0x878b HL pasa a DE: cuatro dibujos
+C 0x878f HL pasa a DE, y al reves
+C 0x8799 no: atras, a 0x8794
+C 0x879b vuelven las interrupciones
+C 0x879c fin de cuenta_las_vidas
+C 0x87dd los disparos que quedan
+C 0x87e0 lee los disparos que quedan
+C 0x87e1 entre 8: los disparos que quedan
+C 0x87e3 entre 8: los disparos que quedan
+C 0x87e5 entre 8: los disparos que quedan
+C 0x87e7 HL al byte siguiente de los disparos que quedan
+C 0x87e8 B, de los disparos que quedan
+C 0x87e9 los disparos que quedan - los disparos que quedan
+C 0x87ea sale de mueve_la_barra_de_los_disparos si es cero
+C 0x87eb los disparos que quedan - 1
+C 0x87ec si: adelante, a 0x87F0
+C 0x87ee los disparos que quedan + 1
+C 0x87ef los disparos que quedan + 1
+C 0x87f0 los disparos que quedan, a A
+C 0x87f1 lo guarda en los disparos que quedan
+C 0x87f2 los disparos que quedan: 0x60?
+C 0x87f4 si: adelante, a 0x87F8
+C 0x87f8 sin interrupciones mientras: pinta un cargador
+C 0x87f9 guarda A y banderas: hace falta para otra cosa (pinta un cargador)
+C 0x8800 A y banderas otra vez: pinta un cargador
+C 0x8801 guarda A y banderas mientras llama a pinta_un_cargador
+C 0x8802 pinta un cargador
+C 0x8805 A y banderas otra vez, como en 0x8801
+C 0x8806 A - 4
+C 0x8808 no: adelante, a 0x880B: pinta un cargador
+C 0x880a A a cero, para pinta un cargador
+C 0x880b guarda A y banderas mientras llama a pinta_un_cargador
+C 0x880c pinta un cargador
+C 0x880f A y banderas otra vez, como en 0x880B
+C 0x8810 A - 4
+C 0x8812 no: pinta un cargador
+C 0x8814 A a cero, y sin acarreo
+C 0x8815 5?
+C 0x8817 si: adelante, a 0x881B: cuarenta y ocho bytes por dibujo
+C 0x881c cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x881e cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x881f cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8820 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8821 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8822 los dibujos de la barra
+C 0x8825 0 vueltas
+C 0x8828 los dibujos de la barra + BC
+C 0x8829 HL pasa a DE: los dibujos de la barra
+C 0x882d HL pasa a DE, y al reves
+C 0x882e guarda HL: el bucle lo gasta
+C 0x8831 48 vueltas
+C 0x8835 HL al byte siguiente, para la proxima
+C 0x8836 repite desde 0x8833, 48 vueltas
+C 0x8838 HL pasa a DE, y al reves
+C 0x8839 64: para sumarlo
+C 0x883c HL + 64: para sumarlo
+C 0x8840 HL pasa a DE, y al reves
+C 0x8841 HL otra vez: 48 vueltas
+C 0x8842 HL al byte siguiente, para la proxima
+C 0x8845 48 vueltas
+C 0x8849 HL al byte siguiente, para la proxima
+C 0x884a repite desde 0x8847, 48 vueltas
+C 0x884c 0x0040: a lo que se suma
+C 0x884f 0x0040: a lo que se suma + DE
+C 0x8850 HL pasa a DE, y al reves
+C 0x8851 vuelven las interrupciones
+C 0x8852 fin de pinta_un_cargador
+C 0x8946 vuelven las interrupciones
+C 0x8947 el bufer de puntos
+C 0x894d lee el bufer de puntos
+C 0x894e el bufer de puntos: solo los bits de 0xF0
+C 0x8950 lo guarda en el bufer de puntos
+C 0x8951 HL al byte siguiente de el bufer de puntos
+C 0x8952 BC, al byte de antes
+C 0x8955 no: atras, a 0x894D
+C 0x895f 16 vueltas
+C 0x8961 guarda BC mientras llama a sube_la_pantalla
+C 0x8962 guarda HL mientras llama a sube_la_pantalla
+C 0x8966 16: para sumarlo
+C 0x896b HL + 16: para sumarlo
+C 0x896c BC, al byte de antes
+C 0x896f no: atras, a 0x8969
+C 0x8972 del bufer a la VRAM
+C 0x8975 HL otra vez, como en 0x8962
+C 0x8976 HL, al byte de antes
+C 0x8977 BC otra vez, como en 0x8961
+C 0x8978 repite desde 0x8961, 16 vueltas
+C 0x897a fin de apaga_la_pantalla
+C 0x8987 si el punto parpadea
+C 0x898a si el punto parpadea, con los bits de 1 del reves
+C 0x898c guarda si el punto parpadea
+C 0x898f sin interrupciones mientras: lo que se ha avanzado
+C 0x8990 si: adelante, a 0x89C8: donde esta el punto
+C 0x8992 lo que se ha avanzado
+C 0x8995 lo que se ha avanzado, byte bajo, a A
+C 0x8996 entre 2: lo que se ha avanzado
+C 0x8998 lo que se ha avanzado, byte bajo: a la derecha: el bit 0 sale al acarreo
+C 0x8999 entre 2: lo que se ha avanzado
+C 0x899b lo que se ha avanzado, byte bajo: a la derecha: el bit 0 sale al acarreo
+C 0x899c entre 2: lo que se ha avanzado
+C 0x899e lo que se ha avanzado, byte bajo: a la derecha: el bit 0 sale al acarreo
+C 0x899f lo que se ha avanzado, byte alto: entre 2
+C 0x89a1 lo que se ha avanzado, byte bajo: a la derecha: el bit 0 sale al acarreo
+C 0x89a2 lo que se ha avanzado, byte alto: entre 2
+C 0x89a4 lo que se ha avanzado, byte bajo: a la derecha: el bit 0 sale al acarreo
+C 0x89a5 lo que se ha avanzado, byte bajo, a L
+C 0x89a6 lo que se ha avanzado, byte bajo: entre 2
+C 0x89a8 lo que se ha avanzado, byte bajo + lo que se ha avanzado, byte bajo
+C 0x89a9 lo que se ha avanzado, byte bajo: entre 2
+C 0x89ab lo que se ha avanzado, byte bajo: entre 2
+C 0x89ad lo que se ha avanzado + lo que se ha - lo que se ha avanzado, byte bajo
+C 0x89ae lo que se ha avanzado + lo - lo que se ha avanzado, a C
+C 0x89af lo que se ha avanzado + lo - lo que se ha avanzado: entre 2
+C 0x89b1 lo que se ha avanzado + lo - lo que se ha avanzado: entre 2
+C 0x89b3 lo que se ha avanzado + lo - lo que se ha avanzado: entre 2
+C 0x89b5 sin interrupciones mientras: donde esta el punto
+C 0x89b9 lo que se ha avanzado + lo - lo que se + E
+C 0x89be HL pasa a DE, y al reves
+C 0x89bf guarda donde esta el punto
+C 0x89c3 A: solo los bits de 7
+C 0x89c5 guarda que punto es
+C 0x89c8 sin interrupciones mientras: donde esta el punto
+C 0x89c9 donde esta el punto
+C 0x89cc que punto es
+C 0x89cf que punto es, a B
+C 0x89d0 guarda A en el otro juego
+C 0x89d1 A a cero, y sin acarreo
+C 0x89d5 A: a la derecha: el bit 0 sale al acarreo
+C 0x89d6 C: a la derecha, con el acarreo
+C 0x89d8 repite desde 0x89D5, B vueltas
+C 0x89de sin interrupciones mientras: a la VRAM
+C 0x89df a la VRAM
+C 0x89ea a la VRAM
+C 0x89ef a la VRAM
+C 0x89f4 a la VRAM
+C 0x89f6 64: para sumarlo
+C 0x89f9 HL + 64: para sumarlo
+C 0x89fd sin interrupciones mientras: a la VRAM
+C 0x89fe a la VRAM
+C 0x8a09 a la VRAM
+C 0x8a0e a la VRAM
+C 0x8a13 a la VRAM
+C 0x8a1a vuelven las interrupciones
+C 0x8a1b fin de pinta_por_donde_vas
+C 0x8a20 guarda A y banderas: hace falta para otra cosa (el sonido que suena)
+C 0x8a21 guarda BC: hace falta para otra cosa (el sonido que suena)
+C 0x8a23 el sonido que suena
+C 0x8a26 el sonido que suena, contra B
+C 0x8a27 no: adelante, a 0x8A3A: el sonido que se pide
+C 0x8a29 el sonido que se pide
+C 0x8a2c es 0xFF? (el sonido que se pide)
+C 0x8a2e no: adelante, a 0x8A3E
+C 0x8a30 guarda HL: hace falta para otra cosa (por donde va el sonido)
+C 0x8a31 por donde va el sonido
+C 0x8a34 lee por donde va el sonido
+C 0x8a35 HL otra vez: el sonido que se pide
+C 0x8a36 es 0xFF?
+C 0x8a38 no: adelante, a 0x8A3E
+C 0x8a3b guarda el sonido que se pide
+C 0x8a3e BC otra vez, como en 0x8A21
+C 0x8a3f A y banderas otra vez, como en 0x8A20
+C 0x8a40 fin de pide_un_sonido
+C 0x8a46 el sonido que se pide
+C 0x8a49 lee el sonido que se pide
+C 0x8a4a es 0xFF?
+C 0x8a4c si: adelante, a 0x8A64
+C 0x8a4e 0xFF, en el sonido que se pide
+C 0x8a50 la voz y la partitura
+C 0x8a53 el sonido que se pide, a B
+C 0x8a54 x 2: el sonido que se pide
+C 0x8a55 el sonido que se pide + el sonido que + el sonido que se pide
+C 0x8a56 el sonido que se pide + el + el sonido + la voz y la partitura, byte bajo
+C 0x8a57 el sonido que se pide + el + + la voz y la, a L
+C 0x8a59 A + 0, con el acarreo
+C 0x8a5c lee el byte que toca
+C 0x8a5d HL al byte siguiente, que es el que toca
+C 0x8a5e E, byte bajo de la direccion leida
+C 0x8a5f HL al byte siguiente, que es el que toca
+C 0x8a60 D, byte alto de la direccion leida
+C 0x8a67 fin de toca_los_sonidos
+C 0x8b21 los bytes girados
+C 0x8b24 0 vueltas
+C 0x8b28 bit 0 de los bytes girados, byte bajo?
+C 0x8b2a no: adelante, a 0x8B2E
+C 0x8b2c pone el bit 7 de A
+C 0x8b2e bit 1 de los bytes girados, byte bajo?
+C 0x8b30 no: adelante, a 0x8B34
+C 0x8b32 pone el bit 6 de A
+C 0x8b34 bit 2 de los bytes girados, byte bajo?
+C 0x8b36 no: adelante, a 0x8B3A
+C 0x8b38 pone el bit 5 de A
+C 0x8b3a bit 3 de los bytes girados, byte bajo?
+C 0x8b3c no: adelante, a 0x8B40
+C 0x8b3e pone el bit 4 de A
+C 0x8b40 bit 4 de los bytes girados, byte bajo?
+C 0x8b42 no: adelante, a 0x8B46
+C 0x8b44 pone el bit 3 de A
+C 0x8b46 bit 5 de los bytes girados, byte bajo?
+C 0x8b48 no: adelante, a 0x8B4C
+C 0x8b4a pone el bit 2 de A
+C 0x8b4c bit 6 de los bytes girados, byte bajo?
+C 0x8b4e no: adelante, a 0x8B52
+C 0x8b50 pone el bit 1 de A
+C 0x8b52 bit 7 de los bytes girados, byte bajo?
+C 0x8b54 no: adelante, a 0x8B58
+C 0x8b56 pone el bit 0 de A
+C 0x8b58 lo guarda en los bytes girados
+C 0x8b59 los bytes girados, byte bajo + 1
+C 0x8b5a repite desde 0x8B26, 256 vueltas
+C 0x8b5c fin de tabla_de_bytes_girados
+C 0x8b5d HL al byte siguiente, para la proxima
+C 0x8b5e HL al byte siguiente, para la proxima
+C 0x8b5f donde esta la moto
+C 0x8b63 si se pulsa disparo
+C 0x8b66 si se pulsa disparo: es cero?
+C 0x8b67 si: adelante, a 0x8B77: lo que se ha avanzado
+C 0x8b69 donde esta la moto, byte bajo, a A
+C 0x8b6a donde esta la moto, byte bajo: solo los bits de 0xFC
+C 0x8b6c donde esta la moto, byte bajo, a E
+C 0x8b6e A + 3
+C 0x8b70 A: solo los bits de 0xF8
+C 0x8b73 guarda donde esta la moto
+C 0x8b77 guarda donde esta la moto, byte bajo
+C 0x8b78 HL al byte siguiente, que es el que toca
+C 0x8b7a HL al byte siguiente, que es el que toca
+C 0x8b7b lo que se ha avanzado
+C 0x8b7f guarda lo que se ha avanzado, byte bajo
+C 0x8b80 HL al byte siguiente, que es el que toca
+C 0x8b81 guarda lo que se ha avanzado, byte alto
+C 0x8b82 HL al byte siguiente, que es el que toca
+C 0x8b83 los puntos sueltos de la moto
+C 0x8b86 lo guarda donde apunta HL: los puntos sueltos de la moto
+C 0x8b87 HL al byte siguiente, para la proxima
+C 0x8b88 los puntos sueltos de la moto: es cero?
+C 0x8b89 donde esta la moto, byte bajo, a A
+C 0x8b8a si: adelante, a 0x8B8E: el dibujo de la moto
+C 0x8b8c donde esta la moto, byte bajo, con los bits de 3 del reves
+C 0x8b8e donde esta la moto, byte bajo: solo los bits de 3
+C 0x8b90 donde esta la moto, byte bajo, a E
+C 0x8b91 el dibujo de la moto
+C 0x8b94 el dibujo de la moto + donde esta la moto, byte bajo
+C 0x8b95 lo guarda donde apunta HL: el dibujo de la moto
+C 0x8b96 doce filas de once por cinco
+C 0x8b99 donde esta la moto
+C 0x8b9d marca un disparo enemigo
+C 0x8ba0 sale sin acarreo, y con Z si A es cero
+C 0x8ba1 sale con Z si A es cero, y sin acarreo de pinta_la_mirilla_de_la_moto
+C 0x8ba2 guarda HL mientras llama a que_hay_en_un_sitio_cercano
+C 0x8ba3 guarda HL: hace falta para otra cosa (si se pulsa arriba)
+C 0x8ba4 7: para sumarlo
+C 0x8ba7 HL + 7: para sumarlo
+C 0x8ba8 si se pulsa arriba
+C 0x8bab si se pulsa arriba: es cero?
+C 0x8bac 0, para guardarlo donde apunta HL
+C 0x8bae si: adelante, a 0x8BB2: si se pulsa izquierda
+C 0x8bb0 4, para guardarlo donde apunta HL
+C 0x8bb2 lo guarda donde apunta HL
+C 0x8bb3 HL, al byte de antes de 7: para sumarlo
+C 0x8bb4 si se pulsa izquierda
+C 0x8bb7 si se pulsa izquierda, a C
+C 0x8bb8 si se pulsa derecha
+C 0x8bbb si se pulsa derecha, comparado, bit a bit, con si se pulsa izquierda
+C 0x8bbc guarda si se pulsa izquierda en 7: para sumarlo
+C 0x8bbd HL al byte siguiente, que es el que toca
+C 0x8bbe si: adelante, a 0x8BC2: la espera de la moto nueva
+C 0x8bc0 8, en 7: para sumarlo
+C 0x8bc2 la espera de la moto nueva
+C 0x8bc5 la espera de la moto nueva - 1
+C 0x8bc7 la espera de la moto nueva + 0, con el acarreo
+C 0x8bc9 guarda la espera de la moto nueva
+C 0x8bcc si: adelante, a 0x8BD6: donde esta la moto
+C 0x8bce HL otra vez, como en 0x8BA3
+C 0x8bcf 10: para sumarlo
+C 0x8bd2 HL + 10: para sumarlo
+C 0x8bd3 suma lo que piden las teclas, con tope
+C 0x8bd6 donde esta la moto
+C 0x8bda donde esta la moto, byte bajo, a A
+C 0x8bdb donde esta la moto, byte bajo + 6
+C 0x8bdd donde esta la moto, byte bajo, a E
+C 0x8bdf A + 4
+C 0x8be5 que hay en un sitio cercano
+C 0x8be8 HL otra vez, como en 0x8BA2
+C 0x8be9 10: para sumarlo
+C 0x8bec HL + 10: para sumarlo
+C 0x8bed guarda A y banderas, que saldra en HL
+C 0x8bee bit 7 de A?
+C 0x8bf0 no: adelante, a 0x8C14
+C 0x8bf2 guarda A y banderas mientras llama a pide_un_sonido
+C 0x8bf5 si no suena otro de mas prisa
+C 0x8bf8 A y banderas otra vez: la energia
+C 0x8bf9 0x8F?
+C 0x8bfb si: adelante, a 0x8C0B: la energia
+C 0x8bfd la energia
+C 0x8c00 la energia: 0x0C?
+C 0x8c02 si: adelante, a 0x8C0B: la energia
+C 0x8c04 la energia - 0x0B
+C 0x8c06 guarda la energia
+C 0x8c09 adelante, a 0x8C14
+C 0x8c0b A a cero, para la energia
+C 0x8c0c guarda la energia
+C 0x8c0f HL, con lo que habia en A y banderas
+C 0x8c10 saca HL, que se guardo antes de llegar aqui
+C 0x8c11 moto que explota
+C 0x8c14 saca A y banderas, que se guardo antes de llegar aqui
+C 0x8c15 A: solo los bits de 0x7F
+C 0x8c17 0?
+C 0x8c19 si: suma lo que piden las teclas, con tope
+C 0x8c1b guarda A y banderas mientras llama a pide_un_sonido
+C 0x8c1c guarda HL mientras llama a pide_un_sonido
+C 0x8c1f si no suena otro de mas prisa
+C 0x8c22 HL otra vez, como en 0x8C1C
+C 0x8c23 A y banderas otra vez, como en 0x8C1B
+C 0x8c24 1?
+C 0x8c26 no: adelante, a 0x8C2F
+C 0x8c28 HL al byte siguiente, para la proxima
+C 0x8c29 HL al byte siguiente, que es el que toca
+C 0x8c2c HL al byte siguiente, para la proxima
+C 0x8c2d adelante, a 0x8C38
+C 0x8c2f 2?
+C 0x8c31 no: adelante, a 0x8C4B
+C 0x8c33 HL al byte siguiente, para la proxima
+C 0x8c34 HL al byte siguiente, que es el que toca
+C 0x8c37 HL al byte siguiente, que es el que toca
+C 0x8c38 A a cero, para si se pulsa arriba
+C 0x8c3b HL, al byte de antes
+C 0x8c3c HL, al byte de antes
+C 0x8c3d HL, al byte de antes
+C 0x8c3e guarda si se pulsa arriba
+C 0x8c41 guarda si se pulsa abajo
+C 0x8c44 3, para la espera despues de un choque
+C 0x8c46 guarda la espera despues de un choque
+C 0x8c49 suma lo que piden las teclas, con tope
+C 0x8c4b 4?
+C 0x8c4d no: adelante, a 0x8C54
+C 0x8c51 HL al byte siguiente, para la proxima
+C 0x8c52 adelante, a 0x8C5B: si se pulsa derecha
+C 0x8c54 3?
+C 0x8c56 no: suma lo que piden las teclas, con tope
+C 0x8c5a HL al byte siguiente, que es el que toca
+C 0x8c5b A a cero, y sin acarreo
+C 0x8c5c lo guarda donde apunta HL
+C 0x8c5d HL, al byte de antes
+C 0x8c5e guarda si se pulsa derecha
+C 0x8c61 guarda si se pulsa izquierda
+C 0x8c64 2, para la espera despues de un choque
+C 0x8c66 guarda la espera despues de un choque
+C 0x8c69 la espera despues de un choque
+C 0x8c6c la espera despues de un choque - 1
+C 0x8c6e la espera despues de un choque + 0, con el acarreo
+C 0x8c70 guarda la espera despues de un choque
+C 0x8c73 no: adelante, a 0x8CD8: con velocidad y resto
+C 0x8c75 si se pulsa derecha
+C 0x8c78 si se pulsa derecha, a C
+C 0x8c79 si se pulsa izquierda
+C 0x8c7c si se pulsa izquierda, con el signo cambiado
+C 0x8c7e si se pulsa izquierda + si se pulsa derecha
+C 0x8c7f si se pulsa izquierda + si se pulsa + si se pulsa izquierda + si se pulsa
+C 0x8c80 si se pulsa izquierda + si se + si se + si se pulsa izquierda + si se + si se
+C 0x8c81 si se pulsa izquierda + si se + si se + si se pulsa izquierda + si se + si se
+C 0x8c82 si se pulsa izquierda + si se + si se + si se pulsa izquierda + si se + si se
+C 0x8c83 si se pulsa izquierda + si se + si se + 10: para sumarlo
+C 0x8c84 si se pulsa izquierda + si se + 10: para sumarlo: es cero?
+C 0x8c85 la velocidad es positiva: otro tope
+C 0x8c88 si se pulsa izquierda + si se + 10: para sumarlo, con el signo cambiado
+C 0x8c8a si se pulsa izquierda + si se + 10: para sumarlo: 0x28?
+C 0x8c8c si: adelante, a 0x8C90
+C 0x8c90 A - 5
+C 0x8c92 no: adelante, a 0x8C95
+C 0x8c94 A a cero, y sin acarreo
+C 0x8c95 A, con el signo cambiado
+C 0x8c97 adelante, a 0x8CA4: si se pulsa abajo
+C 0x8c99 si se pulsa izquierda + si se + 10: para sumarlo: 0x28?
+C 0x8c9b si: adelante, a 0x8C9F
+C 0x8c9d 0x28, para guardarlo donde apunta HL
+C 0x8c9f 0x28, para guardarlo donde apunta HL - 5
+C 0x8ca1 no: adelante, a 0x8CA4: si se pulsa abajo
+C 0x8ca3 A a cero, y sin acarreo
+C 0x8ca4 lo guarda donde apunta HL
+C 0x8ca5 HL al byte siguiente, para la proxima
+C 0x8ca6 HL al byte siguiente, para la proxima
+C 0x8ca7 si se pulsa abajo
+C 0x8caa si se pulsa abajo, a C
+C 0x8cab si se pulsa arriba
+C 0x8cae si se pulsa arriba, con el signo cambiado
+C 0x8cb0 si se pulsa arriba + si se pulsa abajo
+C 0x8cb1 si se pulsa arriba + si se pulsa abajo + si se pulsa arriba + si se pulsa abajo
+C 0x8cb2 si se pulsa arriba + si se + si se + si se pulsa arriba + si se + si se
+C 0x8cb3 si se pulsa arriba + si se + + si se + si se pulsa arriba + si se + + si se
+C 0x8cb4 si se pulsa arriba + si se + + si se + si se pulsa arriba + si se + + si se
+C 0x8cb5 si se pulsa arriba + si se + + si se + si se pulsa arriba + si se + + si se
+C 0x8cb6 si se pulsa arriba + si se + + si se + 10: para sumarlo
+C 0x8cb7 si se pulsa arriba + si se + + 10: para sumarlo: es cero?
+C 0x8cb8 la velocidad es positiva: otro tope
+C 0x8cbb si se pulsa arriba + si se + + 10: para sumarlo, con el signo cambiado
+C 0x8cbd si se pulsa arriba + si se + + 10: para sumarlo: 0x28?
+C 0x8cbf si: adelante, a 0x8CC3
+C 0x8cc3 A - 5
+C 0x8cc5 no: adelante, a 0x8CC8
+C 0x8cc7 A a cero, y sin acarreo
+C 0x8cc8 A, con el signo cambiado
+C 0x8cca adelante, a 0x8CD7: con velocidad y resto
+C 0x8ccc si se pulsa arriba + si se + + 10: para sumarlo: 0x28?
+C 0x8cce si: adelante, a 0x8CD2
+C 0x8cd0 0x28, para guardarlo donde apunta HL
+C 0x8cd2 0x28, para guardarlo donde apunta HL - 5
+C 0x8cd4 no: adelante, a 0x8CD7: con velocidad y resto
+C 0x8cd6 A a cero, y sin acarreo
+C 0x8cd7 lo guarda donde apunta HL
+C 0x8cd8 saca HL, que se guardo antes de llegar aqui
+C 0x8cd9 con velocidad y resto, en las tres direcciones
+C 0x8cdc acarreo: empuja_la_moto dice que no
+C 0x8cdd sale con acarreo de empuja_la_moto
+C 0x8cde con velocidad y resto, en las tres direcciones
+C 0x8ce1 donde esta la moto
+C 0x8ce4 donde esta la moto: solo los bits de 0xFC
+C 0x8ce6 guarda donde esta la moto
+C 0x8ce9 A a cero, para los puntos sueltos de la moto
+C 0x8cea guarda los puntos sueltos de la moto
+C 0x8ced la rutina: una vida menos
+C 0x8cf0 guarda una vida menos, byte bajo
+C 0x8cf1 HL al byte siguiente, que es el que toca
+C 0x8cf2 guarda una vida menos, byte alto
+C 0x8cf3 8: para sumarlo
+C 0x8cf6 HL + 8: para sumarlo
+C 0x8cf7 0, para guardarlo donde apunta HL
+C 0x8cf9 lo guarda donde apunta HL
+C 0x8cfa HL, al byte de antes de 8: para sumarlo
+C 0x8cfb lo guarda donde apunta HL
+C 0x8cfc de la lista de su animacion
+C 0x8cff HL, al byte de antes
+C 0x8d00 lo guarda donde apunta HL: de la lista de su animacion
+C 0x8d01 HL al byte siguiente, para la proxima
+C 0x8d02 HL al byte siguiente, para la proxima
+C 0x8d03 HL al byte siguiente, que es el que toca
+C 0x8d04 A a cero, y sin acarreo
+C 0x8d05 lo guarda donde apunta HL
+C 0x8d06 HL al byte siguiente, que es el que toca
+C 0x8d07 lo guarda donde apunta HL
+C 0x8d08 HL al byte siguiente, que es el que toca
+C 0x8d0b HL al byte siguiente, que es el que toca
+C 0x8d0c lo guarda donde apunta HL
+C 0x8d0d A a cero, para si se pulsa disparo
+C 0x8d0e guarda si se pulsa disparo
+C 0x8d11 acarreo: vuelve_a_estar_de_pie dice que no
+C 0x8d12 sale con acarreo de vuelve_a_estar_de_pie
+C 0x8d13 A a cero, para si se pulsa disparo
+C 0x8d14 guarda si se pulsa disparo
+C 0x8d17 guarda HL mientras llama a mueve_una_ficha y siguiente_dibujo
+C 0x8d18 con velocidad y resto, en las tres direcciones
+C 0x8d1b 8: para sumarlo
+C 0x8d1e HL + 8: para sumarlo
+C 0x8d1f de la lista de su animacion
+C 0x8d22 HL, al byte de antes
+C 0x8d23 lo guarda donde apunta HL: de la lista de su animacion
+C 0x8d24 HL otra vez: apaga la pantalla
+C 0x8d25 el acarreo, del reves: ahora avisa de lo contrario
+C 0x8d26 sale de explota_la_moto si hay acarreo
+C 0x8d27 guarda HL mientras llama a apaga_la_pantalla
+C 0x8d28 apaga la pantalla
+C 0x8d2b HL otra vez: las vidas
+C 0x8d2c las vidas
+C 0x8d2f las vidas - 1
+C 0x8d31 las vidas + 0, con el acarreo
+C 0x8d33 guarda las vidas
+C 0x8d36 moto nueva
+C 0x8d39 0x3F, para la energia
+C 0x8d3b guarda la energia
+C 0x8d3e acarreo: muerta dice que no
+C 0x8d3f sale con acarreo de muerta
+C 0x8d40 la rutina: teclas, choques e inercia
+C 0x8d43 guarda teclas, choques e inercia, byte bajo
+C 0x8d44 HL al byte siguiente, que es el que toca
+C 0x8d45 guarda teclas, choques e inercia, byte alto
+C 0x8d46 HL al byte siguiente, que es el que toca
+C 0x8d4b HL al byte siguiente, que es el que toca
+C 0x8d4d 7: para sumarlo
+C 0x8d50 HL + 7: para sumarlo
+C 0x8d51 lo guarda donde apunta HL
+C 0x8d52 HL al byte siguiente, que es el que toca
+C 0x8d53 lo guarda donde apunta HL
+C 0x8d54 HL al byte siguiente, que es el que toca
+C 0x8d55 lo guarda donde apunta HL
+C 0x8d56 HL al byte siguiente, que es el que toca
+C 0x8d57 lo guarda donde apunta HL
+C 0x8d58 0x14, para la espera de la moto nueva
+C 0x8d5a guarda la espera de la moto nueva
+C 0x8d5d A a cero, para si se pulsa disparo
+C 0x8d5e guarda si se pulsa disparo
+C 0x8d61 los enemigos
+C 0x8d64 4 vueltas
+C 0x8d66 la rutina: enemigo guardado
+C 0x8d69 guarda enemigo guardado, byte bajo en los enemigos
+C 0x8d6a HL al byte siguiente de los enemigos
+C 0x8d6b guarda enemigo guardado, byte alto en los enemigos
+C 0x8d6c 19: para sumarlo
+C 0x8d6f los enemigos + 19: para sumarlo
+C 0x8d70 repite desde 0x8D66, 4 vueltas: la rutina: enemigo guardado
+C 0x8d72 las recogidas
+C 0x8d75 3 vueltas
+C 0x8d77 la rutina: recogida guardada
+C 0x8d7a guarda recogida guardada, byte bajo en las recogidas
+C 0x8d7b HL al byte siguiente de las recogidas
+C 0x8d7c guarda recogida guardada, byte alto en las recogidas
+C 0x8d7d 19: para sumarlo
+C 0x8d80 las recogidas + 19: para sumarlo
+C 0x8d81 repite desde 0x8D77, 3 vueltas: la rutina: recogida guardada
+C 0x8d83 acarreo: coloca_a_lorna dice que no
+C 0x8d84 sale con acarreo de coloca_a_lorna
+C 0x8d85 si se pulsa disparo
+C 0x8d88 si se pulsa disparo: es cero?
+C 0x8d89 acarreo: disparo_guardado dice que no
+C 0x8d8a sale de disparo_guardado si es cero
+C 0x8d8b los disparos que quedan
+C 0x8d8e los disparos que quedan: es cero?
+C 0x8d8f acarreo: disparo_guardado dice que no
+C 0x8d90 sale de disparo_guardado si es cero
+C 0x8d91 los disparos que quedan - 1
+C 0x8d93 los disparos que quedan + 0, con el acarreo
+C 0x8d95 guarda los disparos que quedan
+C 0x8d98 0, para la espera entre disparos
+C 0x8d9a guarda la espera entre disparos
+C 0x8d9d guarda HL mientras llama a pide_un_sonido
+C 0x8da1 guarda hacia el fondo, byte bajo
+C 0x8da2 HL al byte siguiente, que es el que toca
+C 0x8da3 guarda hacia el fondo, byte alto
+C 0x8da4 HL al byte siguiente, para la proxima
+C 0x8da5 donde esta la moto
+C 0x8da9 donde esta la moto, byte bajo, a A
+C 0x8daa donde esta la moto, byte bajo - 4
+C 0x8dac lo guarda donde apunta HL: donde esta la moto
+C 0x8dad HL al byte siguiente, que es el que toca
+C 0x8dae donde esta la moto, byte alto, a A
+C 0x8daf donde esta la moto, byte alto + 8
+C 0x8db1 lo guarda donde apunta HL
+C 0x8db2 HL al byte siguiente, para la proxima
+C 0x8db3 lo que se ha avanzado
+C 0x8db7 HL pasa a DE: lo que se ha avanzado
+C 0x8db8 lo que avanza el disparo
+C 0x8dbc lo que se ha avanzado + lo que avanza el disparo
+C 0x8dbd HL pasa a DE: lo que avanza el disparo
+C 0x8dbe BC, uno mas de lo que avanza el disparo
+C 0x8dbf BC, uno mas de lo que avanza el disparo
+C 0x8dc0 guarda lo que avanza el disparo
+C 0x8dc4 guarda lo que se ha avanzado, byte bajo
+C 0x8dc5 HL al byte siguiente, que es el que toca
+C 0x8dc6 guarda lo que se ha avanzado, byte alto
+C 0x8dc7 HL al byte siguiente, que es el que toca
+C 0x8dca HL al byte siguiente, para la proxima
+C 0x8dcf si se pulsa derecha
+C 0x8dd2 si se pulsa derecha: es cero?
+C 0x8dd3 no: adelante, a 0x8DE3
+C 0x8dd9 si se pulsa izquierda
+C 0x8ddc si se pulsa izquierda: es cero?
+C 0x8ddd no: adelante, a 0x8DE3
+C 0x8de4 HL al byte siguiente, para la proxima
+C 0x8de5 HL al byte siguiente, para la proxima
+C 0x8de6 HL al byte siguiente, que es el que toca
+C 0x8de7 A a cero, y sin acarreo
+C 0x8de9 HL al byte siguiente, que es el que toca
+C 0x8dea A a cero, y sin acarreo
+C 0x8deb lo guarda donde apunta HL
+C 0x8dec HL al byte siguiente, que es el que toca
+C 0x8ded lo guarda donde apunta HL
+C 0x8dee HL al byte siguiente, que es el que toca
+C 0x8def lo guarda donde apunta HL
+C 0x8df0 HL al byte siguiente, que es el que toca
+C 0x8df3 HL al byte siguiente, que es el que toca
+C 0x8df4 lo guarda donde apunta HL
+C 0x8df7 si no suena otro de mas prisa
+C 0x8dfa HL otra vez, como en 0x8D9D
+C 0x8dfb guarda HL mientras llama a marca_un_disparo_tuyo
+C 0x8dfc HL al byte siguiente, para la proxima
+C 0x8dfd HL al byte siguiente, que es el que toca
+C 0x8dfe E, byte bajo de la direccion leida
+C 0x8dff HL al byte siguiente, que es el que toca
+C 0x8e00 D, byte alto de la direccion leida
+C 0x8e01 HL al byte siguiente, que es el que toca
+C 0x8e02 lee el byte que toca
+C 0x8e03 HL al byte siguiente, que es el que toca
+C 0x8e06 marca un disparo tuyo
+C 0x8e09 HL otra vez: acelera y mueve una ficha
+C 0x8e0a acelera y mueve una ficha
+C 0x8e0d sale de el_que_te_agarra si acelera_y_mueve_una_ficha vuelve con NC
+C 0x8e11 guarda gasta uno de los que quedan, byte bajo
+C 0x8e12 HL al byte siguiente, que es el que toca
+C 0x8e13 guarda gasta uno de los que quedan, byte alto
+C 0x8e14 acarreo: el_que_te_agarra dice que no
+C 0x8e15 sale con acarreo de el_que_te_agarra
+C 0x8e16 guarda HL: hace falta para otra cosa
+C 0x8e17 10: para sumarlo
+C 0x8e1a HL + 10: para sumarlo
+C 0x8e1b lee el byte que toca
+C 0x8e1c HL al byte siguiente, para la proxima
+C 0x8e1d 10: para sumarlo: es cero?
+C 0x8e1e avanza en positivo: se reparte sin cambiar el signo
+C 0x8e21 10: para sumarlo, con el signo cambiado
+C 0x8e23 10: para sumarlo + 10: para sumarlo
+C 0x8e24 10: para sumarlo + 10: para sumarlo, a E
+C 0x8e25 10: para sumarlo + 10: para sumarlo: entre 2
+C 0x8e27 10: para sumarlo + 10: para sumarlo: entre 2
+C 0x8e29 10: para sumarlo + 10: para sumarlo: entre 2
+C 0x8e2b 10: para sumarlo + 10: para sumarlo: solo los bits de 7
+C 0x8e2d lo guarda donde apunta HL
+C 0x8e2e HL al byte siguiente, para la proxima
+C 0x8e2f 10: para sumarlo + 10: para sumarlo, a A
+C 0x8e30 10: para sumarlo + 10: para sumarlo, con el signo cambiado
+C 0x8e32 10: para sumarlo + 10: para sumarlo, a E
+C 0x8e33 adelante, a 0x8E41: avanza en positivo
+C 0x8e35 10: para sumarlo + 10: para sumarlo
+C 0x8e36 10: para sumarlo + 10: para sumarlo, a E
+C 0x8e37 10: para sumarlo + 10: para sumarlo: entre 2
+C 0x8e39 10: para sumarlo + 10: para sumarlo: entre 2
+C 0x8e3b 10: para sumarlo + 10: para sumarlo: entre 2
+C 0x8e3d 10: para sumarlo + 10: para sumarlo: solo los bits de 7
+C 0x8e3f lo guarda donde apunta HL
+C 0x8e40 HL al byte siguiente, que es el que toca
+C 0x8e41 lee el byte que toca
+C 0x8e42 10: para sumarlo + 4
+C 0x8e44 HL al byte siguiente, para la proxima
+C 0x8e45 10: para sumarlo: es cero?
+C 0x8e46 avanza en positivo: se reparte sin cambiar el signo
+C 0x8e49 10: para sumarlo, con el signo cambiado
+C 0x8e4b 10: para sumarlo + 10: para sumarlo
+C 0x8e4c 10: para sumarlo + 10: para sumarlo, a D
+C 0x8e4d 10: para sumarlo + 10: para sumarlo: entre 2
+C 0x8e4f 10: para sumarlo + 10: para sumarlo: entre 2
+C 0x8e51 10: para sumarlo + 10: para sumarlo: entre 2
+C 0x8e53 10: para sumarlo + 10: para sumarlo: solo los bits de 7
+C 0x8e55 lo guarda donde apunta HL
+C 0x8e56 HL al byte siguiente, para la proxima
+C 0x8e57 10: para sumarlo + 10: para sumarlo, a A
+C 0x8e58 10: para sumarlo + 10: para sumarlo, con el signo cambiado
+C 0x8e5a 10: para sumarlo + 10: para sumarlo, a D
+C 0x8e5b adelante, a 0x8E69
+C 0x8e5d 10: para sumarlo + 10: para sumarlo
+C 0x8e5e 10: para sumarlo + 10: para sumarlo, a D
+C 0x8e5f 10: para sumarlo + 10: para sumarlo: entre 2
+C 0x8e61 10: para sumarlo + 10: para sumarlo: entre 2
+C 0x8e63 10: para sumarlo + 10: para sumarlo: entre 2
+C 0x8e65 10: para sumarlo + 10: para sumarlo: solo los bits de 7
+C 0x8e67 lo guarda donde apunta HL
+C 0x8e68 HL al byte siguiente, que es el que toca
+C 0x8e69 lee el byte que toca
+C 0x8e6a HL al byte siguiente, que es el que toca
+C 0x8e6b 10: para sumarlo + 10: para sumarlo
+C 0x8e6c 10: para sumarlo + 10: para sumarlo, a C
+C 0x8e6d 10: para sumarlo + 10: para sumarlo: entre 2
+C 0x8e6f 10: para sumarlo + 10: para sumarlo: entre 2
+C 0x8e71 10: para sumarlo + 10: para sumarlo: entre 2
+C 0x8e73 10: para sumarlo + 10: para sumarlo: solo los bits de 7
+C 0x8e75 lo guarda donde apunta HL
+C 0x8e76 HL al byte siguiente, para la proxima
+C 0x8e77 10: para sumarlo + 10: para sumarlo, a A
+C 0x8e78 guarda A en el otro juego
+C 0x8e7b quita el acarreo antes de restar
+C 0x8e7c 10: para sumarlo - BC
+C 0x8e7e lee el byte que toca
+C 0x8e7f 10: para sumarlo + 10: para sumarlo + 10: para sumarlo
+C 0x8e80 10: para sumarlo + 10: 0x54?
+C 0x8e82 si: adelante, a 0x8E8A
+C 0x8e84 0x54, para guardarlo donde apunta HL
+C 0x8e86 se ha pasado de la derecha: se queda en el borde
+C 0x8e89 A a cero, y sin acarreo
+C 0x8e8a lo guarda donde apunta HL
+C 0x8e8b HL al byte siguiente, que es el que toca
+C 0x8e8c lee el byte que toca
+C 0x8e8d 10: para sumarlo + 10: para sumarlo + 10: para sumarlo
+C 0x8e8e 10: para sumarlo + 10: 0x48?
+C 0x8e90 si: adelante, a 0x8E98
+C 0x8e92 0x48, para guardarlo donde apunta HL
+C 0x8e94 se ha pasado de abajo: se queda en el borde
+C 0x8e97 A a cero, y sin acarreo
+C 0x8e98 lo guarda donde apunta HL
+C 0x8e99 HL al byte siguiente, que es el que toca
+C 0x8e9a E, byte bajo de la direccion leida
+C 0x8e9b HL al byte siguiente, que es el que toca
+C 0x8e9c D, byte alto de la direccion leida
+C 0x8e9d HL pasa a DE, y al reves
+C 0x8e9e recupera el A guardado
+C 0x8e9f 10: para sumarlo + 10: para sumarlo, a C
+C 0x8ea0 HL + BC
+C 0x8ea1 HL pasa a DE, y al reves
+C 0x8ea2 guarda D en 10: para sumarlo
+C 0x8ea3 HL, al byte de antes de 10: para sumarlo
+C 0x8ea4 guarda E en 10: para sumarlo
+C 0x8ea5 DE al byte siguiente, para la proxima
+C 0x8ea6 DE al byte siguiente, para la proxima
+C 0x8ea7 lo que se ha avanzado
+C 0x8eaa HL pasa a DE: lo que se ha avanzado
+C 0x8eab HL - lo que se ha avanzado
+C 0x8ead HL pasa a DE, y al reves
+C 0x8eae HL otra vez, como en 0x8E16
+C 0x8eaf sale de mueve_una_ficha si hay acarreo
+C 0x8eb1 sin acarreo
+C 0x8eb2 acarreo: mueve_una_ficha dice que no
+C 0x8eb3 sale de mueve_una_ficha si no es cero
+C 0x8eb5 0x10?
+C 0x8eb7 el acarreo, del reves: ahora avisa de lo contrario
+C 0x8eb8 sale con el acarreo del reves de mueve_una_ficha
+C 0x8eb9 12: para sumarlo
+C 0x8ebc HL + 12: para sumarlo
+C 0x8ebd lee el byte que toca
+C 0x8ebe HL al byte siguiente, para la proxima
+C 0x8ebf 12: para sumarlo: es cero?
+C 0x8ec0 4, para guardarlo donde apunta HL
+C 0x8ec2 viene hacia la moto: gana velocidad
+C 0x8ec5 4, para guardarlo donde apunta HL, con el signo cambiado
+C 0x8ec7 4, para guardarlo donde apunta HL + 12: para sumarlo
+C 0x8ec8 lo guarda donde apunta HL
+C 0x8ec9 mira si A es cero
+C 0x8eca 12: para sumarlo, byte bajo + 1
+C 0x8ecb 12: para sumarlo - 12: para sumarlo
+C 0x8ecd con velocidad y resto, en las tres direcciones
+C 0x8ed0 lo que se ha avanzado
+C 0x8ed3 a que distancia toca lo siguiente
+C 0x8ed7 lo que se ha avanzado - a que distancia toca lo siguiente
+C 0x8ed9 sale de lee_el_guion si hay acarreo: a que distancia toca lo siguiente
+C 0x8eda por donde va el guion
+C 0x8edd lee por donde va el guion
+C 0x8ede HL al byte siguiente de por donde va el guion
+C 0x8edf por donde va el guion: 0?
+C 0x8ee1 si: adelante, a 0x8F07: por donde va el guion
+C 0x8ee3 es 0xFF?
+C 0x8ee5 no: adelante, a 0x8EEF
+C 0x8ee7 1, para si se ha llegado al final
+C 0x8ee9 guarda si se ha llegado al final
+C 0x8eec adelante, a 0x8F07: por donde va el guion
+C 0x8eef guarda HL: hace falta para otra cosa
+C 0x8ef0 por donde va el guion, a C
+C 0x8ef1 por donde va el guion: solo los bits de 7
+C 0x8ef3 por donde va el guion + por donde va el guion
+C 0x8ef4 por donde va el guion + por donde va el guion, a E
+C 0x8ef5 D a cero: solo cuenta E
+C 0x8ef7 tres rutinas
+C 0x8efa tres rutinas + DE
+C 0x8efb lee tres rutinas
+C 0x8efc HL al byte siguiente de tres rutinas
+C 0x8efd H, de tres rutinas
+C 0x8efe tres rutinas, a L
+C 0x8eff por donde va el guion, a A
+C 0x8f00 lo escribe dentro de la instruccion de 0x8F04
+C 0x8f03 HL otra vez, como en 0x8EEF
+C 0x8f07 lee el byte que toca
+C 0x8f08 HL al byte siguiente, para la proxima
+C 0x8f09 A es cero?
+C 0x8f0a si: atras, a 0x8EDD
+C 0x8f0c guarda por donde va el guion
+C 0x8f10 H a cero, para multiplicar solo L
+C 0x8f12 x 4: por donde va el guion
+C 0x8f13 x 4: por donde va el guion
+C 0x8f14 a que distancia toca lo siguiente
+C 0x8f18 HL + a que distancia toca lo siguiente
+C 0x8f19 guarda a que distancia toca lo siguiente
+C 0x8f1c fin de lee_el_guion
+C 0x8f23 guarda que recogida toca
+C 0x8f26 fin de guion_recogida
+C 0x8f27 guarda el segundo dato del guion
+C 0x8f2a fin de guion_segundo_dato
+C 0x8f2b A: entre 2
+C 0x8f2d A: entre 2
+C 0x8f2f A: entre 2
+C 0x8f32 B a cero: solo cuenta C
+C 0x8f34 HL pasa a DE, y al reves
+C 0x8f35 que enemigos tocan
+C 0x8f38 que enemigos tocan + BC
+C 0x8f39 HL pasa a DE: que enemigos tocan
+C 0x8f3a copia un byte a que enemigos tocan
+C 0x8f3c fin de guion_enemigo
+C 0x8f3d que recogida toca
+C 0x8f40 que recogida toca: es cero?
+C 0x8f41 acarreo: recogida_guardada dice que no
+C 0x8f42 sale de recogida_guardada si es cero
+C 0x8f46 guarda recogida que se acerca, byte bajo
+C 0x8f47 HL al byte siguiente, que es el que toca
+C 0x8f48 guarda recogida que se acerca, byte alto
+C 0x8f49 HL al byte siguiente, para la proxima
+C 0x8f4a que recogida toca: solo los bits de 0x38
+C 0x8f4c que recogida toca: entre 2
+C 0x8f4e que recogida toca, a C
+C 0x8f4f que recogida toca + que recogida toca
+C 0x8f50 que recogida toca + que recogida toca + que recogida toca
+C 0x8f51 lo guarda donde apunta HL
+C 0x8f52 HL al byte siguiente, que es el que toca
+C 0x8f53 0x28, para guardarlo donde apunta HL
+C 0x8f55 lo guarda donde apunta HL
+C 0x8f56 HL al byte siguiente, para la proxima
+C 0x8f57 guarda HL: hace falta para otra cosa (lo que se ha avanzado)
+C 0x8f58 lo que se ha avanzado
+C 0x8f5b 11: para sumarlo
+C 0x8f5e lo que se ha avanzado + 11: para sumarlo
+C 0x8f5f HL pasa a DE: lo que se ha avanzado
+C 0x8f60 HL otra vez, como en 0x8F57
+C 0x8f61 guarda lo que se ha avanzado, byte bajo
+C 0x8f62 HL al byte siguiente, que es el que toca
+C 0x8f63 guarda lo que se ha avanzado, byte alto
+C 0x8f64 HL al byte siguiente, que es el que toca
+C 0x8f67 HL al byte siguiente, para la proxima
+C 0x8f68 que recogida toca
+C 0x8f6b que recogida toca: gira a la izquierda
+C 0x8f6d que recogida toca: gira a la izquierda
+C 0x8f6f que recogida toca: solo los bits de 3
+C 0x8f71 que recogida toca, a C
+C 0x8f72 que recogida toca + que recogida toca
+C 0x8f73 que recogida toca + que recogida toca + que recogida toca + que recogida toca
+C 0x8f74 que recogida toca + que + que recogida toca + que + 0x16
+C 0x8f76 lo guarda donde apunta HL
+C 0x8f77 HL al byte siguiente, que es el que toca
+C 0x8f78 guarda que recogida toca
+C 0x8f79 HL al byte siguiente, para la proxima
+C 0x8f7a HL al byte siguiente, que es el que toca
+C 0x8f7b A a cero, y sin acarreo
+C 0x8f7c lo guarda donde apunta HL
+C 0x8f7d HL al byte siguiente, que es el que toca
+C 0x8f7e lo guarda donde apunta HL
+C 0x8f7f HL al byte siguiente, que es el que toca
+C 0x8f80 lo guarda donde apunta HL
+C 0x8f81 HL al byte siguiente, que es el que toca
+C 0x8f82 lo guarda donde apunta HL
+C 0x8f83 HL al byte siguiente, que es el que toca
+C 0x8f86 HL al byte siguiente, que es el que toca
+C 0x8f87 lo guarda donde apunta HL
+C 0x8f88 A a cero, para que recogida toca
+C 0x8f89 guarda que recogida toca
+C 0x8f8c fin de recogida_guardada
+C 0x8f8d guarda HL mientras llama a que_hay_en_un_sitio
+C 0x8f8e HL al byte siguiente, para la proxima
+C 0x8f8f HL al byte siguiente, que es el que toca
+C 0x8f90 E, byte bajo de la direccion leida
+C 0x8f91 HL al byte siguiente, que es el que toca
+C 0x8f92 D, byte alto de la direccion leida
+C 0x8f93 HL al byte siguiente, que es el que toca
+C 0x8f94 lee el byte que toca
+C 0x8f95 HL al byte siguiente, que es el que toca
+C 0x8f9b cerca de la moto, en fino
+C 0x8f9e HL otra vez: acelera y mueve una ficha
+C 0x8f9f 0x85?
+C 0x8fa1 si: una vida, disparos o energia
+C 0x8fa3 acelera y mueve una ficha
+C 0x8fa6 si: recogida que se guarda
+C 0x8fa9 HL al byte siguiente, para la proxima
+C 0x8faa HL al byte siguiente, que es el que toca
+C 0x8fab donde esta la moto
+C 0x8faf lee el byte que toca
+C 0x8fb0 HL al byte siguiente, para la proxima
+C 0x8fb1 A - 3
+C 0x8fb3 A - donde esta la moto, byte bajo
+C 0x8fb4 sale de recogida_que_se_acerca si no hay acarreo
+C 0x8fb5 A, con el signo cambiado
+C 0x8fb7 0x14?
+C 0x8fb9 sale de recogida_que_se_acerca si es mayor o igual
+C 0x8fba lee el byte que toca
+C 0x8fbb HL al byte siguiente, para la proxima
+C 0x8fbc A - 0x14
+C 0x8fbe A - donde esta la moto, byte alto
+C 0x8fbf sale de recogida_que_se_acerca si no hay acarreo
+C 0x8fc0 A, con el signo cambiado
+C 0x8fc2 0x28?
+C 0x8fc4 sale de recogida_que_se_acerca si es mayor o igual
+C 0x8fc5 E, byte bajo: lo que se ha avanzado
+C 0x8fc6 HL al byte siguiente, que es el que toca
+C 0x8fc7 D, byte alto: lo que se ha avanzado
+C 0x8fc8 HL pasa a DE, y al reves
+C 0x8fc9 lo que se ha avanzado
+C 0x8fcd quita el acarreo antes de restar
+C 0x8fce HL - lo que se ha avanzado
+C 0x8fd0 el acarreo, del reves: ahora avisa de lo contrario
+C 0x8fd1 sale de recogida_que_se_acerca si no hay acarreo
+C 0x8fd3 3?
+C 0x8fd5 sale de recogida_que_se_acerca si es mayor o igual
+C 0x8fd6 9: para sumarlo
+C 0x8fd9 HL pasa a DE, y al reves
+C 0x8fda HL + 9: para sumarlo
+C 0x8fdb 9, en 9: para sumarlo
+C 0x8fdd HL al byte siguiente, que es el que toca
+C 0x8fde 0, en 9: para sumarlo
+C 0x8fe0 15: para restarlo
+C 0x8fe3 quita el acarreo antes de restar
+C 0x8fe4 9: para sumarlo - 15: para restarlo
+C 0x8fe6 guarda HL mientras llama a pide_un_sonido
+C 0x8fe9 si no suena otro de mas prisa
+C 0x8fec HL otra vez: la rutina: recogida que se apaga
+C 0x8fed la rutina: recogida que se apaga
+C 0x8ff0 guarda recogida que se apaga, byte bajo
+C 0x8ff1 HL al byte siguiente, que es el que toca
+C 0x8ff2 guarda recogida que se apaga, byte alto
+C 0x8ff3 8: para sumarlo
+C 0x8ff6 HL + 8: para sumarlo
+C 0x8ff7 0x19, para guardarlo donde apunta HL
+C 0x8ff9 lo guarda donde apunta HL
+C 0x8ffa HL, al byte de antes de 8: para sumarlo
+C 0x8ffb B, de 8: para sumarlo
+C 0x8ffc guarda BC, que saldra en A y banderas
+C 0x8ffd lo guarda donde apunta HL
+C 0x8ffe de la lista de su animacion
+C 0x9001 HL, al byte de antes
+C 0x9002 lo guarda donde apunta HL: de la lista de su animacion
+C 0x9003 A y banderas, con lo que habia en BC
+C 0x9004 0?
+C 0x9006 no: adelante, a 0x9014: los disparos que quedan
+C 0x9008 las vidas
+C 0x900b lee las vidas
+C 0x900c las vidas: 4?
+C 0x900e no: adelante, a 0x9027: la energia
+C 0x9010 las vidas + 1
+C 0x9011 lo guarda en las vidas
+C 0x9012 sale sin acarreo, y con Z si A es cero
+C 0x9013 sale con Z si A es cero, y sin acarreo de empieza_una_voltereta
+C 0x9014 2?
+C 0x9016 no: adelante, a 0x9027: la energia
+C 0x9018 los disparos que quedan
+C 0x901b lee los disparos que quedan
+C 0x901c los disparos que quedan + 0x40
+C 0x901e los disparos que quedan: 0x60?
+C 0x9020 si: adelante, a 0x9024
+C 0x9022 0x60, para guardarlo en los disparos que quedan
+C 0x9024 lo guarda en los disparos que quedan
+C 0x9025 sale sin acarreo, y con Z si A es cero
+C 0x9026 sale con Z si A es cero, y sin acarreo de empieza_una_voltereta
+C 0x9027 la energia
+C 0x902a lee la energia
+C 0x902b la energia + 0x28
+C 0x902d la energia: 0x3F?
+C 0x902f si: adelante, a 0x9033
+C 0x9031 0x3F, para guardarlo en la energia
+C 0x9033 lo guarda en la energia
+C 0x9034 sale sin acarreo, y con Z si A es cero
+C 0x9035 sale con Z si A es cero, y sin acarreo de empieza_una_voltereta
+C 0x9036 acelera y mueve una ficha
+C 0x9039 si: recogida que se guarda
+C 0x903b 8: para sumarlo
+C 0x903e HL + 8: para sumarlo
+C 0x903f de la lista de su animacion
+C 0x9042 HL, al byte de antes
+C 0x9043 lo guarda donde apunta HL: de la lista de su animacion
+C 0x9044 sale de recogida_que_se_apaga si no hay acarreo: de la lista de su animacion
+C 0x9045 7, para recogida guardada, byte bajo
+C 0x9047 quita el acarreo antes de restar
+C 0x9048 HL - BC
+C 0x904d guarda recogida guardada, byte bajo
+C 0x904e HL al byte siguiente, que es el que toca
+C 0x904f guarda recogida guardada, byte alto
+C 0x9050 sale sin acarreo, y con Z si A es cero
+C 0x9051 sale con Z si A es cero, y sin acarreo de recogida_que_se_guarda
+C 0x9052 16: para sumarlo
+C 0x9055 HL + 16: para sumarlo
+C 0x9056 E, de 16: para sumarlo
+C 0x9059 16: para sumarlo - 16: para sumarlo
+C 0x905b HL pasa a DE, y al reves
+C 0x905c que enemigos tocan
+C 0x905f HL + que enemigos tocan
+C 0x9060 numero al azar
+C 0x9063 lee el byte que toca
+C 0x9064 sin acarreo
+C 0x9065 acarreo: enemigo_guardado dice que no
+C 0x9066 sale de enemigo_guardado si es cero
+C 0x9067 A: solo los bits de 0x0F
+C 0x9069 A, con los bits de 0x30 puestos
+C 0x906c acarreo: enemigo_guardado dice que no
+C 0x906d sale de enemigo_guardado si no es cero
+C 0x906e HL pasa a DE, y al reves
+C 0x9072 guarda enemigo que se acerca, byte bajo
+C 0x9073 HL al byte siguiente, que es el que toca
+C 0x9074 guarda enemigo que se acerca, byte alto
+C 0x9075 HL al byte siguiente, para la proxima
+C 0x9076 numero al azar
+C 0x907a 0x54?
+C 0x907c si: adelante, a 0x9082
+C 0x907e A - 0x54
+C 0x9080 atras, a 0x907A
+C 0x9082 lo guarda donde apunta HL
+C 0x9083 HL al byte siguiente, para la proxima
+C 0x9085 0x48?
+C 0x9087 si: adelante, a 0x908D
+C 0x9089 A - 0x48
+C 0x908b atras, a 0x9085
+C 0x908d lo guarda donde apunta HL
+C 0x908e HL al byte siguiente, para la proxima
+C 0x908f lee el byte que toca
+C 0x9090 guarda A y banderas: hace falta para otra cosa (lo que se ha avanzado)
+C 0x9091 A: solo los bits de 0x70
+C 0x9093 0x50?
+C 0x9095 lo que se ha avanzado
+C 0x9099 no: adelante, a 0x90A1
+C 0x909b HL pasa a DE: lo que se ha avanzado
+C 0x909c 12: para sumarlo
+C 0x909f lo que se ha avanzado + 12: para sumarlo
+C 0x90a0 HL pasa a DE, y al reves
+C 0x90a1 guarda lo que se ha avanzado, byte bajo
+C 0x90a2 HL al byte siguiente, que es el que toca
+C 0x90a3 guarda lo que se ha avanzado, byte alto
+C 0x90a4 HL al byte siguiente, que es el que toca
+C 0x90a5 A a cero, y sin acarreo
+C 0x90a6 lo guarda donde apunta HL
+C 0x90a7 HL al byte siguiente, para la proxima
+C 0x90a8 A y banderas otra vez, como en 0x9090
+C 0x90a9 guarda A y banderas: hace falta para otra cosa
+C 0x90aa bit 7 de A?
+C 0x90ac 0x32, para guardarlo donde apunta HL
+C 0x90ae si: adelante, a 0x90B2
+C 0x90b0 0x3E, para guardarlo donde apunta HL
+C 0x90b2 lo guarda donde apunta HL
+C 0x90b3 HL al byte siguiente, que es el que toca
+C 0x90b4 lo guarda donde apunta HL
+C 0x90b5 HL al byte siguiente, que es el que toca
+C 0x90b8 HL al byte siguiente, que es el que toca
+C 0x90b9 A a cero, y sin acarreo
+C 0x90ba lo guarda donde apunta HL
+C 0x90bb HL al byte siguiente, que es el que toca
+C 0x90bc lo guarda donde apunta HL
+C 0x90bd HL al byte siguiente, que es el que toca
+C 0x90be lo guarda donde apunta HL
+C 0x90bf HL al byte siguiente, que es el que toca
+C 0x90c0 lo guarda donde apunta HL
+C 0x90c1 HL al byte siguiente, para la proxima
+C 0x90c2 A y banderas otra vez, como en 0x90A9
+C 0x90c3 entre 16: A y banderas otra vez, como
+C 0x90c5 entre 16: A y banderas otra vez, como
+C 0x90c7 entre 16: A y banderas otra vez, como
+C 0x90c9 entre 16: A y banderas otra vez, como
+C 0x90cb A: solo los bits de 7
+C 0x90cd A + 3
+C 0x90cf lo guarda donde apunta HL
+C 0x90d0 HL al byte siguiente, que es el que toca
+C 0x90d3 sale sin acarreo, y con Z si A es cero
+C 0x90d4 sale con Z si A es cero, y sin acarreo de enemigo_guardado
+C 0x90d5 guarda HL: hace falta para otra cosa
+C 0x90d6 4: para sumarlo
+C 0x90d9 HL + 4: para sumarlo
+C 0x90da E, byte bajo: lo que se ha avanzado
+C 0x90db HL al byte siguiente, que es el que toca
+C 0x90dc D, byte alto: lo que se ha avanzado
+C 0x90dd lo que se ha avanzado
+C 0x90e1 HL pasa a DE: lo que se ha avanzado
+C 0x90e2 HL - lo que se ha avanzado
+C 0x90e4 si: adelante, a 0x9115: aparta al enemigo de los arboles
+C 0x90e7 1?
+C 0x90e9 no: adelante, a 0x9115: aparta al enemigo de los arboles
+C 0x90eb HL pasa a DE, y al reves
+C 0x90ec 4: para sumarlo
+C 0x90ef 4: para sumarlo + 4: para sumarlo
+C 0x90f0 lee el byte que toca
+C 0x90f1 4: para sumarlo - 1
+C 0x90f3 4: para sumarlo + 0, con el acarreo
+C 0x90f5 lo guarda donde apunta HL
+C 0x90f6 no: enemigo que dispara
+C 0x90f8 7: para sumarlo
+C 0x90fb 4: para sumarlo + 7: para sumarlo
+C 0x90fc E, de 4: para sumarlo
+C 0x90ff HL pasa a DE, y al reves
+C 0x9100 que enemigos tocan
+C 0x9103 HL + que enemigos tocan
+C 0x9104 lee el byte que toca
+C 0x9105 que enemigos tocan: entre 2
+C 0x9107 que enemigos tocan: entre 2
+C 0x9109 que enemigos tocan: entre 2
+C 0x910b que enemigos tocan: entre 2
+C 0x910d que enemigos tocan: solo los bits de 7
+C 0x910f que enemigos tocan + 3
+C 0x9111 HL pasa a DE, y al reves
+C 0x9112 HL, al byte de antes de 4: para sumarlo
+C 0x9113 HL, al byte de antes de 4: para sumarlo
+C 0x9114 lo guarda donde apunta HL
+C 0x9115 HL otra vez: aparta al enemigo de los arboles
+C 0x9116 aparta al enemigo de los arboles
+C 0x9119 frena una ficha
+C 0x911c Y rebota
+C 0x911f no: adelante, a 0x9125: segun hacia donde va
+C 0x9121 0x85?
+C 0x9123 si: enemigo que explota
+C 0x9125 segun hacia donde va
+C 0x9128 acelera y mueve una ficha
+C 0x912b sale de vuela_el_robot si acelera_y_mueve_una_ficha vuelve con NC
+C 0x912f guarda enemigo guardado, byte bajo
+C 0x9130 HL al byte siguiente, que es el que toca
+C 0x9131 guarda enemigo guardado, byte alto
+C 0x9132 sale sin acarreo, y con Z si A es cero
+C 0x9133 sale con Z si A es cero, y sin acarreo de vuela_el_robot
+C 0x9134 5: para sumarlo
+C 0x9137 4: para sumarlo + 5: para sumarlo
+C 0x9138 8, en 4: para sumarlo
+C 0x913a saca HL, que se guardo antes de llegar aqui
+C 0x913b aparta al enemigo de los arboles
+C 0x913e frena una ficha
+C 0x9141 se aleja de la moto
+C 0x9144 Y rebota
+C 0x9147 segun hacia donde va
+C 0x914a acelera y mueve una ficha
+C 0x914d si: atras, a 0x912C
+C 0x914f un numero al azar
+C 0x9152 un numero al azar: solo los bits de 4
+C 0x9154 sale de enemigo_que_dispara si no es cero: un numero al azar
+C 0x9155 HL al byte siguiente, para la proxima
+C 0x9156 HL al byte siguiente, para la proxima
+C 0x9157 donde se apunta el siguiente
+C 0x915b copia un byte a donde se apunta el siguiente
+C 0x915d copia un byte a donde se apunta el siguiente
+C 0x915f guarda donde se apunta el siguiente
+C 0x9163 HL, al byte de antes
+C 0x9165 HL, al byte de antes
+C 0x9167 marca un disparo enemigo
+C 0x916a cuantos disparos enemigos hay
+C 0x916d cuantos disparos enemigos hay + 1
+C 0x916e sale sin acarreo, y con Z si A es cero
+C 0x916f sale con Z si A es cero, y sin acarreo de enemigo_que_dispara
+C 0x9173 guarda explosion del enemigo, byte bajo
+C 0x9174 HL al byte siguiente, que es el que toca
+C 0x9175 guarda explosion del enemigo, byte alto
+C 0x9176 8: para sumarlo
+C 0x9179 HL + 8: para sumarlo
+C 0x917a 0x19, para guardarlo donde apunta HL
+C 0x917c lo guarda donde apunta HL
+C 0x917d HL, al byte de antes de 8: para sumarlo
+C 0x917e lo guarda donde apunta HL
+C 0x917f de la lista de su animacion
+C 0x9182 HL, al byte de antes
+C 0x9183 lo guarda donde apunta HL: de la lista de su animacion
+C 0x9184 HL al byte siguiente, para la proxima
+C 0x9185 HL al byte siguiente, para la proxima
+C 0x9186 HL al byte siguiente, que es el que toca
+C 0x9187 A a cero, y sin acarreo
+C 0x9188 lo guarda donde apunta HL
+C 0x9189 HL al byte siguiente, que es el que toca
+C 0x918a lo guarda donde apunta HL
+C 0x918b HL al byte siguiente, que es el que toca
+C 0x918c lo guarda donde apunta HL
+C 0x918d HL al byte siguiente, que es el que toca
+C 0x918e lo guarda donde apunta HL
+C 0x918f HL al byte siguiente, que es el que toca
+C 0x9192 HL al byte siguiente, que es el que toca
+C 0x9193 lo guarda donde apunta HL
+C 0x9196 si no suena otro de mas prisa
+C 0x9199 sale sin acarreo, y con Z si A es cero
+C 0x919a sale con Z si A es cero, y sin acarreo de enemigo_que_explota
+C 0x919b acelera y mueve una ficha
+C 0x919e 8: para sumarlo
+C 0x91a1 HL + 8: para sumarlo
+C 0x91a2 de la lista de su animacion
+C 0x91a5 HL, al byte de antes
+C 0x91a6 lo guarda donde apunta HL: de la lista de su animacion
+C 0x91a7 sale de explosion_del_enemigo si no hay acarreo: de la lista de su animacion
+C 0x91a8 7: para restarlo
+C 0x91ab quita el acarreo antes de restar
+C 0x91ac HL - 7: para restarlo
+C 0x91b1 guarda enemigo guardado, byte bajo
+C 0x91b2 HL al byte siguiente, que es el que toca
+C 0x91b3 guarda enemigo guardado, byte alto
+C 0x91b4 fin de explosion_del_enemigo
+C 0x91b5 guarda HL mientras llama a que_hay_mas_lejos
+C 0x91b6 HL al byte siguiente, para la proxima
+C 0x91b7 HL al byte siguiente, que es el que toca
+C 0x91b8 lee el byte que toca
+C 0x91b9 A + 6
+C 0x91bc HL al byte siguiente, que es el que toca
+C 0x91be HL al byte siguiente, que es el que toca
+C 0x91bf lee el byte que toca
+C 0x91c0 HL al byte siguiente, que es el que toca
+C 0x91c3 HL al byte siguiente, para la proxima
+C 0x91c4 HL al byte siguiente, para la proxima
+C 0x91c8 que hay mas lejos
+C 0x91cb HL otra vez: numero al azar
+C 0x91cc 0x8F?
+C 0x91ce no: adelante, a 0x91DC
+C 0x91d0 numero al azar
+C 0x91d4 5?
+C 0x91d6 si: adelante, a 0x91DC
+C 0x91d8 A - 4
+C 0x91da atras, a 0x91D4
+C 0x91dc A: solo los bits de 7
+C 0x91de 0?
+C 0x91e0 acarreo: aparta_al_enemigo_de_los_arboles dice que no
+C 0x91e1 el acarreo, del reves: ahora avisa de lo contrario
+C 0x91e2 sale de aparta_al_enemigo_de_los_arboles si es cero
+C 0x91e3 4?
+C 0x91e5 no: adelante, a 0x9200
+C 0x91e7 10: para sumarlo
+C 0x91ea HL + 10: para sumarlo
+C 0x91eb 0x10, para guardarlo donde apunta HL
+C 0x91ed 0x10, para guardarlo donde apunta HL + 10: para sumarlo
+C 0x91ee todavia no llega al tope
+C 0x91f1 0x10 + 10: para sumarlo: 0x28?
+C 0x91f3 si: adelante, a 0x91F7
+C 0x91f5 0x28, para guardarlo donde apunta HL
+C 0x91f7 lo guarda donde apunta HL
+C 0x91f8 HL al byte siguiente, que es el que toca
+C 0x91f9 0, en 10: para sumarlo
+C 0x91fb 10: para sumarlo, byte bajo + 1
+C 0x91fc quita el acarreo antes de restar
+C 0x91fd 10: para sumarlo - 10: para sumarlo
+C 0x91ff fin de aparta_al_enemigo_de_los_arboles
+C 0x9200 3?
+C 0x9202 no: adelante, a 0x9216
+C 0x9204 10: para sumarlo
+C 0x9207 HL + 10: para sumarlo
+C 0x9208 lee el byte que toca
+C 0x9209 10: para sumarlo - 0x10
+C 0x920b todavia no llega al tope
+C 0x920e 10: para sumarlo: 0xD8?
+C 0x9210 no: atras, a 0x91F7
+C 0x9214 atras, a 0x91F7
+C 0x9216 2?
+C 0x9218 no: adelante, a 0x922C
+C 0x921a 12: para sumarlo
+C 0x921d HL + 12: para sumarlo
+C 0x921e lee el byte que toca
+C 0x921f 12: para sumarlo + 0x10
+C 0x9221 todavia no llega al tope
+C 0x9224 12: para sumarlo: 0x28?
+C 0x9226 si: atras, a 0x91F7
+C 0x922a atras, a 0x91F7
+C 0x922c 1?
+C 0x922e acarreo: aparta_al_enemigo_de_los_arboles dice que no
+C 0x922f el acarreo, del reves: ahora avisa de lo contrario
+C 0x9230 sale de aparta_al_enemigo_de_los_arboles si no es cero
+C 0x9231 12: para sumarlo
+C 0x9234 HL + 12: para sumarlo
+C 0x9235 lee el byte que toca
+C 0x9236 12: para sumarlo - 0x10
+C 0x9238 todavia no llega al tope
+C 0x923b 12: para sumarlo: 0xD8?
+C 0x923d no: atras, a 0x91F7
+C 0x9241 atras, a 0x91F7
+C 0x9243 HL al byte siguiente, para la proxima
+C 0x9244 HL al byte siguiente, que es el que toca
+C 0x9245 C, byte bajo de la direccion leida
+C 0x9246 HL al byte siguiente, que es el que toca
+C 0x9247 B, byte alto: donde esta la moto
+C 0x9248 HL, al byte de antes
+C 0x9249 HL, al byte de antes
+C 0x924a HL, al byte de antes
+C 0x924b donde esta la moto
+C 0x924e donde esta la moto - C
+C 0x924f si: adelante, a 0x9272
+C 0x9251 0x18?
+C 0x9253 si: adelante, a 0x9260: no ha cambiado de sentido
+C 0x9255 0x20?
+C 0x9257 no: adelante, a 0x929B: la altura de la moto
+C 0x9259 un numero al azar
+C 0x925c un numero al azar: solo los bits de 0x0F
+C 0x925e no: adelante, a 0x929B: la altura de la moto
+C 0x9260 10: para sumarlo
+C 0x9263 HL + 10: para sumarlo
+C 0x9264 lee el byte que toca
+C 0x9265 10: para sumarlo - 8
+C 0x9267 no ha cambiado de sentido: no hay que mirar el tope
+C 0x926a 10: para sumarlo: 0xD8?
+C 0x926c no: adelante, a 0x9293
+C 0x9270 adelante, a 0x9293
+C 0x9272 A, con el signo cambiado
+C 0x9274 0x18?
+C 0x9276 si: adelante, a 0x9283: no ha cambiado de sentido
+C 0x9278 0x18?
+C 0x927a no: adelante, a 0x929B: la altura de la moto
+C 0x927c un numero al azar
+C 0x927f un numero al azar: solo los bits de 0x0F
+C 0x9281 no: adelante, a 0x929B: la altura de la moto
+C 0x9283 10: para sumarlo
+C 0x9286 HL + 10: para sumarlo
+C 0x9287 lee el byte que toca
+C 0x9288 10: para sumarlo + 8
+C 0x928a no ha cambiado de sentido: no hay que mirar el tope
+C 0x928d 10: para sumarlo: 0x28?
+C 0x928f si: adelante, a 0x9293
+C 0x9291 0x28, para guardarlo donde apunta HL
+C 0x9293 lo guarda donde apunta HL
+C 0x9294 HL al byte siguiente, que es el que toca
+C 0x9295 0, en 10: para sumarlo
+C 0x9297 10: para sumarlo, byte bajo + 1
+C 0x9298 quita el acarreo antes de restar
+C 0x9299 10: para sumarlo - 10: para sumarlo
+C 0x929b la altura de la moto
+C 0x929e la altura de la moto - B
+C 0x929f si: adelante, a 0x92C2
+C 0x92a1 0x20?
+C 0x92a3 si: adelante, a 0x92B0: no ha cambiado de sentido
+C 0x92a5 0x30?
+C 0x92a7 no: adelante, a 0x92EB
+C 0x92a9 otro numero al azar
+C 0x92ac otro numero al azar: solo los bits de 0x0F
+C 0x92ae no: adelante, a 0x92EB
+C 0x92b0 12: para sumarlo
+C 0x92b3 10: para sumarlo + 12: para sumarlo
+C 0x92b4 lee el byte que toca
+C 0x92b5 10: para sumarlo - 8
+C 0x92b7 no ha cambiado de sentido: no hay que mirar el tope
+C 0x92ba 10: para sumarlo: 0xD8?
+C 0x92bc no: adelante, a 0x92E3
+C 0x92c0 adelante, a 0x92E3
+C 0x92c2 A, con el signo cambiado
+C 0x92c4 0x20?
+C 0x92c6 si: adelante, a 0x92D3: no ha cambiado de sentido
+C 0x92c8 0x30?
+C 0x92ca no: adelante, a 0x92EB
+C 0x92cc otro numero al azar
+C 0x92cf otro numero al azar: solo los bits de 0x0F
+C 0x92d1 no: adelante, a 0x92EB
+C 0x92d3 12: para sumarlo
+C 0x92d6 10: para sumarlo + 12: para sumarlo
+C 0x92d7 lee el byte que toca
+C 0x92d8 10: para sumarlo + 8
+C 0x92da no ha cambiado de sentido: no hay que mirar el tope
+C 0x92dd 10: para sumarlo: 0x28?
+C 0x92df si: adelante, a 0x92E3
+C 0x92e1 0x28, para guardarlo donde apunta HL
+C 0x92e3 lo guarda donde apunta HL
+C 0x92e4 HL al byte siguiente, que es el que toca
+C 0x92e5 0, en 10: para sumarlo
+C 0x92e7 12: para sumarlo, byte bajo + 1
+C 0x92e8 quita el acarreo antes de restar
+C 0x92e9 10: para sumarlo - 12: para sumarlo
+C 0x92eb fin de persigue_a_la_moto
+C 0x92ec HL al byte siguiente, para la proxima
+C 0x92ed HL al byte siguiente, que es el que toca
+C 0x92ee C, byte bajo de la direccion leida
+C 0x92ef HL al byte siguiente, que es el que toca
+C 0x92f0 B, byte alto: donde esta la moto
+C 0x92f1 HL, al byte de antes
+C 0x92f2 HL, al byte de antes
+C 0x92f3 HL, al byte de antes
+C 0x92f4 donde esta la moto
+C 0x92f7 donde esta la moto, a E
+C 0x92f9 A - donde esta la moto
+C 0x92fa si: adelante, a 0x931D
+C 0x92fc 0x2C?
+C 0x92fe si: adelante, a 0x9346: la altura de la moto
+C 0x9300 0x40?
+C 0x9302 no: adelante, a 0x930B: no ha cambiado de sentido
+C 0x9304 un numero al azar
+C 0x9307 un numero al azar: solo los bits de 2
+C 0x9309 no: adelante, a 0x9346: la altura de la moto
+C 0x930b 10: para sumarlo
+C 0x930e HL + 10: para sumarlo
+C 0x930f lee el byte que toca
+C 0x9310 10: para sumarlo - 8
+C 0x9312 no ha cambiado de sentido: no hay que mirar el tope
+C 0x9315 10: para sumarlo: 0xD8?
+C 0x9317 no: adelante, a 0x933E
+C 0x931b adelante, a 0x933E
+C 0x931d A, con el signo cambiado
+C 0x931f 0x2C?
+C 0x9321 si: adelante, a 0x9346: la altura de la moto
+C 0x9323 0x40?
+C 0x9325 no: adelante, a 0x932E: no ha cambiado de sentido
+C 0x9327 un numero al azar
+C 0x932a un numero al azar: solo los bits de 2
+C 0x932c no: adelante, a 0x9346: la altura de la moto
+C 0x932e 10: para sumarlo
+C 0x9331 HL + 10: para sumarlo
+C 0x9332 lee el byte que toca
+C 0x9333 10: para sumarlo + 8
+C 0x9335 no ha cambiado de sentido: no hay que mirar el tope
+C 0x9338 10: para sumarlo: 0x28?
+C 0x933a si: adelante, a 0x933E
+C 0x933c 0x28, para guardarlo donde apunta HL
+C 0x933e lo guarda donde apunta HL
+C 0x933f HL al byte siguiente, que es el que toca
+C 0x9340 0, en 10: para sumarlo
+C 0x9342 10: para sumarlo, byte bajo + 1
+C 0x9343 quita el acarreo antes de restar
+C 0x9344 10: para sumarlo - 10: para sumarlo
+C 0x9346 la altura de la moto
+C 0x9349 la altura de la moto, a D
+C 0x934b A - la altura de la moto
+C 0x934c si: adelante, a 0x936F
+C 0x934e 0x20?
+C 0x9350 si: adelante, a 0x935D: no ha cambiado de sentido
+C 0x9352 0x30?
+C 0x9354 no: adelante, a 0x9398
+C 0x9356 otro numero al azar
+C 0x9359 otro numero al azar: solo los bits de 0x0F
+C 0x935b no: adelante, a 0x9398
+C 0x935d 12: para sumarlo
+C 0x9360 10: para sumarlo + 12: para sumarlo
+C 0x9361 lee el byte que toca
+C 0x9362 10: para sumarlo - 8
+C 0x9364 no ha cambiado de sentido: no hay que mirar el tope
+C 0x9367 10: para sumarlo: 0xD8?
+C 0x9369 no: adelante, a 0x9390
+C 0x936d adelante, a 0x9390
+C 0x936f A, con el signo cambiado
+C 0x9371 0x20?
+C 0x9373 si: adelante, a 0x9380: no ha cambiado de sentido
+C 0x9375 0x30?
+C 0x9377 no: adelante, a 0x9398
+C 0x9379 otro numero al azar
+C 0x937c otro numero al azar: solo los bits de 0x0F
+C 0x937e no: adelante, a 0x9398
+C 0x9380 12: para sumarlo
+C 0x9383 10: para sumarlo + 12: para sumarlo
+C 0x9384 lee el byte que toca
+C 0x9385 10: para sumarlo + 8
+C 0x9387 no ha cambiado de sentido: no hay que mirar el tope
+C 0x938a 10: para sumarlo: 0x28?
+C 0x938c si: adelante, a 0x9390
+C 0x938e 0x28, para guardarlo donde apunta HL
+C 0x9390 lo guarda donde apunta HL
+C 0x9391 HL al byte siguiente, que es el que toca
+C 0x9392 0, en 10: para sumarlo
+C 0x9394 12: para sumarlo, byte bajo + 1
+C 0x9395 quita el acarreo antes de restar
+C 0x9396 10: para sumarlo - 12: para sumarlo
+C 0x9398 fin de se_aleja_de_la_moto
+C 0x9399 10: para sumarlo
+C 0x939c HL + 10: para sumarlo
+C 0x939d lee el byte que toca
+C 0x939e 10: para sumarlo: es cero?
+C 0x939f frena hacia cero desde el otro lado
+C 0x93a2 10: para sumarlo + 0x19
+C 0x93a4 frena hacia cero desde el otro lado
+C 0x93a7 A a cero, y sin acarreo
+C 0x93a8 adelante, a 0x93B0
+C 0x93aa 10: para sumarlo - 0x19
+C 0x93ac frena hacia cero desde el otro lado
+C 0x93af A a cero, y sin acarreo
+C 0x93b0 lo guarda donde apunta HL
+C 0x93b1 HL al byte siguiente, para la proxima
+C 0x93b2 HL al byte siguiente, que es el que toca
+C 0x93b3 lee el byte que toca
+C 0x93b4 10: para sumarlo: es cero?
+C 0x93b5 frena hacia cero desde el otro lado
+C 0x93b8 10: para sumarlo + 0x19
+C 0x93ba frena hacia cero desde el otro lado
+C 0x93bd A a cero, y sin acarreo
+C 0x93be adelante, a 0x93C6
+C 0x93c0 10: para sumarlo - 0x19
+C 0x93c2 frena hacia cero desde el otro lado
+C 0x93c5 A a cero, y sin acarreo
+C 0x93c6 lo guarda donde apunta HL
+C 0x93c7 12: para restarlo
+C 0x93ca quita el acarreo antes de restar
+C 0x93cb 10: para sumarlo - 12: para restarlo
+C 0x93cd fin de frena_una_ficha
+C 0x93ce guarda HL mientras llama a que_hay_en_un_sitio
+C 0x93cf HL al byte siguiente, para la proxima
+C 0x93d0 HL al byte siguiente, que es el que toca
+C 0x93d1 E, byte bajo de la direccion leida
+C 0x93d2 HL al byte siguiente, que es el que toca
+C 0x93d3 D, byte alto de la direccion leida
+C 0x93d4 HL al byte siguiente, para la proxima
+C 0x93d6 A + 4
+C 0x93da A + 6
+C 0x93e0 lee el byte que toca
+C 0x93e1 HL al byte siguiente, que es el que toca
+C 0x93e4 cerca de la moto, en fino
+C 0x93e7 HL otra vez, como en 0x93CE
+C 0x93e8 A: solo los bits de 0x7F
+C 0x93ea 0?
+C 0x93ec acarreo: choca_con_los_arboles dice que no
+C 0x93ed el acarreo, del reves: ahora avisa de lo contrario
+C 0x93ee sale de choca_con_los_arboles si es cero
+C 0x93ef 10: para sumarlo
+C 0x93f2 HL + 10: para sumarlo
+C 0x93f3 1?
+C 0x93f5 no: adelante, a 0x93FE
+C 0x93f7 HL al byte siguiente, para la proxima
+C 0x93f8 HL al byte siguiente, que es el que toca
+C 0x93f9 0xC4, en 10: para sumarlo
+C 0x93fb HL al byte siguiente, para la proxima
+C 0x93fc adelante, a 0x9407
+C 0x93fe 2?
+C 0x9400 no: adelante, a 0x940E
+C 0x9402 HL al byte siguiente, para la proxima
+C 0x9403 HL al byte siguiente, que es el que toca
+C 0x9404 0x3C, en 10: para sumarlo
+C 0x9406 HL al byte siguiente, que es el que toca
+C 0x9407 A a cero, y sin acarreo
+C 0x9408 lo guarda donde apunta HL
+C 0x9409 HL, al byte de antes de 10: para sumarlo
+C 0x940a HL, al byte de antes de 10: para sumarlo
+C 0x940b HL, al byte de antes de 10: para sumarlo
+C 0x940c adelante, a 0x9421
+C 0x940e 4?
+C 0x9410 no: adelante, a 0x9417
+C 0x9412 0x3C, en 10: para sumarlo
+C 0x9414 HL al byte siguiente, para la proxima
+C 0x9415 adelante, a 0x941E
+C 0x9417 3?
+C 0x9419 no: adelante, a 0x9421
+C 0x941b 0xC4, en 10: para sumarlo
+C 0x941d HL al byte siguiente, que es el que toca
+C 0x941e A a cero, y sin acarreo
+C 0x941f lo guarda donde apunta HL
+C 0x9420 HL, al byte de antes de 10: para sumarlo
+C 0x9421 10: para restarlo
+C 0x9424 quita el acarreo antes de restar
+C 0x9425 10: para sumarlo - 10: para restarlo
+C 0x9427 A, con los bits de 0x80 puestos
+C 0x9429 0x80?
+C 0x942b acarreo: choca_con_los_arboles dice que no
+C 0x942c sale de choca_con_los_arboles si no es cero
+C 0x942d el acarreo, del reves: ahora avisa de lo contrario
+C 0x942e sale con el acarreo del reves de choca_con_los_arboles
+C 0x942f 10: para sumarlo
+C 0x9432 HL + 10: para sumarlo
+C 0x9436 lee el byte que toca
+C 0x9437 HL al byte siguiente, para la proxima
+C 0x9438 HL al byte siguiente, para la proxima
+C 0x9439 10: para sumarlo: es cero?
+C 0x943a se inclina hacia el lado contrario
+C 0x943d 10: para sumarlo, con el signo cambiado
+C 0x943f 10: para sumarlo: 8?
+C 0x9441 si: adelante, a 0x944F: se inclina hacia el lado contrario
+C 0x9446 adelante, a 0x944F: se inclina hacia el lado contrario
+C 0x9448 10: para sumarlo: 8?
+C 0x944a si: adelante, a 0x944F: se inclina hacia el lado contrario
+C 0x944f lee el byte que toca
+C 0x9450 10: para sumarlo: es cero?
+C 0x9451 se inclina hacia el lado contrario
+C 0x9454 10: para sumarlo, con el signo cambiado
+C 0x9456 10: para sumarlo: 8?
+C 0x9458 si: adelante, a 0x945D: cuatro inclinaciones de lado por cada
+C 0x945e cuatro inclinaciones de lado por cada una de altura
+C 0x945f cuatro inclinaciones de lado por cada una de altura
+C 0x9461 4: para restarlo
+C 0x9464 quita el acarreo antes de restar
+C 0x9465 10: para sumarlo - 4: para restarlo
+C 0x9467 lee el byte que toca
+C 0x9468 10: para sumarlo + D
+C 0x9469 HL, al byte de antes de 10: para sumarlo
+C 0x946a lo guarda donde apunta HL
+C 0x946b HL, al byte de antes de 10: para sumarlo
+C 0x946c guarda E en 10: para sumarlo
+C 0x946f 10: para sumarlo - BC
+C 0x9471 fin de inclina_el_dibujo
+C 0x9472 las animaciones
+C 0x9476 0 vueltas
+C 0x9478 HL pasa a DE: 0 vueltas
+C 0x9479 las animaciones + BC
+C 0x947a HL pasa a DE, y al reves
+C 0x947b lee el byte que toca
+C 0x947c es 0xFF?
+C 0x947e el acarreo, del reves: ahora avisa de lo contrario
+C 0x947f no: adelante, a 0x948C
+C 0x9481 HL al byte siguiente, que es el que toca
+C 0x9483 HL, al byte de antes
+C 0x9484 las animaciones
+C 0x9487 HL pasa a DE: las animaciones
+C 0x9488 las animaciones + BC
+C 0x9489 HL pasa a DE, y al reves
+C 0x948a lee el byte que toca
+C 0x948b acarreo: siguiente_dibujo dice que no
+C 0x948e fin de siguiente_dibujo
+C 0x948f el mapa de choques fino
+C 0x9494 2, en el mapa de choques fino
+C 0x9496 HL al byte siguiente de el mapa de choques fino
+C 0x9497 2, en el mapa de choques fino
+C 0x9499 HL al byte siguiente de el mapa de choques fino
+C 0x949a 10 vueltas
+C 0x949c 0, en el mapa de choques fino
+C 0x949e HL al byte siguiente de el mapa de choques fino
+C 0x949f repite desde 0x949C, 10 vueltas
+C 0x94a1 1, en el mapa de choques fino
+C 0x94a3 HL al byte siguiente de el mapa de choques fino
+C 0x94a4 1, en el mapa de choques fino
+C 0x94a6 HL al byte siguiente de el mapa de choques fino
+C 0x94a8 no: atras, a 0x9494: 10 vueltas
+C 0x94aa el mapa de choques reducido
+C 0x94b0 857 bytes
+C 0x94b3 0, en el mapa de choques reducido
+C 0x94b5 copia el mapa de choques reducido
+C 0x94b7 las filas que se ven
+C 0x94ba lee las filas que se ven
+C 0x94bb HL al byte siguiente de las filas que se ven
+C 0x94bc es 0xFF?
+C 0x94be si: de cada casilla, lo peor
+C 0x94c1 las filas que se ven, a C
+C 0x94c2 guarda HL: el bucle lo gasta
+C 0x94c3 bit 7 de las filas que se ven?
+C 0x94c5 si: pone un arbol del reves
+C 0x94c7 que casillas ocupa, once por cinco
+C 0x94ca las filas que se ven: solo los bits de 0x78
+C 0x94cc si: adelante, a 0x94DB: tres casillas por sitio
+C 0x94ce las filas que se ven: entre 2
+C 0x94d0 las filas que se ven: entre 2
+C 0x94d2 las filas que se ven: entre 2
+C 0x94d4 las filas que se ven, a B
+C 0x94d5 55: para sumarlo
+C 0x94d8 HL + DE
+C 0x94d9 repite desde 0x94D8, B vueltas
+C 0x94db guarda HL: hace falta para otra cosa (tres casillas por sitio)
+C 0x94dd A: solo los bits de 7
+C 0x94e0 tres casillas por sitio
+C 0x94e2 guarda DE: hace falta para otra cosa
+C 0x94e4 H a cero, para multiplicar solo L
+C 0x94e7 H a cero, para multiplicar solo L, a D
+C 0x94e8 HL x 2, y ya esta
+C 0x94e9 HL + DE
+C 0x94ea HL x 2, y ya esta
+C 0x94eb HL + DE
+C 0x94ec HL x 2, y ya esta
+C 0x94ed DE otra vez: el mapa de choques fino
+C 0x94ee el mapa de choques fino
+C 0x94f1 HL + el mapa de choques fino
+C 0x94f2 HL pasa a DE: el mapa de choques fino
+C 0x94f3 HL otra vez, como en 0x94DB
+C 0x94f6 DE al byte siguiente, para la proxima
+C 0x94f7 11 bytes
+C 0x94fa copia BC bytes de HL a DE
+C 0x94fc DE al byte siguiente, para la proxima
+C 0x94fd DE al byte siguiente, para la proxima
+C 0x94ff no: atras, a 0x94F6
+C 0x9501 HL otra vez, como en 0x94C2
+C 0x9502 atras, a 0x94BA
+C 0x9507 las filas que se ven: solo los bits de 0x78
+C 0x9509 si: adelante, a 0x9518
+C 0x950b las filas que se ven: entre 2
+C 0x950d las filas que se ven: entre 2
+C 0x950f las filas que se ven: entre 2
+C 0x9511 las filas que se ven, a B
+C 0x9512 55: para sumarlo
+C 0x9515 HL + 55: para sumarlo
+C 0x9516 repite desde 0x9515, B vueltas
+C 0x9518 guarda HL: hace falta para otra cosa
+C 0x9519 las filas que se ven, a A
+C 0x951a las filas que se ven: solo los bits de 7
+C 0x951c las filas que se ven, a C
+C 0x951d las filas que se ven + las filas que se ven
+C 0x951e las filas que se ven + las filas que se + las filas que se ven
+C 0x951f guarda DE: hace falta para otra cosa
+C 0x9520 las filas que se ven + las + las filas que se ven, a L
+C 0x9521 H a cero, para multiplicar solo L
+C 0x9523 las filas que se ven + las + las filas que se ven, a E
+C 0x9524 H a cero, para multiplicar solo L, a D
+C 0x9525 HL x 2, y ya esta
+C 0x9526 HL + DE
+C 0x9527 HL x 2, y ya esta
+C 0x9528 HL + DE
+C 0x9529 HL x 2, y ya esta
+C 0x952a DE otra vez: el mapa de choques fino
+C 0x952b el mapa de choques fino
+C 0x952e HL + el mapa de choques fino
+C 0x952f HL pasa a DE: el mapa de choques fino
+C 0x9530 HL otra vez: 11 vueltas
+C 0x9533 guarda A en el otro juego: 11 vueltas
+C 0x9534 DE al byte siguiente, para la proxima
+C 0x9535 11 vueltas
+C 0x9537 lee el byte que toca
+C 0x9538 0x84?
+C 0x953a no: adelante, a 0x9540
+C 0x953e adelante, a 0x9546
+C 0x9540 0x83?
+C 0x9542 no: adelante, a 0x9546
+C 0x9546 lo guarda donde apunta DE
+C 0x9547 HL al byte siguiente, para la proxima
+C 0x9548 DE al byte siguiente, para la proxima
+C 0x9549 repite desde 0x9537, 11 vueltas
+C 0x954b DE al byte siguiente, para la proxima
+C 0x954c DE al byte siguiente, para la proxima
+C 0x954f quita el acarreo antes de restar
+C 0x9550 HL - BC
+C 0x9552 recupera el A guardado
+C 0x9554 no: atras, a 0x9533: 11 vueltas
+C 0x9556 saca HL, que se guardo antes de llegar aqui
+C 0x9557 atras, a 0x94BA
+C 0x955a cambia al otro juego de registros: el mapa de choques reducido
+C 0x955b el mapa de choques reducido
+C 0x955e 11 vueltas
+C 0x9560 vuelve a los de antes
+C 0x9561 lee el byte que toca
+C 0x9562 HL al byte siguiente, para la proxima
+C 0x9563 es 0xFF?
+C 0x9565 no: adelante, a 0x9571: que casillas ocupa, once por cinco
+C 0x9567 cambia al otro juego de registros
+C 0x9568 78: para sumarlo
+C 0x956b el mapa de choques reducido + 78: para sumarlo
+C 0x956c 11 vueltas - 1
+C 0x956d vuelve a los de antes
+C 0x956e no: atras, a 0x9561
+C 0x9570 fin de reduce_el_mapa
+C 0x9571 el mapa de choques reducido, a C
+C 0x9572 guarda HL: el bucle lo gasta
+C 0x9573 bit 7 del mapa de choques reducido?
+C 0x9575 que casillas ocupa, once por cinco
+C 0x9578 el mapa de choques reducido: solo los bits de 0x78
+C 0x957a si: adelante, a 0x9589
+C 0x957c el mapa de choques reducido: entre 2
+C 0x957e el mapa de choques reducido: entre 2
+C 0x9580 el mapa de choques reducido: entre 2
+C 0x9582 el mapa de choques reducido, a B
+C 0x9583 55: para sumarlo
+C 0x9586 que casillas ocupa, once por cinco + 55: para sumarlo
+C 0x9587 repite desde 0x9586, B vueltas
+C 0x9589 HL pasa a DE: que casillas ocupa, once por cinco
+C 0x958a el mapa de choques reducido, a A
+C 0x958b el mapa de choques reducido: solo los bits de 7
+C 0x958d el mapa de choques reducido, a C
+C 0x958e el mapa de choques reducido + el mapa de choques reducido
+C 0x958f el mapa de choques reducido + el mapa + el mapa de choques reducido
+C 0x9590 el mapa de choques reducido + + el mapa de, a C
+C 0x9591 el mapa de choques reducido + + el mapa + el mapa de choques reducido + + el mapa
+C 0x9592 el mapa de choques reducido + + el mapa + el mapa de choques reducido + + el mapa
+C 0x9593 el mapa de choques reducido + + el mapa de, a C
+C 0x9594 0 vueltas
+C 0x9596 cambia al otro juego de registros
+C 0x9597 guarda HL: hace falta para otra cosa
+C 0x9598 vuelve a los de antes
+C 0x9599 HL otra vez: 4 vueltas
+C 0x959a HL + BC
+C 0x959b HL pasa a DE, y al reves
+C 0x959e 4 vueltas
+C 0x95a0 2, a comparar con que casillas ocupa, once por cinco
+C 0x95a2 2, contra que casillas ocupa, once por cinco
+C 0x95a3 no: adelante, a 0x95A6: 4 vueltas
+C 0x95a5 lee el byte que toca
+C 0x95a6 HL al byte siguiente, para la proxima
+C 0x95a7 repite desde 0x95A2, 4 vueltas
+C 0x95a9 lo guarda donde apunta DE
+C 0x95aa DE al byte siguiente, para la proxima
+C 0x95ab 4 vueltas
+C 0x95ad 0, a comparar con que casillas ocupa, once por cinco
+C 0x95af 0, contra que casillas ocupa, once por cinco
+C 0x95b0 no: adelante, a 0x95B3: 3 vueltas
+C 0x95b2 lee el byte que toca
+C 0x95b3 HL al byte siguiente, para la proxima
+C 0x95b4 repite desde 0x95AF, 4 vueltas
+C 0x95b6 lo guarda donde apunta DE
+C 0x95b7 DE al byte siguiente, para la proxima
+C 0x95b8 3 vueltas
+C 0x95ba 1, a comparar con que casillas ocupa, once por cinco
+C 0x95bc 1, contra que casillas ocupa, once por cinco
+C 0x95bd no: adelante, a 0x95C0
+C 0x95bf lee el byte que toca
+C 0x95c0 HL al byte siguiente, para la proxima
+C 0x95c1 repite desde 0x95BC, 3 vueltas
+C 0x95c3 lo guarda donde apunta DE
+C 0x95c4 DE al byte siguiente, para la proxima
+C 0x95c6 no: atras, a 0x959E: 4 vueltas
+C 0x95c8 HL otra vez, como en 0x9572
+C 0x95c9 atras, a 0x9561
+C 0x97ba cuantos disparos enemigos hay
+C 0x97bd cuantos disparos enemigos hay: es cero?
+C 0x97be si: adelante, a 0x97D1: cuantos disparos enemigos hay
+C 0x97c0 los disparos enemigos
+C 0x97c3 cuantos disparos enemigos hay, a B
+C 0x97c4 guarda BC mientras llama a marca_un_disparo_enemigo
+C 0x97c5 E, byte bajo de los disparos enemigos
+C 0x97c6 HL al byte siguiente de los disparos enemigos
+C 0x97c7 D, byte alto de los disparos enemigos
+C 0x97c8 HL al byte siguiente de los disparos enemigos
+C 0x97c9 guarda HL mientras llama a marca_un_disparo_enemigo
+C 0x97ca marca un disparo enemigo
+C 0x97cd HL otra vez: cuantos disparos enemigos hay
+C 0x97ce BC otra vez: cuantos disparos enemigos hay
+C 0x97cf repite desde 0x97C4, B vueltas
+C 0x97d1 A a cero, para cuantos disparos enemigos hay
+C 0x97d2 guarda cuantos disparos enemigos hay
+C 0x97d5 los disparos enemigos
+C 0x97d8 guarda donde se apunta el siguiente
+C 0x97db fin de pone_los_disparos_enemigos
+C 0x97dd A + 2
+C 0x97df A: entre 2
+C 0x97e1 A: entre 2
+C 0x97e3 guarda DE: hace falta para otra cosa
+C 0x97e5 H a cero, para multiplicar solo L
+C 0x97e8 H a cero, para multiplicar solo L, a D
+C 0x97e9 HL x 2, y ya esta
+C 0x97ea HL + DE
+C 0x97eb HL x 2, y ya esta
+C 0x97ec HL + DE
+C 0x97ed HL x 2, y ya esta
+C 0x97ee DE otra vez, como en 0x97E3
+C 0x97f0 D a cero: solo cuenta E
+C 0x97f2 E: entre 2
+C 0x97f4 E: entre 2
+C 0x97f6 E: entre 2
+C 0x97f8 HL + DE
+C 0x97f9 el mapa de choques fino
+C 0x97fc HL + el mapa de choques fino
+C 0x97fd HL al byte siguiente, que es el que toca
+C 0x97fe 3, para guardarlo donde apunta HL
+C 0x9800 lo guarda donde apunta HL
+C 0x9801 HL al byte siguiente, que es el que toca
+C 0x9802 lo guarda donde apunta HL
+C 0x9803 HL al byte siguiente, que es el que toca
+C 0x9804 lo guarda donde apunta HL
+C 0x9805 12: para sumarlo
+C 0x9808 1, en el mapa de choques fino
+C 0x980a HL al byte siguiente, para la proxima
+C 0x980b HL al byte siguiente, que es el que toca
+C 0x980c 0x82, en el mapa de choques fino
+C 0x9810 el mapa de choques fino + BC
+C 0x9811 1, en el mapa de choques fino
+C 0x9813 HL al byte siguiente, para la proxima
+C 0x9814 HL al byte siguiente, que es el que toca
+C 0x9815 2, en el mapa de choques fino
+C 0x9819 el mapa de choques fino + BC
+C 0x981a 4, para guardarlo donde apunta HL
+C 0x981c lo guarda donde apunta HL
+C 0x981d HL al byte siguiente, que es el que toca
+C 0x981e lo guarda donde apunta HL
+C 0x981f HL al byte siguiente, que es el que toca
+C 0x9820 lo guarda donde apunta HL
+C 0x9821 fin de marca_un_disparo_enemigo
+C 0x9823 A - 2
+C 0x9825 no se sale por la izquierda
+C 0x9828 A a cero, y sin acarreo
+C 0x982d guarda DE: hace falta para otra cosa (lo que se ha avanzado)
+C 0x982e lo que se ha avanzado
+C 0x9832 DE al byte siguiente de lo que se ha avanzado
+C 0x9833 quita el acarreo antes de restar
+C 0x9834 HL - lo que se ha avanzado
+C 0x9836 DE otra vez, como en 0x982D
+C 0x9837 0 menos L
+C 0x9839 sale de marca_un_disparo_tuyo si hay acarreo
+C 0x983a 0x0A menos L
+C 0x983c 0x0A menos L - L
+C 0x983d 0 menos L
+C 0x983f sale de marca_un_disparo_tuyo si hay acarreo
+C 0x9840 0x0B menos L
+C 0x9842 0x0B menos L - L
+C 0x9844 no: adelante, a 0x9847: tres por fila, para llegar a la suya
+C 0x9848 tres por fila, para llegar a la suya
+C 0x984a guarda DE: hace falta para otra cosa
+C 0x984c H a cero, para multiplicar solo L
+C 0x984f H a cero, para multiplicar solo L, a D
+C 0x9850 HL x 2, y ya esta
+C 0x9851 HL pasa a DE, y al reves
+C 0x9852 HL + DE
+C 0x9853 HL x 2, y quedan 2
+C 0x9854 HL x 2, y quedan 1
+C 0x9855 HL x 2, y ya esta
+C 0x9856 HL + DE
+C 0x9857 DE otra vez, como en 0x984A
+C 0x9859 D a cero: solo cuenta E
+C 0x985b E: entre 2
+C 0x985d E: entre 2
+C 0x985f HL + DE
+C 0x9860 HL + DE
+C 0x9861 HL + DE
+C 0x9862 A: entre 2
+C 0x9864 A: entre 2
+C 0x9866 A: entre 2
+C 0x9868 A: entre 2
+C 0x986a A: entre 2
+C 0x986d HL + DE
+C 0x986e el mapa de choques reducido
+C 0x9871 HL + el mapa de choques reducido
+C 0x9872 0x85, para guardarlo donde apunta HL
+C 0x9874 guarda BC: el bucle lo gasta
+C 0x9878 lo guarda donde apunta HL
+C 0x9879 HL al byte siguiente, para la proxima
+C 0x987a HL al byte siguiente, para la proxima
+C 0x987b HL al byte siguiente, para la proxima
+C 0x987c repite desde 0x9878, B vueltas
+C 0x987e 0x004E: a lo que se suma
+C 0x9881 0x004E: a lo que se suma + DE
+C 0x9882 BC otra vez, como en 0x9874
+C 0x9883 repite desde 0x9874, B vueltas
+C 0x9885 fin de rellena_un_rectangulo
+C 0x9886 guarda DE: hace falta para otra cosa (lo que se ha avanzado)
+C 0x9887 lo que se ha avanzado
+C 0x988b HL pasa a DE: lo que se ha avanzado
+C 0x988c lo que se ha avanzado - DE
+C 0x988e lo que se ha avanzado, byte bajo, a A
+C 0x988f guarda A en el otro juego
+C 0x9890 HL pasa a DE, y al reves
+C 0x9891 DE otra vez, como en 0x9886
+C 0x9894 sale de que_hay_en_un_sitio si hay acarreo
+C 0x9895 recupera el A guardado: 1 vueltas
+C 0x9896 lo que se ha avanzado, byte bajo: 2?
+C 0x9898 si: que hay en un sitio cercano
+C 0x989a 1 vueltas
+C 0x989c que hay mas lejos
+C 0x989f A + 6
+C 0x98a2 A: solo los bits de 7
+C 0x98a4 4?
+C 0x98a7 si: adelante, a 0x98AB
+C 0x98a9 A + 8
+C 0x98ab A: entre 2
+C 0x98ad A: entre 2
+C 0x98af A: entre 2
+C 0x98b3 A: solo los bits de 4
+C 0x98b5 2?
+C 0x98b8 si: adelante, a 0x98BC
+C 0x98ba A + 4
+C 0x98bc A: entre 2
+C 0x98be A: entre 2
+C 0x98c2 guarda DE: hace falta para otra cosa
+C 0x98c4 H a cero, para multiplicar solo L
+C 0x98c7 H a cero, para multiplicar solo L, a D
+C 0x98c8 HL x 2, y ya esta
+C 0x98c9 HL + DE
+C 0x98ca HL x 2, y ya esta
+C 0x98cb HL + DE
+C 0x98cc HL x 2, y ya esta
+C 0x98cd DE otra vez: el mapa de choques fino
+C 0x98cf D a cero: solo cuenta E
+C 0x98d1 HL + DE
+C 0x98d2 el mapa de choques fino
+C 0x98d5 HL + el mapa de choques fino
+C 0x98d6 0x0E menos B
+C 0x98d8 0x0E menos B - B
+C 0x98de guarda BC: el bucle lo gasta
+C 0x98e0 lee el byte que toca
+C 0x98e1 HL al byte siguiente, para la proxima
+C 0x98e2 el mapa de choques fino, contra C
+C 0x98e3 si: adelante, a 0x98E6
+C 0x98e5 el mapa de choques fino, a C
+C 0x98e6 repite desde 0x98E0, B vueltas
+C 0x98e8 el mapa de choques fino, a A
+C 0x98e9 el mapa de choques fino + DE
+C 0x98ea BC otra vez, como en 0x98DE
+C 0x98ec no: atras, a 0x98DE
+C 0x98ee fin de que_hay_en_un_sitio_cercano
+C 0x98ef guarda DE: hace falta para otra cosa (lo que se ha avanzado)
+C 0x98f0 lo que se ha avanzado
+C 0x98f4 DE al byte siguiente de lo que se ha avanzado
+C 0x98f5 quita el acarreo antes de restar
+C 0x98f6 HL - lo que se ha avanzado
+C 0x98f8 DE otra vez, como en 0x98EF
+C 0x98f9 0 menos L
+C 0x98fb sale de que_hay_mas_lejos si hay acarreo
+C 0x98fc 0x0A menos L
+C 0x98fe 0x0A menos L - L
+C 0x98ff 0 menos L
+C 0x9901 sale de que_hay_mas_lejos si hay acarreo
+C 0x9902 0x0B menos L
+C 0x9904 0x0B menos L - L
+C 0x9905 A, contra 1 vueltas
+C 0x9906 no: adelante, a 0x9909: tres por fila, para llegar a la suya
+C 0x990a tres por fila, para llegar a la suya
+C 0x990c guarda DE: hace falta para otra cosa
+C 0x990e H a cero, para multiplicar solo L
+C 0x9911 H a cero, para multiplicar solo L, a D
+C 0x9912 HL x 2, y ya esta
+C 0x9913 HL pasa a DE, y al reves
+C 0x9914 HL + DE
+C 0x9915 HL x 2, y quedan 2
+C 0x9916 HL x 2, y quedan 1
+C 0x9917 HL x 2, y ya esta
+C 0x9918 HL + DE
+C 0x9919 DE otra vez, como en 0x990C
+C 0x991b D a cero: solo cuenta E
+C 0x991d E: entre 2
+C 0x991f E: entre 2
+C 0x9921 HL + DE
+C 0x9922 HL + DE
+C 0x9923 HL + DE
+C 0x9924 A: entre 2
+C 0x9926 A: entre 2
+C 0x9928 A: entre 2
+C 0x992a A: entre 2
+C 0x992c A: entre 2
+C 0x992f HL + DE
+C 0x9930 el mapa de choques reducido
+C 0x9933 HL + el mapa de choques reducido
+C 0x9934 0, a comparar con el mapa de choques reducido
+C 0x9936 guarda BC: el bucle lo gasta
+C 0x993b no: adelante, a 0x993E
+C 0x993d lee el byte que toca
+C 0x993e HL al byte siguiente, para la proxima
+C 0x993f HL al byte siguiente, para la proxima
+C 0x9940 HL al byte siguiente, para la proxima
+C 0x9941 repite desde 0x993A, B vueltas
+C 0x9943 0x004E: a lo que se suma
+C 0x9946 0x004E: a lo que se suma + DE
+C 0x9947 BC otra vez, como en 0x9936
+C 0x9948 repite desde 0x9936, B vueltas
+C 0x994a fin de mira_un_rectangulo
+L 0x0f81 prepara_los_dibujos_1
+L 0x0f96 prepara_los_dibujos_2
+L 0x0fa4 prepara_los_dibujos_3
+L 0x0fa6 prepara_los_dibujos_4
+L 0x0fb1 prepara_los_dibujos_5
+L 0x0fbb prepara_los_dibujos_6
+L 0x0fc0 prepara_los_dibujos_7
+L 0x0fce prepara_los_dibujos_8
+L 0x0fda prepara_los_dibujos_9
+L 0x0fe7 da_la_vuelta_a_una_figura_1
+L 0x0ff4 da_la_vuelta_a_una_figura_2
+L 0x0ffc da_la_vuelta_a_una_figura_3
+L 0x101e ensenia_el_marcador_1
+L 0x1028 ensenia_el_marcador_2
+L 0x1031 ensenia_el_marcador_3
+L 0x1038 ensenia_el_marcador_4
+L 0x1040 ensenia_el_marcador_5
+L 0x104a ensenia_el_marcador_6
+L 0x1051 ensenia_el_marcador_7
+L 0x1053 ensenia_el_marcador_8
+L 0x7b4d empieza_una_partida_1
+L 0x7b69 espera_a_que_dispares_1
+L 0x7c51 espera_1
+L 0x7c98 pausa_1
+L 0x7ca5 pausa_2
+L 0x7cd0 una_imagen_1
+L 0x7cda una_imagen_2
+L 0x7d27 prepara_la_fase_1
+L 0x7daf avanza_una_fila_1
+L 0x7df9 avanza_una_fila_2
+L 0x7e09 pinta_el_suelo_y_el_cielo_1
+L 0x7e13 pinta_el_suelo_y_el_cielo_2
+L 0x7e16 pinta_el_suelo_y_el_cielo_3
+L 0x7e28 pinta_el_suelo_y_el_cielo_4
+L 0x7e29 pinta_el_suelo_y_el_cielo_5
+L 0x7e2f pinta_el_suelo_y_el_cielo_6
+L 0x7f70 pinta_el_bosque_1
+L 0x7f92 pinta_el_bosque_2
+L 0x7f9e pinta_el_bosque_3
+L 0x7fc9 pinta_el_bosque_4
+L 0x7fd3 pinta_el_bosque_5
+L 0x7fe7 pinta_el_bosque_6
+L 0x7ff9 pinta_el_bosque_7
+L 0x8002 pinta_el_bosque_8
+L 0x802b pinta_lo_apilado_1
+L 0x8036 pinta_lo_apilado_2
+L 0x8076 apunta_una_figura_a_su_distancia_1
+L 0x807a apunta_una_figura_a_su_distancia_2
+L 0x8085 apunta_una_figura_a_su_distancia_3
+L 0x80a5 interrupcion_1
+L 0x80c7 vacia_las_listas_1
+L 0x80de vacia_las_listas_2
+L 0x80ee vacia_las_listas_3
+L 0x80f6 vacia_las_listas_4
+L 0x810b vacia_las_listas_5
+L 0x8121 vacia_las_listas_6
+L 0x8140 sube_unas_columnas_1
+L 0x8149 sube_unas_columnas_2
+L 0x815c sube_unas_columnas_3
+L 0x817d sube_un_tercio_de_colores_1
+L 0x8197 sube_un_tercio_de_colores_2
+L 0x81b5 sube_un_tercio_de_colores_3
+L 0x81c0 sube_un_tercio_de_colores_4
+L 0x81d2 pinta_una_figura_con_mascara_1
+L 0x81df pinta_una_figura_con_mascara_2
+L 0x81f4 pinta_una_figura_con_mascara_3
+L 0x8229 pinta_una_figura_con_mascara_4
+L 0x822e pinta_una_figura_con_mascara_5
+L 0x8287 pinta_una_figura_con_mascara_6
+L 0x82a8 pinta_una_figura_con_mascara_7
+L 0x82ab pinta_una_figura_con_mascara_8
+L 0x82b8 pinta_una_figura_con_mascara_9
+L 0x82cc pinta_una_figura_con_mascara_10
+L 0x82ef pinta_una_figura_con_mascara_11
+L 0x82f4 pinta_una_figura_con_mascara_12
+L 0x832b pinta_una_figura_con_mascara_13
+L 0x8352 pinta_un_arbol_1
+L 0x835f pinta_un_arbol_2
+L 0x8374 pinta_un_arbol_3
+L 0x83ab pinta_un_arbol_4
+L 0x83b0 pinta_un_arbol_5
+L 0x840e pinta_un_arbol_6
+L 0x842f pinta_un_arbol_7
+L 0x8432 pinta_un_arbol_8
+L 0x843f pinta_un_arbol_9
+L 0x8453 pinta_un_arbol_10
+L 0x8478 pinta_un_arbol_11
+L 0x847d pinta_un_arbol_12
+L 0x84b9 pinta_un_arbol_13
+L 0x84e0 pinta_una_figura_del_reves_1
+L 0x84ed pinta_una_figura_del_reves_2
+L 0x8502 pinta_una_figura_del_reves_3
+L 0x8533 pinta_una_figura_del_reves_4
+L 0x8538 pinta_una_figura_del_reves_5
+L 0x8588 pinta_una_figura_del_reves_6
+L 0x85a9 pinta_una_figura_del_reves_7
+L 0x85ac pinta_una_figura_del_reves_8
+L 0x85b9 pinta_una_figura_del_reves_9
+L 0x85cd pinta_una_figura_del_reves_10
+L 0x85ee pinta_una_figura_del_reves_11
+L 0x85f3 pinta_una_figura_del_reves_12
+L 0x8625 pinta_una_figura_del_reves_13
+L 0x866c donde_cae_en_el_bufer_1
+L 0x8692 donde_cae_en_el_bufer_2
+L 0x86cd mueve_la_barra_de_energia_1
+L 0x86d3 mueve_la_barra_de_energia_2
+L 0x86db mueve_la_barra_de_energia_3
+L 0x86f0 mueve_la_barra_de_energia_4
+L 0x8709 mueve_la_barra_de_energia_5
+L 0x872d mueve_la_barra_de_energia_6
+L 0x873b mueve_la_barra_de_energia_7
+L 0x8754 mueve_la_barra_de_energia_8
+L 0x876e cuenta_las_vidas_1
+L 0x8776 cuenta_las_vidas_2
+L 0x8794 cuenta_las_vidas_3
+L 0x87f0 mueve_la_barra_de_los_disparos_1
+L 0x87f8 mueve_la_barra_de_los_disparos_2
+L 0x880b mueve_la_barra_de_los_disparos_3
+L 0x881b pinta_un_cargador_1
+L 0x8833 pinta_un_cargador_2
+L 0x8847 pinta_un_cargador_3
+L 0x894d apaga_la_pantalla_1
+L 0x8961 apaga_la_pantalla_2
+L 0x8969 apaga_la_pantalla_3
+L 0x89c8 pinta_por_donde_vas_1
+L 0x89d5 pinta_por_donde_vas_2
+L 0x8a3a pide_un_sonido_1
+L 0x8a3e pide_un_sonido_2
+L 0x8a64 toca_los_sonidos_1
+L 0x8b26 tabla_de_bytes_girados_1
+L 0x8b2e tabla_de_bytes_girados_2
+L 0x8b34 tabla_de_bytes_girados_3
+L 0x8b3a tabla_de_bytes_girados_4
+L 0x8b40 tabla_de_bytes_girados_5
+L 0x8b46 tabla_de_bytes_girados_6
+L 0x8b4c tabla_de_bytes_girados_7
+L 0x8b52 tabla_de_bytes_girados_8
+L 0x8b58 tabla_de_bytes_girados_9
+L 0x8b77 pinta_la_mirilla_de_la_moto_1
+L 0x8b8e pinta_la_mirilla_de_la_moto_2
+L 0x8bb2 moto_de_lorna_1
+L 0x8bc2 moto_de_lorna_2
+L 0x8bd6 moto_de_lorna_3
+L 0x8c0b moto_de_lorna_4
+L 0x8c14 moto_de_lorna_5
+L 0x8c2f moto_de_lorna_6
+L 0x8c38 moto_de_lorna_7
+L 0x8c4b moto_de_lorna_8
+L 0x8c54 moto_de_lorna_9
+L 0x8c5b moto_de_lorna_10
+L 0x8c90 empuja_la_moto_1
+L 0x8c95 empuja_la_moto_2
+L 0x8c99 empuja_la_moto_3
+L 0x8c9f empuja_la_moto_4
+L 0x8ca4 empuja_la_moto_5
+L 0x8cc3 empuja_la_moto_6
+L 0x8cc8 empuja_la_moto_7
+L 0x8ccc empuja_la_moto_8
+L 0x8cd2 empuja_la_moto_9
+L 0x8cd7 empuja_la_moto_10
+L 0x8cd8 empuja_la_moto_11
+L 0x8d66 coloca_a_lorna_1
+L 0x8d77 coloca_a_lorna_2
+L 0x8de3 disparo_guardado_1
+L 0x8e35 mueve_una_ficha_1
+L 0x8e41 mueve_una_ficha_2
+L 0x8e5d mueve_una_ficha_3
+L 0x8e69 mueve_una_ficha_4
+L 0x8e8a mueve_una_ficha_5
+L 0x8e98 mueve_una_ficha_6
+L 0x8ec7 acelera_y_mueve_una_ficha_1
+L 0x8edd lee_el_guion_1
+L 0x8eef lee_el_guion_2
+L 0x8f07 lee_el_guion_3
+L 0x9014 empieza_una_voltereta_1
+L 0x9024 empieza_una_voltereta_2
+L 0x9027 empieza_una_voltereta_3
+L 0x9033 empieza_una_voltereta_4
+L 0x907a enemigo_guardado_1
+L 0x9082 enemigo_guardado_2
+L 0x9085 enemigo_guardado_3
+L 0x908d enemigo_guardado_4
+L 0x90a1 enemigo_guardado_5
+L 0x90b2 enemigo_guardado_6
+L 0x9115 vuela_el_robot_1
+L 0x9125 vuela_el_robot_2
+L 0x912c vuela_el_robot_3
+L 0x91d4 aparta_al_enemigo_de_los_arboles_1
+L 0x91dc aparta_al_enemigo_de_los_arboles_2
+L 0x91f7 aparta_al_enemigo_de_los_arboles_3
+L 0x9200 aparta_al_enemigo_de_los_arboles_4
+L 0x9216 aparta_al_enemigo_de_los_arboles_5
+L 0x922c aparta_al_enemigo_de_los_arboles_6
+L 0x9260 persigue_a_la_moto_1
+L 0x9272 persigue_a_la_moto_2
+L 0x9283 persigue_a_la_moto_3
+L 0x9293 persigue_a_la_moto_4
+L 0x929b persigue_a_la_moto_5
+L 0x92b0 persigue_a_la_moto_6
+L 0x92c2 persigue_a_la_moto_7
+L 0x92d3 persigue_a_la_moto_8
+L 0x92e3 persigue_a_la_moto_9
+L 0x92eb persigue_a_la_moto_10
+L 0x930b se_aleja_de_la_moto_1
+L 0x931d se_aleja_de_la_moto_2
+L 0x932e se_aleja_de_la_moto_3
+L 0x933e se_aleja_de_la_moto_4
+L 0x9346 se_aleja_de_la_moto_5
+L 0x935d se_aleja_de_la_moto_6
+L 0x936f se_aleja_de_la_moto_7
+L 0x9380 se_aleja_de_la_moto_8
+L 0x9390 se_aleja_de_la_moto_9
+L 0x9398 se_aleja_de_la_moto_10
+L 0x93aa frena_una_ficha_1
+L 0x93b0 frena_una_ficha_2
+L 0x93c0 frena_una_ficha_3
+L 0x93c6 frena_una_ficha_4
+L 0x93fe choca_con_los_arboles_1
+L 0x9407 choca_con_los_arboles_2
+L 0x940e choca_con_los_arboles_3
+L 0x9417 choca_con_los_arboles_4
+L 0x941e choca_con_los_arboles_5
+L 0x9421 choca_con_los_arboles_6
+L 0x9448 inclina_el_dibujo_1
+L 0x944f inclina_el_dibujo_2
+L 0x945d inclina_el_dibujo_3
+L 0x948c siguiente_dibujo_1
+L 0x9494 monta_el_mapa_de_choques_1
+L 0x949c monta_el_mapa_de_choques_2
+L 0x94ba monta_el_mapa_de_choques_3
+L 0x94db pone_un_arbol_en_el_mapa_1
+L 0x94f6 pone_un_arbol_en_el_mapa_2
+L 0x9515 pone_un_arbol_del_reves_1
+L 0x9518 pone_un_arbol_del_reves_2
+L 0x9533 pone_un_arbol_del_reves_3
+L 0x9537 pone_un_arbol_del_reves_4
+L 0x9540 pone_un_arbol_del_reves_5
+L 0x9546 pone_un_arbol_del_reves_6
+L 0x9561 reduce_el_mapa_1
+L 0x9571 reduce_el_mapa_2
+L 0x9586 reduce_el_mapa_3
+L 0x9589 reduce_el_mapa_4
+L 0x959e reduce_el_mapa_5
+L 0x95a2 reduce_el_mapa_6
+L 0x95a6 reduce_el_mapa_7
+L 0x95af reduce_el_mapa_8
+L 0x95b3 reduce_el_mapa_9
+L 0x95bc reduce_el_mapa_10
+L 0x95c0 reduce_el_mapa_11
+L 0x97c4 pone_los_disparos_enemigos_1
+L 0x97d1 pone_los_disparos_enemigos_2
+L 0x9829 marca_un_disparo_tuyo_1
+L 0x9847 marca_un_disparo_tuyo_2
+L 0x9878 rellena_un_rectangulo_1
+L 0x98ab que_hay_en_un_sitio_cercano_1
+L 0x98bc que_hay_en_un_sitio_cercano_2
+L 0x98de que_hay_en_un_sitio_cercano_3
+L 0x98e0 que_hay_en_un_sitio_cercano_4
+L 0x98e6 que_hay_en_un_sitio_cercano_5
+L 0x9909 que_hay_mas_lejos_1
+L 0x993a mira_un_rectangulo_1
+L 0x993e mira_un_rectangulo_2

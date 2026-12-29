@@ -1,0 +1,28 @@
+# Generado por tools/anota.py a partir de src/suelta2.mano. No se edita.
+L 0x848C suelta_y_ensenia_la_presentacion La de Topo Soft
+L 0x8492 descomprime De atras adelante: seguidos, repetidos o parejas
+C 0x848c de atras adelante
+C 0x8498 lee el byte que toca
+C 0x849b si: adelante, a 0x84B6
+C 0x84a0 si: adelante, a 0x84AE: 0 vueltas
+C 0x84a6 lee el byte que toca
+C 0x84a7 lo guarda donde apunta DE
+C 0x84a9 repite desde 0x84A7, B vueltas
+C 0x84ac atras, a 0x8498
+C 0x84b0 0 vueltas
+C 0x84b4 atras, a 0x8498
+C 0x84b7 lee el byte que toca
+C 0x84b8 mira si A es cero
+C 0x84b9 sale de descomprime si es cero
+C 0x84bd lee el byte que toca
+C 0x84be lo guarda donde apunta DE
+C 0x84c1 lee el byte que toca
+C 0x84c2 lo guarda donde apunta DE
+C 0x84c4 HL al byte siguiente, para la proxima
+C 0x84c5 repite desde 0x84BD, B vueltas
+C 0x84c9 atras, a 0x8498
+L 0x8498 descomprime_1
+L 0x84a7 descomprime_2
+L 0x84ae descomprime_3
+L 0x84b6 descomprime_4
+L 0x84bd descomprime_5

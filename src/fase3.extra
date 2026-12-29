@@ -1,0 +1,50 @@
+C 0x7fb8 a la segunda distancia, tres cuartos del tamanio
+C 0x7fc0 a la segunda distancia, tres cuartos del tamanio
+C 0x7fd4 a la ultima distancia, tres octavos del tamanio
+C 0x7fde a la ultima distancia, tres octavos del tamanio
+C 0x8097 no es la interrupcion del VDP: no hay nada que contar
+C 0x8156 ocho lineas por fila de la pantalla
+C 0x8157 ocho lineas por fila de la pantalla
+C 0x8158 ocho lineas por fila de la pantalla
+C 0x8780 dieciseis bytes por calavera
+C 0x8781 dieciseis bytes por calavera
+C 0x8782 dieciseis bytes por calavera
+C 0x8783 dieciseis bytes por calavera
+C 0x881c cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x881e cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x881f cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8820 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8821 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8c85 la velocidad es positiva: otro tope
+C 0x8cb8 la velocidad es positiva: otro tope
+C 0x8e1e avanza en positivo: se reparte sin cambiar el signo
+C 0x8e46 avanza en positivo: se reparte sin cambiar el signo
+C 0x8e86 se ha pasado de la derecha: se queda en el borde
+C 0x8e94 se ha pasado de abajo: se queda en el borde
+C 0x8ec2 viene hacia la moto: gana velocidad
+C 0x91ee todavia no llega al tope
+C 0x920b todavia no llega al tope
+C 0x9221 todavia no llega al tope
+C 0x9238 todavia no llega al tope
+C 0x9267 no ha cambiado de sentido: no hay que mirar el tope
+C 0x928a no ha cambiado de sentido: no hay que mirar el tope
+C 0x92b7 no ha cambiado de sentido: no hay que mirar el tope
+C 0x92da no ha cambiado de sentido: no hay que mirar el tope
+C 0x9312 no ha cambiado de sentido: no hay que mirar el tope
+C 0x9335 no ha cambiado de sentido: no hay que mirar el tope
+C 0x9364 no ha cambiado de sentido: no hay que mirar el tope
+C 0x9387 no ha cambiado de sentido: no hay que mirar el tope
+C 0x939f frena hacia cero desde el otro lado
+C 0x93a4 frena hacia cero desde el otro lado
+C 0x93ac frena hacia cero desde el otro lado
+C 0x93b5 frena hacia cero desde el otro lado
+C 0x93ba frena hacia cero desde el otro lado
+C 0x93c2 frena hacia cero desde el otro lado
+C 0x943a se inclina hacia el lado contrario
+C 0x9451 se inclina hacia el lado contrario
+C 0x945e cuatro inclinaciones de lado por cada una de altura
+C 0x945f cuatro inclinaciones de lado por cada una de altura
+C 0x94e0 tres casillas por sitio
+C 0x9825 no se sale por la izquierda
+C 0x9848 tres por fila, para llegar a la suya
+C 0x990a tres por fila, para llegar a la suya

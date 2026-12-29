@@ -1,0 +1,13 @@
+C 0x89a4 dos bytes por punto: mascara y dibujo
+C 0x89b4 dos bytes por punto: mascara y dibujo
+C 0x89bf dos bytes por punto: mascara y dibujo
+C 0x89f3 la mitad: mascara y dibujo van aparte
+C 0x8a3f la mitad: mascara y dibujo van aparte
+C 0x8bbc treinta y dos bytes por linea, y ocho puntos por columna
+C 0x8bbd treinta y dos bytes por linea, y ocho puntos por columna
+C 0x8bbe treinta y dos bytes por linea, y ocho puntos por columna
+C 0x8bbf treinta y dos bytes por linea, y ocho puntos por columna
+C 0x8bc0 treinta y dos bytes por linea, y ocho puntos por columna
+C 0x8bc1 treinta y dos bytes por linea, y ocho puntos por columna
+C 0x8bc3 treinta y dos bytes por linea, y ocho puntos por columna
+C 0x8bc5 treinta y dos bytes por linea, y ocho puntos por columna

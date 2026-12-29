@@ -1,0 +1,131 @@
+# Lorna, menu: lo escrito a mano (work/notas.txt y work/gen.py)
+L 0xB000 salta_al_menu Salta al menu
+L 0xB16C menu Teclado, redefinir, joystick, fase y jugar
+L 0xB18D creditos Creditos
+L 0xB1B2 pinta_el_menu Pinta el menu
+L 0xB1BE mira_las_teclas Y si no se toca nada, vuelve a los creditos
+L 0xB1E0 espera_la_segunda_combinacion A, L, N, U y Z, y otras cuatro que sobran
+L 0xB1F0 ensenia_las_claves Ensenia las claves
+L 0xB257 opcion_fase Opcion fase
+L 0xB281 opcion_redefinir Seis teclas, sin repetir
+L 0xB34D opcion_jugar Con la clave, si no es la fase 1
+L 0xB37C juega_la_fase_2 Juega la fase 2
+L 0xB39B juega_la_fase_3 Juega la fase 3
+L 0xB3BA juega_la_fase_4 Juega la fase 4
+L 0xB3CC juega_la_fase_5 Juega la fase 5
+L 0xB3E6 lee_la_fase Y salta a ella
+L 0xB40A resalta_lo_elegido Resalta lo elegido
+L 0xB416 resalta_un_renglon Resalta un renglon
+L 0xB435 espera_una_tecla A, su letra
+L 0xB4AD espera BC vueltas
+L 0xB4B5 pide_la_clave Tres intentos
+L 0xB506 compara_la_clave Compara la clave
+L 0xB569 borra_las_letras Borra las letras
+L 0xB589 apaga_lo_elegido Apaga lo elegido
+L 0xB700 arranca_la_musica Si no suena ya
+L 0xB727 calla_la_musica Calla la musica
+L 0xB72F calla_las_tres_voces Calla las tres voces
+L 0xB750 interrupcion_de_la_musica Interrupcion de la musica
+L 0xB776 toca_en_una_voz_libre La que se pida, o la primera que este callada
+L 0xB7A2 prepara_la_voz Borra la ficha de la voz A y le apunta la partitura DE
+L 0xB7C1 toca_la_musica Las tres voces, la envolvente del ruido y al PSG
+L 0xB7CF una_voz Descuenta su nota y, si se acaba, lee la siguiente
+L 0xB7FD es_una_nota Saca su periodo de la tabla, con el transporte de la voz
+L 0xB83A sigue_la_nota Un cuadro menos de esta nota
+L 0xB84F paso_de_volumen Una de las dos partes de la envolvente de volumen
+L 0xB890 paso_de_tono Una de las tres partes de la envolvente de tono
+L 0xB8F3 saca_la_voz Volumen y periodo de esta voz, a la copia de los registros
+L 0xB925 envolvente_del_ruido Mueve el periodo del ruido
+L 0xB96F arranca_el_volumen Carga las dos partes de la envolvente de volumen
+L 0xB987 arranca_el_tono Carga las tres partes de la envolvente de tono
+L 0xB99F arranca_el_ruido Carga las dos partes de la envolvente del ruido
+L 0xBB04 mezcla_del_canal Pone los bits de esta voz en el registro 7
+L 0xBB58 transporte_de_esta_voz Transporte de esta voz
+L 0xBB63 multiplica HL = A por DE
+L 0xBB92 palabra_de_una_tabla HL, y A el numero
+L 0xBB9F manda_al_psg Los once primeros registros, de la copia al PSG
+L 0xC100 lee_una_fase En dos bloques, y repite cada uno hasta que salga bien
+L 0xC132 lee_un_bloque La LD-BYTES del Spectrum, con los puertos del MSX
+L 0xC1EC acaba_de_leer Para el motor y deja el borde como estaba
+L 0xC3D8 lee_una_fila_sin_ei Lee una fila sin ei
+L 0xC648 repone_la_interrupcion Repone la interrupcion
+L 0xB9BB orden_volumen El byte que sigue es el volumen
+L 0xB9D9 orden_mezcla Tono, ruido o los dos
+L 0xBA3B orden_desde_el_principio Vuelve al comienzo de la partitura
+L 0xB9C4 orden_duracion El byte que sigue es la duracion, por el tempo
+L 0xBA37 orden_silencio Espera sin tocar
+L 0xBA09 orden_tempo Saca el tempo de una division
+L 0xBA4A orden_ligadura Suma varias duraciones
+L 0xBA81 orden_instrumento Copia 15 bytes de la tabla de instrumentos
+L 0xBA23 orden_ruido Fija el periodo del ruido
+L 0xBACA orden_instrumento_de_ruido Copia 6 bytes de la tabla del ruido
+L 0xBA6D orden_dan_vueltas Marca que envolventes se repiten
+L 0xB9E4 orden_fin Calla la voz
+L 0xBB21 orden_frase Salta a una frase y guarda por donde iba
+L 0xBB3D orden_fin_de_frase Vuelve a donde estaba
+L 0xBB4E orden_transporte Sube o baja las notas de esta voz
+L 0xC1C5 espera_dos_cambios Espera dos cambios
+L 0xC1C9 espera_un_cambio Espera un cambio
+L 0xC309 lee_las_teclas O la palanca
+L 0xC374 pregunta_s_o_n Pregunta s o n
+L 0xC389 espera_a_que_se_toque_algo Espera a que se toque algo
+L 0xC397 mira_una_combinacion Nueve filas del teclado, tienen que estar justo esas
+L 0xC3C9 lee_una_fila La fila A del teclado
+L 0xC3E6 prepara_la_pantalla SCREEN 2, sin sprites
+L 0xC3F7 pone_los_registros_del_vdp Pone los registros del vdp
+L 0xC412 borra_la_vram Borra la vram
+L 0xC41C pone_todo_de_un_color Pone todo de un color
+L 0xC42F pone_las_casillas_en_orden Pone las casillas en orden
+L 0xC448 enciende_la_pantalla Enciende la pantalla
+L 0xC453 apunta_para_escribir HL, la direccion de la VRAM
+L 0xC460 apunta_para_leer HL, la direccion de la VRAM
+L 0xC46B una_letra Una letra
+L 0xC487 escribe_los_textos Cuantos, y de cada uno su sitio
+L 0xC600 casilla_a_vram De D y E a DE
+L 0xC61D color_de_una_casilla Color de una casilla
+L 0xC628 pon_la_interrupcion HL, en 0x0038
+L 0xC635 quita_la_interrupcion Y guarda la que habia
+L 0xC65A borra_la_ventana Donde se juega
+L 0xC6D2 pide_la_cinta_y_lee Pide la cinta y lee
+C 0xb44f ocho teclas por fila
+C 0xb450 ocho teclas por fila
+C 0xb451 ocho teclas por fila
+C 0xb755 no es la interrupcion del VDP: no hay nada que contar
+C 0xb8ab el escalon de tono es positivo: no hay que extender el signo
+C 0xbb0d para la voz A no hay que correr los bits
+C 0xbb93 dos bytes por direccion
+C 0xc397 ocho bytes por combinacion
+C 0xc398 ocho bytes por combinacion
+C 0xc399 ocho bytes por combinacion
+C 0xba31 por encima de 0x7F es otra orden, y no una nota
+C 0xb44f ocho teclas por fila
+C 0xb450 ocho teclas por fila
+C 0xb451 ocho teclas por fila
+C 0xb755 no es la interrupcion del VDP: no hay nada que contar
+C 0xb8ab el escalon de tono es positivo: no hay que extender el signo
+C 0xbb0d para la voz A no hay que correr los bits
+C 0xbb93 dos bytes por direccion
+C 0xc397 ocho bytes por combinacion
+C 0xc398 ocho bytes por combinacion
+C 0xc399 ocho bytes por combinacion
+C 0xba31 por encima de 0x7F es otra orden, y no una nota
+D 0xB003 0xB004 fase_elegida De 0 a 4
+D 0xB004 0xB022 teclas_que_se_redefinen Seis: sitio, letra y donde se guarda
+D 0xB022 0xB16C textos_del_menu Cuantos, y cada uno con su sitio; y los renglones que se resaltan
+D 0xB464 0xB4AD letras_del_teclado Letras del teclado
+D 0xB51E 0xB532 clave_que_se_escribe Clave que se escribe
+D 0xB532 0xB569 textos_de_las_claves LOLI, PLANINGA, BLACK y CROWN
+D 0xB5B7 0xB700 textos_secretos HOLA, CUANTO TIEMPO; y las claves
+D 0xB744 0xB750 si_ya_suena Si ya suena
+D 0xBBB4 0xBC74 periodos El periodo del PSG para cada nota, 96
+D 0xBC74 0xBC92 ordenes_de_la_musica La rutina de cada orden, de 0x80 a 0x8E
+D 0xBC92 0xBD3E estado_de_la_musica La voz en curso, el tempo, la copia de los registros del PSG y las tres fichas de 46 bytes
+D 0xBD3E 0xC100 musica_del_menu Instrumentos, frases y las tres voces; y los sonidos comunes
+D 0xC204 0xC309 estado_del_lector Lo que habia en el PSG, relleno, y lo que pasa de una fase a otra
+D 0xC35F 0xC374 teclas_del_juego Las que se pulsan, si hay joystick, y fila y bit de las seis
+D 0xC3B1 0xC3C9 combinaciones_secretas Ocho bytes cada una; se miran nueve
+D 0xC40A 0xC412 valores_del_vdp Del 7 al 0
+D 0xC4A8 0xC600 letras Las cifras y de la A a la Z, ocho bytes cada una
+D 0xC657 0xC65A interrupcion_de_antes Interrupcion de antes
+D 0xC6A9 0xC6D2 textos_de_la_cinta PARA LA CINTA; ENCIENDE EL CASSETTE
+D 0xC6E4 0xC6E6 suelto_C6E4 Suelto c6e4

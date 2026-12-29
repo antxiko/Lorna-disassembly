@@ -1,0 +1,11 @@
+C 0xb44f ocho teclas por fila
+C 0xb450 ocho teclas por fila
+C 0xb451 ocho teclas por fila
+C 0xb755 no es la interrupcion del VDP: no hay nada que contar
+C 0xb8ab el escalon de tono es positivo: no hay que extender el signo
+C 0xbb0d para la voz A no hay que correr los bits
+C 0xbb93 dos bytes por direccion
+C 0xc397 ocho bytes por combinacion
+C 0xc398 ocho bytes por combinacion
+C 0xc399 ocho bytes por combinacion
+C 0xba31 por encima de 0x7F es otra orden, y no una nota

@@ -1,0 +1,103 @@
+# Generado por tools/anota.py a partir de src/lector.mano. No se edita.
+L 0x0100 lee_los_cuatro_bloques Tres se sueltan solos, y el menu
+L 0x014C lee_un_bloque La LD-BYTES del Spectrum, con los puertos del MSX
+L 0x01DF espera_dos_cambios Espera dos cambios
+L 0x01E3 espera_un_cambio Espera un cambio
+L 0x0206 acaba_de_leer Para el motor y deja el borde como estaba
+L 0x021F borra_la_memoria Si la cinta falla: lo pone todo a cero y arranca de nuevo
+D 0x021E 0x021F relleno_021E Relleno entre rutinas
+D 0x0238 0x0239 suelto_0238 Un byte que nadie usa
+C 0x0109 acarreo: lee_los_cuatro_bloques dice que no
+C 0x010a la LD-BYTES del Spectrum, con los puertos del MSX
+C 0x010d no: si la cinta falla
+C 0x011c acarreo: lee_los_cuatro_bloques dice que no
+C 0x011d la LD-BYTES del Spectrum, con los puertos del MSX
+C 0x0120 no: si la cinta falla
+C 0x012f acarreo: lee_los_cuatro_bloques dice que no
+C 0x0130 la LD-BYTES del Spectrum, con los puertos del MSX
+C 0x0133 no: si la cinta falla
+C 0x0142 acarreo: lee_los_cuatro_bloques dice que no
+C 0x0143 la LD-BYTES del Spectrum, con los puertos del MSX
+C 0x0146 no: si la cinta falla
+C 0x014c la rutina: para el motor y deja el borde como estaba
+C 0x014f guarda HL: se saca mas adelante, en otra parte
+C 0x0150 guarda A y banderas: hace falta para otra cosa (el motor del casete)
+C 0x0153 el motor del casete
+C 0x0157 elige el registro del PSG
+C 0x0159 lee del PSG
+C 0x015b relleno entre rutinas
+C 0x0160 elige el registro del PSG
+C 0x0164 su valor
+C 0x0168 elige el registro del PSG
+C 0x016a A y banderas otra vez, como en 0x0150
+C 0x016c guarda A en el otro juego
+C 0x016e sin interrupciones mientras: espera un cambio
+C 0x0173 espera un cambio
+C 0x0176 no: atras, a 0x0173: espera un cambio
+C 0x017b repite desde 0x017B, B vueltas
+C 0x017e queda algo en HL?
+C 0x017f cero si los dos bytes de HL lo son
+C 0x0180 no: atras, a 0x017B
+C 0x0182 espera dos cambios
+C 0x0185 no: atras, a 0x0173: espera un cambio
+C 0x0189 espera dos cambios
+C 0x018c no: atras, a 0x0173: espera un cambio
+C 0x0191 no: atras, a 0x0173: espera un cambio
+C 0x0194 no: atras, a 0x0187: espera dos cambios
+C 0x0198 espera un cambio
+C 0x019b no: atras, a 0x0173: espera un cambio
+C 0x01a0 no: atras, a 0x0196: espera un cambio
+C 0x01a2 espera un cambio
+C 0x01a5 sale de lee_un_bloque si espera_un_cambio vuelve con NC
+C 0x01aa adelante, a 0x01C4: espera dos cambios
+C 0x01ac recupera el A guardado
+C 0x01ad no: adelante, a 0x01B4
+C 0x01b2 adelante, a 0x01BE
+C 0x01b7 sale de lee_un_bloque si no es cero
+C 0x01bb DE al byte siguiente, para la proxima
+C 0x01bc adelante, a 0x01C0: espera dos cambios
+C 0x01be IX al byte siguiente
+C 0x01c1 guarda A en el otro juego: espera dos cambios
+C 0x01c6 espera dos cambios
+C 0x01c9 sale de lee_un_bloque si espera_dos_cambios vuelve con NC
+C 0x01d1 no: atras, a 0x01C6: espera dos cambios
+C 0x01d7 DE es cero?
+C 0x01d8 cero si los dos bytes de DE lo son
+C 0x01d9 no: atras, a 0x01AC
+C 0x01de sale con las banderas de esa comparacion de lee_un_bloque
+C 0x01df espera un cambio
+C 0x01e2 sale de espera_dos_cambios si espera_un_cambio vuelve con NC
+C 0x01e6 no: atras, a 0x01E5
+C 0x01e8 mira si A es cero
+C 0x01eb sale de espera_un_cambio si es cero
+C 0x01ee lee del PSG
+C 0x01f4 si: atras, a 0x01E9
+C 0x01fe al VDP
+C 0x0202 al VDP
+C 0x0204 acarreo: espera_un_cambio dice que no
+C 0x0205 sale con acarreo de espera_un_cambio
+C 0x020a el motor del casete
+C 0x020e elige el registro del PSG
+C 0x0210 relleno entre rutinas
+C 0x0213 su valor
+C 0x0217 al VDP
+C 0x021b al VDP
+C 0x021d fin de acaba_de_leer
+C 0x021f la rutina: tres se sueltan solos, y el menu
+C 0x0228 copia tres se sueltan solos, y el menu
+C 0x022a un byte que nadie usa
+C 0x0233 copia un byte que nadie usa
+C 0x0235 adelante, a 0x0235
+L 0x0173 lee_un_bloque_1
+L 0x017b lee_un_bloque_2
+L 0x0187 lee_un_bloque_3
+L 0x0196 lee_un_bloque_4
+L 0x01ac lee_un_bloque_5
+L 0x01b4 lee_un_bloque_6
+L 0x01be lee_un_bloque_7
+L 0x01c0 lee_un_bloque_8
+L 0x01c4 lee_un_bloque_9
+L 0x01c6 lee_un_bloque_10
+L 0x01e5 espera_un_cambio_1
+L 0x01e9 espera_un_cambio_2
+L 0x0235 borra_la_memoria_1

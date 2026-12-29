@@ -1,0 +1,50 @@
+C 0x7eb2 no es la interrupcion del VDP: no hay nada que contar
+C 0x803b de medias letras a puntos, para saber cuanto hay que correrla
+C 0x803c de medias letras a puntos, para saber cuanto hay que correrla
+C 0x803e de medias letras a puntos, para saber cuanto hay que correrla
+C 0x803f de medias letras a puntos, para saber cuanto hay que correrla
+C 0x8040 de medias letras a puntos, para saber cuanto hay que correrla
+C 0x805e cada fila de la figura, por ocho lineas
+C 0x805f cada fila de la figura, por ocho lineas
+C 0x8060 cada fila de la figura, por ocho lineas
+C 0x84b0 cuatro bytes por casilla: mascara y puntos, dos y dos
+C 0x84b1 cuatro bytes por casilla: mascara y puntos, dos y dos
+C 0x857d dieciseis bytes por calavera
+C 0x857e dieciseis bytes por calavera
+C 0x857f dieciseis bytes por calavera
+C 0x8580 dieciseis bytes por calavera
+C 0x8613 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8615 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8616 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8617 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8618 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8773 ocho lineas por fila de la pantalla
+C 0x8774 ocho lineas por fila de la pantalla
+C 0x8775 ocho lineas por fila de la pantalla
+C 0x902b un impulso al azar, siempre par
+C 0x9032 un impulso hacia abajo se vuelve hacia arriba, y al reves
+C 0x9060 se saldria por arriba: se queda como esta
+C 0x9150 no se ha salido por la izquierda
+C 0x9171 veintiocho columnas por pantalla: por 32 menos por 4
+C 0x9172 veintiocho columnas por pantalla: por 32 menos por 4
+C 0x9174 veintiocho columnas por pantalla: por 32 menos por 4
+C 0x9175 veintiocho columnas por pantalla: por 32 menos por 4
+C 0x9176 veintiocho columnas por pantalla: por 32 menos por 4
+C 0x9199 no ha cambiado de pantalla por la izquierda
+C 0x9201 no ha cambiado de pantalla por la izquierda
+C 0x923d la camara va hacia la izquierda
+C 0x94aa dos bytes por direccion de la tabla
+C 0x94e5 dos bytes por direccion de la tabla
+C 0x9797 esta por detras de la ventana: se vuelve
+C 0x9aea avanza hacia el otro lado
+C 0x9b64 avanza hacia el otro lado
+C 0x9e16 ya va hacia ese lado
+C 0x9e2a ya va hacia ese lado
+C 0x9e98 se ha salido por arriba: se acabo
+C 0x9ec3 va hacia la derecha: el resto se reparte sin cambiar el signo
+C 0x9ed0 va hacia la derecha: el resto se reparte sin cambiar el signo
+C 0xa0af esta fuera de la ventana: vale
+C 0xa2bb asoma por la izquierda: hay que recortarlo
+C 0x87b1 un cuadro entero de espera
+C 0x87b2 otro mas
+C 0x87b3 otro: la cortina va despacio

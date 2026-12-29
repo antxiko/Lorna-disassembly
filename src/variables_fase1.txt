@@ -1,0 +1,78 @@
+0300 las marcas de lo que cambia
+0680 el fondo y lo de delante, letra a letra
+0a00 el fondo
+0d80 el bufer de puntos
+1c0c las letras de las dos pantallas
+2000 los bytes girados
+38e4 las pantallas distintas
+38e6 las piezas
+38e8 la lista de figuras
+73bf el camino
+73c1 el camino del fondo
+740d cuando sale el diablillo
+7437 los enemigos por pantalla
+74fe cuantas fichas de enemigos hay
+75c7 la ficha de Lorna
+75ca la columna de Lorna
+75cb la altura de Lorna
+75cc la pantalla de Lorna
+75cd si mira a la izquierda
+75cf la figura de Lorna
+75ec las fichas que no se mueven de sitio
+7717 si hay que saltarse la marca
+7718 la altura del suelo
+7719 si se ha llegado al final
+771a hacia donde iba el que agarra
+771b si la tienen agarrada
+771c de donde sale el disparo enemigo
+771e en que pantalla sale
+771f el lado del diablillo
+7720 donde esta el diablillo
+7722 en que pantalla esta el diablillo
+7723 la animacion del diablillo
+7724 el ultimo enemigo del agujero
+7725 el sitio del azar
+7726 un numero al azar
+7727 la columna de la camara
+7728 la pantalla de la camara
+7729 donde empieza la ventana en el bufer
+772b donde empieza la ventana en las letras
+772d lo que se ha movido la camara
+772e la columna de Lorna en la ventana
+772f donde empieza el fondo
+7731 la pantalla que se trae
+7732 las animaciones
+7759 por donde va el salto
+77e0 la lista de enemigos
+77fd la espera entre enemigos
+7806 el numero de fase del letrero
+7da6 los colores de las letras
+7db1 las letras
+7ec3 los cuadros que hay que esperar
+7ec4 la cuenta de cuadros
+8878 si el punto parpadea
+8879 donde esta el punto
+887b que punto es
+889d el sonido que suena
+889e el sonido que se pide
+889f por donde va el sonido
+a045 cuantas fichas de mas se han sacado
+a046 cuantas fichas de mas hay
+c300 la fase
+c301 si las vidas son infinitas
+c302 la energia
+c303 la energia que ensenia el panel
+c304 los disparos que quedan
+c305 los disparos que ensenia el panel
+c306 las vidas
+c307 las vidas que ensenia el panel
+c308 si se sigue la misma partida
+c35f si se pulsa arriba
+c360 si se pulsa abajo
+c361 si se pulsa izquierda
+c362 si se pulsa derecha
+c363 si se pulsa disparo
+c364 si se pulsa pausa
+c367 si se juega con el joystick
+c368 las teclas del juego
+c372 la tecla de pausa

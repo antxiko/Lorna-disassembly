@@ -1,0 +1,39 @@
+b003 la fase elegida
+b004 las teclas que se redefinen
+b05b el numero de fase del menu
+b16a el numero de fase del letrero
+b51e la clave que se escribe
+b744 si la musica ya suena
+bc92 que voz es
+bc93 el tempo
+bc94 la copia de los registros del PSG
+bc9a el periodo del ruido
+bc9b la mezcla de los canales
+bc9c la copia de los volumenes
+bc9f las fichas de las voces
+bd29 las cuentas del ruido
+bd33 que envolventes se repiten
+bd34 el ruido de base
+bd35 lo que suma su envolvente
+bd36 que voz lleva el ruido
+bd3d el transporte de cada voz
+c204 lo que habia en el PSG
+c300 la fase
+c301 si las vidas son infinitas
+c302 la energia
+c303 la energia que ensenia el panel
+c304 los disparos que quedan
+c305 los disparos que ensenia el panel
+c306 las vidas
+c307 las vidas que ensenia el panel
+c308 si se sigue la misma partida
+c35f si se pulsa arriba
+c360 si se pulsa abajo
+c361 si se pulsa izquierda
+c362 si se pulsa derecha
+c363 si se pulsa disparo
+c364 si se pulsa pausa
+c367 si se juega con el joystick
+c368 las teclas del juego
+c372 la tecla de pausa
+c657 la interrupcion de antes

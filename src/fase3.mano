@@ -1,0 +1,221 @@
+# Lorna, fase3: lo escrito a mano (work/notas.txt y work/gen.py)
+L 0x0F26 empieza Lo que solo se hace una vez al leer la cinta
+L 0x0F70 prepara_los_dibujos Las figuras, con su direccion definitiva y vueltas del reves
+L 0x0FDB da_la_vuelta_a_una_figura Con la tabla de bytes girados
+L 0x1014 ensenia_el_marcador Puntos y colores, con las repeticiones apretadas
+L 0x7B2E empieza_una_partida El letrero de la fase y las cuatro teclas de las vidas infinitas
+L 0x7B57 espera_a_que_dispares Y mira si se aprietan A, B, H e I
+L 0x7B6C juega_la_fase Juega la fase
+L 0x7B9E vuelve_a_la_fase_3_o_no Pregunta si se quiere
+L 0x7BC7 fase_acabada Letrero, clave y a la siguiente
+L 0x7BFC pasa_a_la_fase_5 Lee la cinta
+L 0x7C4F espera Espera
+L 0x7C61 empieza_la_fase Empieza la fase
+L 0x7C6E vuelta_del_juego Pausa, teclas, bosque, fichas y pantalla
+L 0x7C88 pausa Pausa
+L 0x7CB9 una_imagen Una imagen
+L 0x7D12 prepara_la_fase Vidas, energia, disparos y el recorrido de la que toca
+L 0x7D40 prepara_la_fase_2 Prepara la fase 2
+L 0x7D4C prepara_el_recorrido Las doce primeras filas de arboles
+L 0x7DA6 avanza_una_fila Y mete la siguiente al fondo
+L 0x7DFD pinta_el_suelo_y_el_cielo Tres dibujos que se turnan
+L 0x7F4D pinta_el_bosque De lo mas lejano a lo mas cercano, con las fichas entre medias
+L 0x801A pinta_lo_apilado Arboles y fichas, cada uno con su tamanio
+L 0x805A apunta_una_figura_a_su_distancia En la lista de su fila
+L 0x8092 interrupcion Solo cuenta cuadros
+L 0x80AA numero_al_azar Numero al azar
+L 0x80BD vacia_las_listas Vacia las listas
+L 0x8128 sube_la_pantalla Del bufer a la VRAM
+L 0x8139 sube_unas_columnas Sube unas columnas
+L 0x8171 sube_un_tercio_de_colores Sube un tercio de colores
+L 0x81CA pinta_una_figura_con_mascara Pinta una figura con mascara
+L 0x834A pinta_un_arbol Pinta un arbol
+L 0x84D8 pinta_una_figura_del_reves Pinta una figura del reves
+L 0x8644 donde_cae_en_el_bufer Donde cae en el bufer
+L 0x869D recorta_por_arriba Recorta por arriba
+L 0x86BB mueve_la_barra_de_energia Mueve la barra de energia
+L 0x875E cuenta_las_vidas De una en una
+L 0x87DD mueve_la_barra_de_los_disparos Mueve la barra de los disparos
+L 0x8815 pinta_un_cargador Pinta un cargador
+L 0x8943 apaga_la_pantalla Apaga la pantalla
+L 0x8987 pinta_por_donde_vas El punto que parpadea en la linea del panel
+L 0x8A20 pide_un_sonido Si no suena otro de mas prisa
+L 0x8A46 toca_los_sonidos Toca los sonidos
+L 0x8B21 tabla_de_bytes_girados 256, en 0x1800
+L 0x8B5D pinta_la_mirilla_de_la_moto Pinta la mirilla de la moto
+L 0x8BA2 moto_de_lorna Teclas, choques e inercia
+L 0x8C69 empuja_la_moto Suma lo que piden las teclas, con tope
+L 0x8CDE moto_que_explota Moto que explota
+L 0x8CED vuelve_a_estar_de_pie Vuelve a estar de pie
+L 0x8D13 explota_la_moto Una vida menos
+L 0x8D27 muerta Una vida menos, y sigue una pantalla antes
+L 0x8D40 moto_nueva Moto nueva
+L 0x8D47 coloca_a_lorna Y trae las dos pantallas
+L 0x8D85 disparo_guardado Gasta uno de los que quedan
+L 0x8DFB disparo_que_vuela Hacia el fondo
+L 0x8DFC el_que_te_agarra El que te agarra
+L 0x8E16 mueve_una_ficha Con velocidad y resto, en las tres direcciones
+L 0x8EB9 acelera_y_mueve_una_ficha Acelera y mueve una ficha
+L 0x8ED0 lee_el_guion Lo que toca a esta distancia
+L 0x8F23 guion_recogida Guion recogida
+L 0x8F27 guion_segundo_dato Guion segundo dato
+L 0x8F2B guion_enemigo Guion enemigo
+L 0x8F3D recogida_guardada Recogida guardada
+L 0x8F8D recogida_que_se_acerca Recogida que se acerca
+L 0x8FE6 recogida_cogida Una vida, disparos o energia
+L 0x8FED empieza_una_voltereta Empieza una voltereta
+L 0x9036 recogida_que_se_apaga Recogida que se apaga
+L 0x904A recogida_que_se_guarda Recogida que se guarda
+L 0x9052 enemigo_guardado Enemigo guardado
+L 0x90D5 enemigo_que_se_acerca Enemigo que se acerca
+L 0x90EC vuela_el_robot Vuela el robot
+L 0x9134 enemigo_que_dispara Enemigo que dispara
+L 0x9170 enemigo_que_explota Enemigo que explota
+L 0x919B explosion_del_enemigo Explosion del enemigo
+L 0x91B5 aparta_al_enemigo_de_los_arboles Aparta al enemigo de los arboles
+L 0x9243 persigue_a_la_moto Busca su altura y su lado
+L 0x92EC se_aleja_de_la_moto Se aleja de la moto
+L 0x9399 frena_una_ficha Frena una ficha
+L 0x93CE choca_con_los_arboles Y rebota
+L 0x942F inclina_el_dibujo Segun hacia donde va
+L 0x9472 siguiente_dibujo De la lista de su animacion
+L 0x948F monta_el_mapa_de_choques Doce filas de once por cinco
+L 0x94D8 pone_un_arbol_en_el_mapa Pone un arbol en el mapa
+L 0x9504 pone_un_arbol_del_reves Pone un arbol del reves
+L 0x955A reduce_el_mapa De cada casilla, lo peor
+L 0x97BA pone_los_disparos_enemigos Pone los disparos enemigos
+L 0x97DC marca_un_disparo_enemigo Marca un disparo enemigo
+L 0x9822 marca_un_disparo_tuyo Marca un disparo tuyo
+L 0x9874 rellena_un_rectangulo Rellena un rectangulo
+L 0x9886 que_hay_en_un_sitio Cerca de la moto, en fino
+L 0x989E que_hay_en_un_sitio_cercano Que hay en un sitio cercano
+L 0x98EF que_hay_mas_lejos Que hay mas lejos
+L 0x9936 mira_un_rectangulo Mira un rectangulo
+C 0x7fb8 a la segunda distancia, tres cuartos del tamanio
+C 0x7fc0 a la segunda distancia, tres cuartos del tamanio
+C 0x7fd4 a la ultima distancia, tres octavos del tamanio
+C 0x7fde a la ultima distancia, tres octavos del tamanio
+C 0x8097 no es la interrupcion del VDP: no hay nada que contar
+C 0x8156 ocho lineas por fila de la pantalla
+C 0x8157 ocho lineas por fila de la pantalla
+C 0x8158 ocho lineas por fila de la pantalla
+C 0x8780 dieciseis bytes por calavera
+C 0x8781 dieciseis bytes por calavera
+C 0x8782 dieciseis bytes por calavera
+C 0x8783 dieciseis bytes por calavera
+C 0x881c cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x881e cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x881f cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8820 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8821 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8c85 la velocidad es positiva: otro tope
+C 0x8cb8 la velocidad es positiva: otro tope
+C 0x8e1e avanza en positivo: se reparte sin cambiar el signo
+C 0x8e46 avanza en positivo: se reparte sin cambiar el signo
+C 0x8e86 se ha pasado de la derecha: se queda en el borde
+C 0x8e94 se ha pasado de abajo: se queda en el borde
+C 0x8ec2 viene hacia la moto: gana velocidad
+C 0x91ee todavia no llega al tope
+C 0x920b todavia no llega al tope
+C 0x9221 todavia no llega al tope
+C 0x9238 todavia no llega al tope
+C 0x9267 no ha cambiado de sentido: no hay que mirar el tope
+C 0x928a no ha cambiado de sentido: no hay que mirar el tope
+C 0x92b7 no ha cambiado de sentido: no hay que mirar el tope
+C 0x92da no ha cambiado de sentido: no hay que mirar el tope
+C 0x9312 no ha cambiado de sentido: no hay que mirar el tope
+C 0x9335 no ha cambiado de sentido: no hay que mirar el tope
+C 0x9364 no ha cambiado de sentido: no hay que mirar el tope
+C 0x9387 no ha cambiado de sentido: no hay que mirar el tope
+C 0x939f frena hacia cero desde el otro lado
+C 0x93a4 frena hacia cero desde el otro lado
+C 0x93ac frena hacia cero desde el otro lado
+C 0x93b5 frena hacia cero desde el otro lado
+C 0x93ba frena hacia cero desde el otro lado
+C 0x93c2 frena hacia cero desde el otro lado
+C 0x943a se inclina hacia el lado contrario
+C 0x9451 se inclina hacia el lado contrario
+C 0x945e cuatro inclinaciones de lado por cada una de altura
+C 0x945f cuatro inclinaciones de lado por cada una de altura
+C 0x94e0 tres casillas por sitio
+C 0x9825 no se sale por la izquierda
+C 0x9848 tres por fila, para llegar a la suya
+C 0x990a tres por fila, para llegar a la suya
+C 0x7fb8 a la segunda distancia, tres cuartos del tamanio
+C 0x7fc0 a la segunda distancia, tres cuartos del tamanio
+C 0x7fd4 a la ultima distancia, tres octavos del tamanio
+C 0x7fde a la ultima distancia, tres octavos del tamanio
+C 0x8097 no es la interrupcion del VDP: no hay nada que contar
+C 0x8156 ocho lineas por fila de la pantalla
+C 0x8157 ocho lineas por fila de la pantalla
+C 0x8158 ocho lineas por fila de la pantalla
+C 0x8780 dieciseis bytes por calavera
+C 0x8781 dieciseis bytes por calavera
+C 0x8782 dieciseis bytes por calavera
+C 0x8783 dieciseis bytes por calavera
+C 0x881c cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x881e cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x881f cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8820 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8821 cuarenta y ocho bytes por dibujo: por tres, y por dieciseis
+C 0x8c85 la velocidad es positiva: otro tope
+C 0x8cb8 la velocidad es positiva: otro tope
+C 0x8e1e avanza en positivo: se reparte sin cambiar el signo
+C 0x8e46 avanza en positivo: se reparte sin cambiar el signo
+C 0x8e86 se ha pasado de la derecha: se queda en el borde
+C 0x8e94 se ha pasado de abajo: se queda en el borde
+C 0x8ec2 viene hacia la moto: gana velocidad
+C 0x91ee todavia no llega al tope
+C 0x920b todavia no llega al tope
+C 0x9221 todavia no llega al tope
+C 0x9238 todavia no llega al tope
+C 0x9267 no ha cambiado de sentido: no hay que mirar el tope
+C 0x928a no ha cambiado de sentido: no hay que mirar el tope
+C 0x92b7 no ha cambiado de sentido: no hay que mirar el tope
+C 0x92da no ha cambiado de sentido: no hay que mirar el tope
+C 0x9312 no ha cambiado de sentido: no hay que mirar el tope
+C 0x9335 no ha cambiado de sentido: no hay que mirar el tope
+C 0x9364 no ha cambiado de sentido: no hay que mirar el tope
+C 0x9387 no ha cambiado de sentido: no hay que mirar el tope
+C 0x939f frena hacia cero desde el otro lado
+C 0x93a4 frena hacia cero desde el otro lado
+C 0x93ac frena hacia cero desde el otro lado
+C 0x93b5 frena hacia cero desde el otro lado
+C 0x93ba frena hacia cero desde el otro lado
+C 0x93c2 frena hacia cero desde el otro lado
+C 0x943a se inclina hacia el lado contrario
+C 0x9451 se inclina hacia el lado contrario
+C 0x945e cuatro inclinaciones de lado por cada una de altura
+C 0x945f cuatro inclinaciones de lado por cada una de altura
+C 0x94e0 tres casillas por sitio
+C 0x9825 no se sale por la izquierda
+C 0x9848 tres por fila, para llegar a la suya
+C 0x990a tres por fila, para llegar a la suya
+D 0x1004 0x1014 mitades_giradas Mitades giradas
+D 0x105D 0x1900 marcador_apretado Puntos y colores, con cuenta los que se repiten; luego es bufer
+D 0x1900 0x1D45 lista_de_figuras Filas, ancho y donde esta cada una
+D 0x1D45 0x6D6C figuras Lo mismo a varios tamanios, segun lo lejos que este
+D 0x6D6C 0x6D70 guion_en_uso Por que distancia va, y por donde lo lee
+D 0x6D70 0x6DC1 guiones Que enemigo o que recogida sale, y cada cuanto
+D 0x6DC1 0x6DC3 recorrido_en_uso Recorrido en uso
+D 0x6DC3 0x6EEF recorridos Que filas de arboles tocan, en las dos fases
+D 0x6EEF 0x6F83 filas_que_se_ven Doce
+D 0x6F83 0x724C filas_de_arboles Cuantos bytes, donde estan, y que arboles y en que sitio
+D 0x724C 0x78A0 suelo_y_cielo Tres dibujos que se turnan
+D 0x78A0 0x79AA fichas_y_estado La moto, los disparos, los enemigos, las recogidas y la carrera
+D 0x79AA 0x79C8 animaciones Que figura toca en cada paso; FF, y por cual sigue
+D 0x79C8 0x7B2E textos_de_la_fase Y los del final
+D 0x7F4C 0x7F4D relleno_7F4C Relleno entre rutinas
+D 0x803C 0x805A perspectiva Cuanto sube y cuanto se estrecha cada fila
+D 0x80A8 0x80AA suelto_80A8 2 bytes que nadie usa
+D 0x8756 0x875E mascaras_de_borde Mascaras de borde
+D 0x879D 0x87DD calaveras_de_las_vidas Cuatro dibujos
+D 0x8853 0x8943 cargadores Los dibujos de la barra
+D 0x897B 0x8987 trozo_897B Un trozo de programa que nadie ejecuta
+D 0x8A1C 0x8A20 punto_del_panel Punto del panel
+D 0x8A41 0x8A46 sonido_en_curso Sonido en curso
+D 0x8A68 0x8B21 sonidos La voz y la partitura
+D 0x8EEE 0x8EEF suelto_8EEE Un byte que nadie usa
+D 0x8F1D 0x8F23 que_hay_en_el_guion Tres rutinas
+D 0x95CB 0x97BA forma_de_cada_arbol Que casillas ocupa, once por cinco
+D 0x994B 0x9976 trozo_994B Un trozo de programa que nadie ejecuta
